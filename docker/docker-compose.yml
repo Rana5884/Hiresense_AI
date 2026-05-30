@@ -1,0 +1,47 @@
+# ─── HireSense AI — Docker Compose ──────────────────────────────────────────
+version: "3.9"
+
+services:
+
+  # ── Main Streamlit App ────────────────────────────────────────────────────
+  hiresense-app:
+    build:
+      context: ..
+      dockerfile: docker/Dockerfile
+    container_name: hiresense-app
+    ports:
+      - "8501:8501"
+    volumes:
+      - ../data:/app/data          # persist DB and synthetic data
+      - ../ml/hiring_model:/app/ml/hiring_model   # persist trained model
+    environment:
+      - PYTHONUNBUFFERED=1
+      - STREAMLIT_THEME_BASE=dark
+      - OLLAMA_HOST=http://ollama:11434   # point to Ollama service
+    depends_on:
+      - ollama
+    networks:
+      - hiresense-network
+    restart: unless-stopped
+
+  # ── Ollama LLM Service ────────────────────────────────────────────────────
+  ollama:
+    image: ollama/ollama:latest
+    container_name: hiresense-ollama
+    ports:
+      - "11434:11434"
+    volumes:
+      - ollama-models:/root/.ollama    # persist downloaded models
+    networks:
+      - hiresense-network
+    restart: unless-stopped
+    # To pull a model after startup:
+    # docker exec hiresense-ollama ollama pull llama3
+
+networks:
+  hiresense-network:
+    driver: bridge
+
+volumes:
+  ollama-models:
+    driver: local

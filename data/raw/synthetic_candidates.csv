@@ -1,0 +1,1001 @@
+candidate_id,name,email,domain,skills,skill_score,experience_years,education_level,edu_score,speech_clarity,speech_pace_wpm,filler_word_rate,confidence_score,emotion_happy,emotion_neutral,emotion_anxious,dominant_emotion,semantic_match_score,gender,age_group,hired
+C0001,Alice Johnson 0,alice.johnson.0@example.com,General,Communication|PowerPoint|Excel,3.0,3.3,High School,1,7.74,171.4,0.013,5.95,0.015,0.287,0.152,happy,0.665,Non-binary,46+,0
+C0002,Bob Smith 1,bob.smith.1@example.com,Software Engineer,REST APIs|Docker|Python|AWS|Java|Node.js,6.0,5.1,Bachelor's,2,4.51,161.1,0.015,5.66,0.179,0.338,0.079,happy,0.774,Non-binary,18-25,0
+C0003,Carol Williams 2,carol.williams.2@example.com,Data Scientist,Statistics|TensorFlow|PyTorch,3.0,8.7,High School,1,3.32,118.2,0.043,3.56,0.116,0.24,0.083,anxious,0.406,Female,26-35,0
+C0004,David Brown 3,david.brown.3@example.com,General,Leadership|Project Management|Excel|Agile|SQL,5.0,5.7,Bachelor's,2,7.79,167.4,0.116,4.6,0.016,0.326,0.08,neutral,0.894,Non-binary,36-45,0
+C0005,Eva Martinez 4,eva.martinez.4@example.com,Software Engineer,Git|AWS|REST APIs|Java|React|SQL|Docker|Kubernetes,8.0,8.4,Master's,3,8.23,134.3,0.088,5.53,0.499,0.255,0.148,happy,0.86,Male,26-35,1
+C0006,Frank Lee 5,frank.lee.5@example.com,General,Agile|Leadership|Problem Solving|Excel|PowerPoint|SQL,6.0,7.9,High School,1,7.76,109.2,0.133,8.26,0.384,0.336,0.088,neutral,0.595,Non-binary,36-45,0
+C0007,Grace Kim 6,grace.kim.6@example.com,General,Python|Leadership|PowerPoint|Problem Solving,4.0,9.6,Bachelor's,2,4.07,161.0,0.081,8.45,0.265,0.2,0.097,happy,0.373,Female,36-45,0
+C0008,Henry Patel 7,henry.patel.7@example.com,Software Engineer,Node.js|Java|SQL,3.0,11.0,High School,1,9.85,142.6,0.019,7.62,0.473,0.266,0.158,confident,0.927,Non-binary,26-35,1
+C0009,Irene Chen 8,irene.chen.8@example.com,General,Problem Solving|Teamwork|SQL|PowerPoint|Excel,5.0,1.8,Bachelor's,2,3.45,101.7,0.083,7.12,0.004,0.483,0.018,happy,0.889,Female,18-25,0
+C0010,James Wilson 9,james.wilson.9@example.com,General,PowerPoint|SQL|Excel|Agile,4.0,2.0,PhD,4,4.7,137.8,0.061,3.66,0.329,0.342,0.123,happy,0.738,Non-binary,18-25,0
+C0011,Karen Davis 10,karen.davis.10@example.com,Software Engineer,Kubernetes|Java|Node.js|SQL|AWS|Docker,6.0,6.7,PhD,4,4.28,137.0,0.131,3.53,0.404,0.542,0.029,happy,0.93,Male,26-35,0
+C0012,Liam Moore 11,liam.moore.11@example.com,Data Scientist,Tableau|Deep Learning|SQL|Python|R|Statistics,6.0,0.0,PhD,4,4.86,162.7,0.068,5.96,0.479,0.598,0.167,confident,0.401,Female,26-35,0
+C0013,Mia Taylor 12,mia.taylor.12@example.com,Software Engineer,SQL|Python|Kubernetes|REST APIs|AWS|Docker|Node.js,7.0,7.5,Bachelor's,2,3.4,140.6,0.128,3.48,0.034,0.545,0.121,neutral,0.676,Male,18-25,0
+C0014,Noah Anderson 13,noah.anderson.13@example.com,Data Scientist,NLP|Statistics|PyTorch|Machine Learning|R|SQL|Tableau|Deep Learning,8.0,5.9,Master's,3,6.2,174.3,0.14,3.07,0.311,0.425,0.03,neutral,0.629,Male,36-45,0
+C0015,Olivia Thomas 14,olivia.thomas.14@example.com,Software Engineer,Kubernetes|Docker|React|Node.js,4.0,12.5,Master's,3,7.28,179.0,0.098,3.05,0.409,0.32,0.199,neutral,0.472,Male,26-35,0
+C0016,Alice Johnson 15,alice.johnson.15@example.com,Data Scientist,NLP|Deep Learning|PyTorch|R|Tableau,5.0,9.5,Master's,3,6.54,120.1,0.136,3.36,0.317,0.532,0.013,anxious,0.801,Non-binary,36-45,0
+C0017,Bob Smith 16,bob.smith.16@example.com,Software Engineer,Git|SQL|AWS|Docker|Python|Kubernetes|REST APIs|React,8.0,13.6,High School,1,8.84,146.6,0.022,3.89,0.154,0.56,0.239,happy,0.884,Male,26-35,1
+C0018,Carol Williams 17,carol.williams.17@example.com,General,Teamwork|Python|Problem Solving,3.0,14.6,Bachelor's,2,9.48,118.9,0.024,8.6,0.089,0.365,0.054,anxious,0.809,Female,26-35,1
+C0019,David Brown 18,david.brown.18@example.com,Data Scientist,R|SQL|Python|Statistics,4.0,7.1,Bachelor's,2,8.72,136.8,0.046,8.57,0.114,0.209,0.058,anxious,0.481,Male,36-45,0
+C0020,Eva Martinez 19,eva.martinez.19@example.com,Data Scientist,Statistics|SQL|PyTorch|Python|NLP|Machine Learning|R|TensorFlow,8.0,14.4,Master's,3,3.27,147.7,0.052,8.5,0.218,0.594,0.035,neutral,0.466,Non-binary,46+,0
+C0021,Frank Lee 20,frank.lee.20@example.com,Software Engineer,SQL|Node.js|Kubernetes|REST APIs|Python|React|Docker,7.0,10.0,High School,1,8.04,124.0,0.046,5.86,0.201,0.318,0.038,confident,0.732,Female,26-35,1
+C0022,Grace Kim 21,grace.kim.21@example.com,General,PowerPoint|Problem Solving|Communication|Project Management|Python|Leadership|Excel,7.0,11.8,Master's,3,6.25,135.4,0.032,6.31,0.451,0.518,0.051,happy,0.484,Non-binary,36-45,1
+C0023,Henry Patel 22,henry.patel.22@example.com,Software Engineer,Docker|Node.js|SQL|Java,4.0,0.4,Bachelor's,2,9.89,148.9,0.115,6.19,0.443,0.43,0.216,confident,0.621,Male,26-35,0
+C0024,Irene Chen 23,irene.chen.23@example.com,General,Communication|Leadership|Problem Solving|Python|SQL|PowerPoint|Excel|Agile,8.0,8.4,High School,1,6.2,164.1,0.1,9.92,0.298,0.58,0.267,confident,0.84,Non-binary,46+,0
+C0025,James Wilson 24,james.wilson.24@example.com,Software Engineer,Git|REST APIs|Docker|AWS|Java|React|Node.js|SQL,8.0,3.6,PhD,4,3.54,122.9,0.041,5.24,0.27,0.255,0.069,neutral,0.759,Male,46+,0
+C0026,Karen Davis 25,karen.davis.25@example.com,Data Scientist,Statistics|Tableau|SQL|Python|R,5.0,12.5,PhD,4,9.33,146.7,0.104,9.0,0.383,0.352,0.002,anxious,0.494,Female,46+,1
+C0027,Liam Moore 26,liam.moore.26@example.com,General,Python|Excel|SQL|Leadership|Project Management|Agile|PowerPoint|Communication,8.0,5.8,PhD,4,8.07,167.2,0.138,9.87,0.267,0.563,0.178,happy,0.355,Female,26-35,0
+C0028,Mia Taylor 27,mia.taylor.27@example.com,Data Scientist,Python|TensorFlow|SQL|Machine Learning,4.0,3.2,Master's,3,5.36,170.4,0.042,9.66,0.211,0.534,0.141,happy,0.95,Female,26-35,0
+C0029,Noah Anderson 28,noah.anderson.28@example.com,General,Communication|Agile|Excel,3.0,3.0,High School,1,7.35,119.1,0.071,3.8,0.474,0.386,0.077,anxious,0.409,Non-binary,18-25,0
+C0030,Olivia Thomas 29,olivia.thomas.29@example.com,Software Engineer,Java|Python|Docker|Git|Kubernetes,5.0,13.6,PhD,4,5.78,157.2,0.011,7.83,0.314,0.241,0.232,happy,0.818,Non-binary,18-25,1
+C0031,Alice Johnson 30,alice.johnson.30@example.com,Data Scientist,SQL|PyTorch|R|TensorFlow|Statistics|Machine Learning|Python,7.0,12.7,PhD,4,3.74,176.9,0.095,8.8,0.354,0.374,0.22,anxious,0.7,Non-binary,46+,1
+C0032,Bob Smith 31,bob.smith.31@example.com,Data Scientist,NLP|TensorFlow|PyTorch|SQL|R|Python,6.0,4.2,PhD,4,4.71,137.2,0.092,5.65,0.014,0.54,0.055,neutral,0.531,Female,36-45,0
+C0033,Carol Williams 32,carol.williams.32@example.com,Data Scientist,TensorFlow|Statistics|Python|NLP|R|Tableau|PyTorch,7.0,10.8,PhD,4,6.89,119.2,0.071,7.98,0.224,0.207,0.088,confident,0.75,Female,36-45,1
+C0034,David Brown 33,david.brown.33@example.com,Data Scientist,Statistics|PyTorch|SQL|NLP|TensorFlow|Machine Learning|Tableau,7.0,10.5,Master's,3,5.15,118.4,0.108,5.21,0.371,0.58,0.207,neutral,0.441,Female,36-45,0
+C0035,Eva Martinez 34,eva.martinez.34@example.com,General,Python|PowerPoint|Leadership|Problem Solving|SQL|Project Management|Teamwork,7.0,5.4,Master's,3,3.1,142.7,0.041,9.82,0.277,0.479,0.038,confident,0.367,Male,36-45,0
+C0036,Frank Lee 35,frank.lee.35@example.com,Data Scientist,Tableau|PyTorch|Machine Learning|Python|NLP|Deep Learning,6.0,1.7,High School,1,5.8,105.9,0.094,3.38,0.075,0.425,0.091,neutral,0.377,Female,26-35,0
+C0037,Grace Kim 36,grace.kim.36@example.com,General,SQL|Agile|PowerPoint|Problem Solving|Python|Excel,6.0,4.6,High School,1,7.27,159.2,0.142,4.45,0.106,0.464,0.047,neutral,0.659,Male,18-25,0
+C0038,Henry Patel 37,henry.patel.37@example.com,Data Scientist,NLP|Tableau|TensorFlow|Python|R|Machine Learning,6.0,10.6,PhD,4,3.5,118.7,0.04,8.54,0.295,0.522,0.059,happy,0.654,Non-binary,26-35,0
+C0039,Irene Chen 38,irene.chen.38@example.com,Data Scientist,R|Python|Machine Learning|SQL,4.0,4.6,Master's,3,6.07,137.5,0.046,5.82,0.136,0.416,0.131,happy,0.878,Non-binary,36-45,0
+C0040,James Wilson 39,james.wilson.39@example.com,General,Communication|Leadership|Excel|Teamwork|PowerPoint,5.0,8.8,High School,1,10.0,153.8,0.04,3.28,0.378,0.388,0.195,anxious,0.418,Non-binary,46+,0
+C0041,Karen Davis 40,karen.davis.40@example.com,General,Leadership|SQL|Teamwork|Excel|Project Management|Python,6.0,10.1,Bachelor's,2,5.31,155.5,0.043,9.62,0.407,0.42,0.136,anxious,0.464,Male,46+,1
+C0042,Liam Moore 41,liam.moore.41@example.com,General,Python|SQL|Problem Solving,3.0,0.8,Master's,3,7.36,139.9,0.066,3.36,0.134,0.252,0.086,confident,0.379,Non-binary,26-35,0
+C0043,Mia Taylor 42,mia.taylor.42@example.com,General,PowerPoint|Python|Communication|Agile,4.0,6.1,Bachelor's,2,9.95,173.0,0.069,3.82,0.416,0.399,0.215,anxious,0.57,Female,46+,0
+C0044,Noah Anderson 43,noah.anderson.43@example.com,Software Engineer,SQL|React|AWS|Java|Docker|Kubernetes,6.0,11.2,Bachelor's,2,9.05,122.1,0.119,5.9,0.467,0.403,0.246,anxious,0.772,Non-binary,46+,1
+C0045,Olivia Thomas 44,olivia.thomas.44@example.com,Software Engineer,SQL|Git|Kubernetes|React|Docker|REST APIs,6.0,5.7,Master's,3,9.09,178.5,0.036,5.68,0.428,0.364,0.095,confident,0.758,Female,46+,0
+C0046,Alice Johnson 45,alice.johnson.45@example.com,General,Project Management|SQL|Communication|Leadership|PowerPoint|Teamwork|Agile|Python,8.0,13.1,PhD,4,3.7,172.8,0.002,4.01,0.435,0.588,0.022,anxious,0.52,Non-binary,46+,0
+C0047,Bob Smith 46,bob.smith.46@example.com,General,Teamwork|Python|Problem Solving,3.0,14.3,PhD,4,9.11,102.9,0.01,7.42,0.46,0.599,0.224,confident,0.936,Non-binary,18-25,1
+C0048,Carol Williams 47,carol.williams.47@example.com,Data Scientist,TensorFlow|Python|Statistics|Machine Learning,4.0,11.9,Master's,3,5.51,134.5,0.037,5.88,0.341,0.272,0.053,confident,0.703,Male,46+,1
+C0049,David Brown 48,david.brown.48@example.com,General,Excel|SQL|PowerPoint|Agile,4.0,3.8,High School,1,9.29,137.2,0.043,6.83,0.037,0.578,0.296,anxious,0.715,Female,36-45,0
+C0050,Eva Martinez 49,eva.martinez.49@example.com,Data Scientist,Deep Learning|SQL|Tableau|Python|R,5.0,5.7,Master's,3,7.02,179.4,0.044,9.85,0.329,0.31,0.17,happy,0.892,Non-binary,46+,0
+C0051,Frank Lee 50,frank.lee.50@example.com,Data Scientist,NLP|PyTorch|Deep Learning|Statistics,4.0,2.9,Master's,3,7.74,157.7,0.099,8.87,0.314,0.561,0.194,anxious,0.813,Male,36-45,0
+C0052,Grace Kim 51,grace.kim.51@example.com,General,Leadership|PowerPoint|Teamwork|SQL,4.0,6.2,Bachelor's,2,3.93,143.2,0.146,6.72,0.457,0.532,0.077,confident,0.929,Female,36-45,0
+C0053,Henry Patel 52,henry.patel.52@example.com,Software Engineer,Java|React|Node.js|AWS|Kubernetes|Git,6.0,14.5,Master's,3,3.63,131.6,0.04,3.87,0.184,0.5,0.079,confident,0.835,Female,18-25,0
+C0054,Irene Chen 53,irene.chen.53@example.com,General,SQL|Communication|Teamwork|PowerPoint,4.0,3.3,High School,1,7.45,137.1,0.105,7.54,0.058,0.218,0.011,confident,0.375,Male,26-35,0
+C0055,James Wilson 54,james.wilson.54@example.com,Data Scientist,PyTorch|Statistics|SQL|TensorFlow|NLP|R,6.0,13.3,High School,1,8.84,149.3,0.141,4.96,0.345,0.287,0.133,neutral,0.856,Male,36-45,1
+C0056,Karen Davis 55,karen.davis.55@example.com,General,Teamwork|Communication|Problem Solving|Project Management|Leadership|Python|Excel|PowerPoint,8.0,9.9,High School,1,3.35,126.7,0.148,8.51,0.103,0.532,0.166,neutral,0.828,Male,36-45,1
+C0057,Liam Moore 56,liam.moore.56@example.com,Software Engineer,Python|Docker|React|Java|SQL|Git|AWS,7.0,1.6,High School,1,3.92,128.7,0.118,7.12,0.008,0.306,0.038,confident,0.642,Non-binary,18-25,0
+C0058,Mia Taylor 57,mia.taylor.57@example.com,Data Scientist,PyTorch|Statistics|R|Deep Learning|TensorFlow|Tableau,6.0,14.2,High School,1,8.09,172.7,0.099,5.11,0.322,0.212,0.3,confident,0.577,Male,46+,0
+C0059,Noah Anderson 58,noah.anderson.58@example.com,General,Leadership|Agile|Teamwork|PowerPoint|Python|Communication,6.0,1.9,Master's,3,5.67,147.8,0.044,6.54,0.215,0.517,0.034,neutral,0.58,Male,46+,0
+C0060,Olivia Thomas 59,olivia.thomas.59@example.com,Data Scientist,SQL|NLP|R|Machine Learning|Deep Learning|Statistics,6.0,10.0,Master's,3,9.68,154.9,0.071,3.64,0.043,0.373,0.223,anxious,0.828,Non-binary,18-25,1
+C0061,Alice Johnson 60,alice.johnson.60@example.com,General,Python|Teamwork|Leadership|Excel|Project Management|Problem Solving|Communication,7.0,14.5,Master's,3,5.46,146.2,0.032,7.6,0.112,0.243,0.254,anxious,0.375,Female,26-35,1
+C0062,Bob Smith 61,bob.smith.61@example.com,Data Scientist,NLP|Statistics|Python|TensorFlow|PyTorch|Machine Learning|Tableau,7.0,2.7,Master's,3,9.45,128.1,0.027,4.0,0.329,0.228,0.222,happy,0.36,Non-binary,26-35,0
+C0063,Carol Williams 62,carol.williams.62@example.com,Data Scientist,Tableau|PyTorch|Machine Learning|NLP|SQL|Statistics,6.0,11.7,High School,1,9.18,112.4,0.113,3.35,0.041,0.377,0.127,confident,0.569,Male,18-25,0
+C0064,David Brown 63,david.brown.63@example.com,Data Scientist,R|TensorFlow|Tableau|Statistics|PyTorch|Machine Learning,6.0,0.7,PhD,4,9.89,104.4,0.031,9.62,0.384,0.506,0.087,happy,0.305,Non-binary,46+,0
+C0065,Eva Martinez 64,eva.martinez.64@example.com,Software Engineer,AWS|SQL|Node.js|Docker,4.0,8.4,Master's,3,3.5,168.9,0.006,3.13,0.461,0.545,0.173,confident,0.761,Female,36-45,0
+C0066,Frank Lee 65,frank.lee.65@example.com,Software Engineer,Python|Kubernetes|React|AWS|Docker|Node.js,6.0,12.5,Master's,3,3.62,167.6,0.036,7.12,0.262,0.358,0.093,anxious,0.444,Male,18-25,1
+C0067,Grace Kim 66,grace.kim.66@example.com,General,Leadership|Python|Excel|Problem Solving|Project Management|Teamwork|Agile|Communication,8.0,1.5,Master's,3,4.38,148.2,0.114,7.59,0.089,0.509,0.148,confident,0.743,Non-binary,36-45,0
+C0068,Henry Patel 67,henry.patel.67@example.com,General,Project Management|SQL|Leadership|Excel|Problem Solving,5.0,9.5,Master's,3,7.14,128.2,0.011,6.23,0.019,0.347,0.086,happy,0.7,Non-binary,46+,1
+C0069,Irene Chen 68,irene.chen.68@example.com,Data Scientist,Statistics|Python|Tableau|SQL|TensorFlow|R|Machine Learning,7.0,9.1,Bachelor's,2,9.7,136.0,0.122,8.86,0.491,0.234,0.194,happy,0.461,Female,46+,1
+C0070,James Wilson 69,james.wilson.69@example.com,General,Agile|Project Management|Teamwork|Python|Problem Solving|Excel|PowerPoint,7.0,11.6,High School,1,8.52,151.8,0.01,3.66,0.339,0.314,0.217,neutral,0.517,Non-binary,26-35,0
+C0071,Karen Davis 70,karen.davis.70@example.com,Data Scientist,SQL|Machine Learning|R|Statistics|TensorFlow,5.0,5.7,Master's,3,8.69,153.6,0.124,8.17,0.343,0.411,0.194,confident,0.631,Male,36-45,0
+C0072,Liam Moore 71,liam.moore.71@example.com,Data Scientist,Deep Learning|PyTorch|Tableau|R,4.0,3.4,Bachelor's,2,4.08,123.7,0.118,6.55,0.27,0.495,0.158,anxious,0.87,Non-binary,26-35,0
+C0073,Mia Taylor 72,mia.taylor.72@example.com,General,Project Management|Agile|Python|Problem Solving|Teamwork|PowerPoint,6.0,12.1,Bachelor's,2,8.05,103.5,0.055,8.04,0.485,0.444,0.226,confident,0.452,Male,36-45,1
+C0074,Noah Anderson 73,noah.anderson.73@example.com,Data Scientist,PyTorch|Tableau|Statistics|SQL,4.0,4.2,PhD,4,6.52,133.5,0.024,4.4,0.302,0.549,0.016,confident,0.868,Non-binary,18-25,0
+C0075,Olivia Thomas 74,olivia.thomas.74@example.com,General,Leadership|PowerPoint|Agile|Problem Solving|SQL|Project Management|Excel,7.0,13.6,Bachelor's,2,8.82,107.3,0.137,8.72,0.442,0.572,0.124,confident,0.626,Male,46+,0
+C0076,Alice Johnson 75,alice.johnson.75@example.com,Software Engineer,Node.js|Python|Kubernetes|SQL|Git,5.0,9.7,Bachelor's,2,3.96,123.0,0.124,7.87,0.069,0.482,0.135,happy,0.889,Male,36-45,1
+C0077,Bob Smith 76,bob.smith.76@example.com,Software Engineer,SQL|REST APIs|AWS|Python,4.0,11.6,Bachelor's,2,5.11,103.8,0.063,8.56,0.229,0.244,0.272,happy,0.711,Non-binary,26-35,0
+C0078,Carol Williams 77,carol.williams.77@example.com,General,PowerPoint|Problem Solving|Communication|Agile,4.0,5.3,PhD,4,4.31,153.5,0.079,5.52,0.477,0.418,0.236,happy,0.554,Female,18-25,0
+C0079,David Brown 78,david.brown.78@example.com,General,Teamwork|PowerPoint|Communication|Project Management|SQL|Problem Solving,6.0,3.6,High School,1,8.4,158.8,0.05,3.31,0.273,0.525,0.053,confident,0.938,Female,26-35,0
+C0080,Eva Martinez 79,eva.martinez.79@example.com,Software Engineer,Git|Python|Docker,3.0,3.0,Bachelor's,2,9.2,125.2,0.047,5.79,0.408,0.389,0.011,neutral,0.486,Male,36-45,0
+C0081,Frank Lee 80,frank.lee.80@example.com,Data Scientist,PyTorch|SQL|Statistics,3.0,11.1,PhD,4,5.37,114.9,0.104,5.57,0.399,0.307,0.025,confident,0.351,Non-binary,26-35,0
+C0082,Grace Kim 81,grace.kim.81@example.com,General,Teamwork|Leadership|Python|Project Management|Agile,5.0,4.4,PhD,4,7.22,134.1,0.103,5.46,0.021,0.548,0.106,confident,0.478,Male,18-25,0
+C0083,Henry Patel 82,henry.patel.82@example.com,General,Problem Solving|Teamwork|Project Management|Communication|Leadership|PowerPoint|Excel|Agile,8.0,1.9,Bachelor's,2,8.45,129.3,0.057,6.97,0.303,0.472,0.285,anxious,0.589,Male,26-35,1
+C0084,Irene Chen 83,irene.chen.83@example.com,General,Problem Solving|Teamwork|PowerPoint|Leadership|Communication,5.0,0.4,Bachelor's,2,6.49,131.0,0.084,4.83,0.13,0.379,0.299,anxious,0.751,Female,26-35,0
+C0085,James Wilson 84,james.wilson.84@example.com,Software Engineer,Java|Git|React|Kubernetes,4.0,6.7,High School,1,8.67,177.4,0.148,7.67,0.355,0.42,0.087,anxious,0.853,Non-binary,26-35,0
+C0086,Karen Davis 85,karen.davis.85@example.com,Data Scientist,Deep Learning|R|NLP|SQL|Statistics|PyTorch|Tableau,7.0,0.4,Master's,3,6.27,178.6,0.019,9.19,0.033,0.359,0.215,confident,0.642,Female,18-25,0
+C0087,Liam Moore 86,liam.moore.86@example.com,Software Engineer,Java|Git|SQL|Kubernetes|Docker,5.0,5.2,Bachelor's,2,8.37,110.3,0.075,9.08,0.416,0.407,0.091,neutral,0.51,Non-binary,26-35,0
+C0088,Mia Taylor 87,mia.taylor.87@example.com,Data Scientist,TensorFlow|R|NLP|Statistics|PyTorch|Tableau|Machine Learning,7.0,1.9,Master's,3,7.3,107.5,0.096,7.14,0.29,0.268,0.187,anxious,0.848,Non-binary,18-25,0
+C0089,Noah Anderson 88,noah.anderson.88@example.com,Software Engineer,Python|Docker|Node.js,3.0,11.5,PhD,4,7.33,102.4,0.133,6.82,0.321,0.321,0.073,confident,0.493,Male,18-25,0
+C0090,Olivia Thomas 89,olivia.thomas.89@example.com,Software Engineer,AWS|Git|SQL|Java|React|Docker,6.0,2.2,Master's,3,8.14,168.9,0.146,3.92,0.185,0.425,0.096,confident,0.38,Female,26-35,0
+C0091,Alice Johnson 90,alice.johnson.90@example.com,Software Engineer,Python|Docker|AWS,3.0,13.0,PhD,4,4.74,169.2,0.024,5.29,0.289,0.325,0.229,confident,0.947,Female,46+,0
+C0092,Bob Smith 91,bob.smith.91@example.com,Data Scientist,Python|R|SQL|TensorFlow|Deep Learning|Statistics,6.0,3.2,Master's,3,3.34,122.5,0.09,8.9,0.336,0.314,0.002,happy,0.58,Female,36-45,0
+C0093,Carol Williams 92,carol.williams.92@example.com,Data Scientist,Python|SQL|NLP|TensorFlow|Statistics,5.0,2.9,Master's,3,3.51,140.3,0.115,4.96,0.495,0.472,0.036,happy,0.556,Female,36-45,0
+C0094,David Brown 93,david.brown.93@example.com,Software Engineer,REST APIs|SQL|AWS|Docker,4.0,0.6,High School,1,3.96,126.6,0.071,6.2,0.303,0.406,0.098,anxious,0.406,Non-binary,36-45,0
+C0095,Eva Martinez 94,eva.martinez.94@example.com,General,Python|Agile|SQL|Teamwork|PowerPoint,5.0,4.5,High School,1,5.58,153.9,0.147,7.09,0.398,0.49,0.206,happy,0.688,Female,26-35,0
+C0096,Frank Lee 95,frank.lee.95@example.com,General,Agile|SQL|Project Management,3.0,7.9,PhD,4,4.03,154.5,0.005,9.64,0.055,0.208,0.094,neutral,0.568,Male,46+,0
+C0097,Grace Kim 96,grace.kim.96@example.com,General,SQL|Communication|Project Management|PowerPoint|Leadership|Problem Solving|Agile,7.0,15.0,PhD,4,6.68,125.1,0.026,9.38,0.171,0.342,0.232,anxious,0.697,Male,26-35,1
+C0098,Henry Patel 97,henry.patel.97@example.com,Data Scientist,TensorFlow|Deep Learning|NLP|SQL|Machine Learning|R|Statistics,7.0,4.8,Master's,3,6.92,174.8,0.108,5.01,0.287,0.417,0.269,confident,0.832,Male,36-45,0
+C0099,Irene Chen 98,irene.chen.98@example.com,Software Engineer,Java|Kubernetes|Git|SQL|React,5.0,11.2,Bachelor's,2,4.41,143.1,0.14,7.87,0.069,0.446,0.176,neutral,0.333,Non-binary,26-35,0
+C0100,James Wilson 99,james.wilson.99@example.com,General,Communication|Leadership|Problem Solving|Project Management,4.0,10.8,High School,1,7.77,111.0,0.145,9.85,0.079,0.461,0.264,confident,0.61,Male,36-45,0
+C0101,Karen Davis 100,karen.davis.100@example.com,Data Scientist,Python|R|Deep Learning|TensorFlow|PyTorch,5.0,10.8,High School,1,9.39,114.0,0.132,4.23,0.46,0.599,0.119,confident,0.421,Non-binary,36-45,0
+C0102,Liam Moore 101,liam.moore.101@example.com,Software Engineer,Docker|Java|Kubernetes,3.0,4.3,PhD,4,9.22,110.7,0.076,4.91,0.404,0.332,0.219,anxious,0.767,Male,36-45,0
+C0103,Mia Taylor 102,mia.taylor.102@example.com,Data Scientist,Deep Learning|Machine Learning|SQL|Tableau|NLP|TensorFlow|Statistics,7.0,1.3,High School,1,4.29,111.2,0.049,4.74,0.13,0.294,0.226,anxious,0.496,Non-binary,18-25,0
+C0104,Noah Anderson 103,noah.anderson.103@example.com,Data Scientist,PyTorch|Deep Learning|Python|NLP|Tableau|Statistics|Machine Learning|SQL,8.0,6.1,Master's,3,7.83,151.1,0.141,5.57,0.11,0.583,0.143,confident,0.786,Non-binary,36-45,0
+C0105,Olivia Thomas 104,olivia.thomas.104@example.com,Data Scientist,Statistics|Tableau|Deep Learning|SQL|R|TensorFlow|Python|Machine Learning,8.0,6.7,Master's,3,3.55,145.1,0.009,6.83,0.253,0.429,0.045,anxious,0.855,Female,18-25,0
+C0106,Alice Johnson 105,alice.johnson.105@example.com,General,Agile|SQL|Leadership|PowerPoint,4.0,6.7,High School,1,6.17,141.1,0.069,3.4,0.231,0.523,0.217,confident,0.465,Male,26-35,0
+C0107,Bob Smith 106,bob.smith.106@example.com,General,Communication|Problem Solving|Teamwork,3.0,10.5,High School,1,9.54,105.5,0.14,3.22,0.204,0.508,0.23,confident,0.543,Female,46+,0
+C0108,Carol Williams 107,carol.williams.107@example.com,Data Scientist,R|Statistics|Machine Learning|PyTorch|Tableau|Python,6.0,2.7,PhD,4,6.7,158.2,0.033,3.02,0.011,0.319,0.202,confident,0.646,Male,26-35,0
+C0109,David Brown 108,david.brown.108@example.com,Data Scientist,Machine Learning|TensorFlow|Deep Learning|PyTorch|Python,5.0,0.5,PhD,4,7.3,174.9,0.133,4.68,0.034,0.438,0.134,happy,0.459,Male,46+,0
+C0110,Eva Martinez 109,eva.martinez.109@example.com,Data Scientist,Statistics|Deep Learning|Python|R,4.0,7.6,Master's,3,4.64,173.3,0.086,7.04,0.386,0.527,0.071,neutral,0.941,Non-binary,26-35,0
+C0111,Frank Lee 110,frank.lee.110@example.com,Data Scientist,TensorFlow|Python|Machine Learning|PyTorch|SQL,5.0,6.4,PhD,4,3.33,127.6,0.096,5.67,0.262,0.479,0.122,anxious,0.545,Non-binary,46+,0
+C0112,Grace Kim 111,grace.kim.111@example.com,Software Engineer,Docker|React|Git|Python,4.0,8.4,PhD,4,6.9,110.7,0.036,4.42,0.323,0.569,0.254,happy,0.648,Male,18-25,0
+C0113,Henry Patel 112,henry.patel.112@example.com,Data Scientist,NLP|Python|R|Tableau|TensorFlow|PyTorch,6.0,3.3,Bachelor's,2,9.09,126.6,0.144,3.11,0.469,0.585,0.035,confident,0.894,Non-binary,26-35,0
+C0114,Irene Chen 113,irene.chen.113@example.com,Data Scientist,Statistics|PyTorch|TensorFlow|Deep Learning,4.0,7.0,Master's,3,5.16,128.8,0.132,6.26,0.401,0.489,0.228,anxious,0.894,Female,36-45,1
+C0115,James Wilson 114,james.wilson.114@example.com,Data Scientist,NLP|Deep Learning|Machine Learning,3.0,0.2,PhD,4,5.07,115.7,0.035,6.99,0.123,0.42,0.283,anxious,0.467,Female,46+,0
+C0116,Karen Davis 115,karen.davis.115@example.com,Data Scientist,PyTorch|Machine Learning|Statistics|NLP,4.0,8.2,Bachelor's,2,9.42,143.4,0.096,3.41,0.017,0.539,0.284,happy,0.797,Female,26-35,0
+C0117,Liam Moore 116,liam.moore.116@example.com,General,Leadership|Project Management|Communication|Agile,4.0,7.6,Master's,3,3.42,151.0,0.14,9.39,0.33,0.206,0.16,confident,0.308,Non-binary,36-45,0
+C0118,Mia Taylor 117,mia.taylor.117@example.com,General,Communication|Python|Problem Solving|SQL|Leadership,5.0,1.6,High School,1,6.67,119.3,0.093,4.77,0.177,0.518,0.024,confident,0.598,Male,26-35,0
+C0119,Noah Anderson 118,noah.anderson.118@example.com,Data Scientist,R|Python|NLP|Deep Learning|SQL|PyTorch|TensorFlow|Statistics,8.0,9.6,Bachelor's,2,3.58,167.6,0.097,5.32,0.489,0.59,0.268,happy,0.449,Non-binary,46+,0
+C0120,Olivia Thomas 119,olivia.thomas.119@example.com,Data Scientist,R|TensorFlow|Python,3.0,2.7,Master's,3,3.11,116.6,0.022,8.74,0.41,0.572,0.09,neutral,0.668,Female,36-45,0
+C0121,Alice Johnson 120,alice.johnson.120@example.com,Data Scientist,Machine Learning|R|PyTorch|Python|SQL|Deep Learning|Statistics|Tableau,8.0,5.1,PhD,4,9.78,126.1,0.095,8.48,0.225,0.291,0.166,confident,0.581,Non-binary,46+,1
+C0122,Bob Smith 121,bob.smith.121@example.com,Software Engineer,Docker|Node.js|Java|Python|React|Git|SQL,7.0,10.7,Bachelor's,2,8.18,125.3,0.016,3.04,0.154,0.344,0.081,neutral,0.357,Female,46+,0
+C0123,Carol Williams 122,carol.williams.122@example.com,General,Python|Problem Solving|Leadership|Communication|Agile|Project Management|Teamwork,7.0,9.0,Master's,3,9.05,101.0,0.062,8.45,0.362,0.424,0.298,neutral,0.672,Male,46+,1
+C0124,David Brown 123,david.brown.123@example.com,Software Engineer,Docker|REST APIs|SQL|Node.js,4.0,2.2,Bachelor's,2,6.04,133.7,0.073,3.54,0.126,0.299,0.188,neutral,0.598,Male,36-45,0
+C0125,Eva Martinez 124,eva.martinez.124@example.com,Software Engineer,Kubernetes|AWS|REST APIs|Node.js|React|SQL,6.0,12.2,Bachelor's,2,5.1,148.3,0.104,6.35,0.089,0.359,0.096,confident,0.929,Male,36-45,1
+C0126,Frank Lee 125,frank.lee.125@example.com,Data Scientist,SQL|PyTorch|R|TensorFlow|Tableau,5.0,8.9,Bachelor's,2,7.77,144.0,0.143,6.23,0.354,0.375,0.087,happy,0.832,Female,46+,1
+C0127,Grace Kim 126,grace.kim.126@example.com,Software Engineer,Docker|Node.js|REST APIs|Kubernetes|Java|SQL|Git|Python,8.0,6.7,PhD,4,7.08,142.7,0.139,9.09,0.209,0.215,0.291,happy,0.371,Male,36-45,0
+C0128,Henry Patel 127,henry.patel.127@example.com,Software Engineer,REST APIs|Python|AWS|Git|React|Node.js|SQL|Docker,8.0,1.5,Bachelor's,2,6.57,141.5,0.087,7.03,0.223,0.356,0.232,neutral,0.524,Male,46+,0
+C0129,Irene Chen 128,irene.chen.128@example.com,Software Engineer,AWS|Java|SQL|REST APIs|Kubernetes,5.0,2.1,Master's,3,5.4,162.7,0.078,5.44,0.049,0.489,0.136,happy,0.495,Non-binary,18-25,0
+C0130,James Wilson 129,james.wilson.129@example.com,Software Engineer,Java|React|Node.js|Docker|REST APIs,5.0,8.3,Master's,3,6.92,176.7,0.035,5.84,0.092,0.456,0.13,happy,0.779,Male,46+,0
+C0131,Karen Davis 130,karen.davis.130@example.com,General,Problem Solving|Communication|Excel|Leadership|Project Management|Python,6.0,8.7,Bachelor's,2,5.56,115.8,0.017,7.69,0.245,0.586,0.094,confident,0.697,Non-binary,18-25,0
+C0132,Liam Moore 131,liam.moore.131@example.com,Data Scientist,Tableau|Machine Learning|TensorFlow|NLP|SQL,5.0,1.3,Bachelor's,2,5.19,119.1,0.018,5.61,0.071,0.355,0.179,confident,0.575,Female,26-35,0
+C0133,Mia Taylor 132,mia.taylor.132@example.com,General,SQL|PowerPoint|Project Management|Leadership,4.0,4.7,PhD,4,7.34,169.2,0.143,6.39,0.098,0.354,0.168,confident,0.566,Female,46+,0
+C0134,Noah Anderson 133,noah.anderson.133@example.com,General,SQL|Project Management|Leadership|PowerPoint|Communication|Agile,6.0,4.4,Master's,3,4.57,123.1,0.117,6.96,0.386,0.398,0.153,happy,0.474,Non-binary,36-45,0
+C0135,Olivia Thomas 134,olivia.thomas.134@example.com,General,SQL|Python|Excel,3.0,14.8,High School,1,8.15,152.3,0.037,9.12,0.016,0.305,0.259,happy,0.585,Male,26-35,0
+C0136,Alice Johnson 135,alice.johnson.135@example.com,Software Engineer,REST APIs|Kubernetes|AWS|Java|Docker|Git|SQL|Python,8.0,12.1,Master's,3,6.73,147.7,0.025,9.85,0.146,0.429,0.286,happy,0.388,Female,18-25,1
+C0137,Bob Smith 136,bob.smith.136@example.com,Data Scientist,Machine Learning|NLP|Deep Learning|R|PyTorch|Statistics|SQL|TensorFlow,8.0,5.9,Bachelor's,2,7.04,121.5,0.062,6.16,0.317,0.552,0.028,anxious,0.752,Female,46+,0
+C0138,Carol Williams 137,carol.williams.137@example.com,Data Scientist,NLP|Python|R|PyTorch|Deep Learning,5.0,9.5,Master's,3,8.95,163.7,0.06,9.78,0.412,0.398,0.097,anxious,0.52,Non-binary,26-35,1
+C0139,David Brown 138,david.brown.138@example.com,General,Teamwork|Communication|Python|SQL|Agile|Excel,6.0,0.2,Bachelor's,2,6.09,100.1,0.144,4.42,0.344,0.253,0.195,neutral,0.868,Female,18-25,0
+C0140,Eva Martinez 139,eva.martinez.139@example.com,General,PowerPoint|Leadership|Teamwork|SQL|Problem Solving,5.0,2.5,PhD,4,7.38,158.1,0.113,6.0,0.046,0.238,0.064,happy,0.386,Male,46+,0
+C0141,Frank Lee 140,frank.lee.140@example.com,Software Engineer,Kubernetes|Java|AWS,3.0,10.4,PhD,4,3.5,130.6,0.11,3.72,0.157,0.552,0.041,neutral,0.717,Non-binary,26-35,0
+C0142,Grace Kim 141,grace.kim.141@example.com,Software Engineer,REST APIs|Python|React|Node.js|Git|Java|Docker,7.0,13.8,PhD,4,9.02,106.9,0.015,8.27,0.295,0.354,0.289,anxious,0.814,Male,36-45,1
+C0143,Henry Patel 142,henry.patel.142@example.com,General,Excel|Python|PowerPoint,3.0,11.7,High School,1,8.94,152.7,0.045,6.62,0.255,0.499,0.089,happy,0.809,Male,46+,0
+C0144,Irene Chen 143,irene.chen.143@example.com,Data Scientist,Deep Learning|Tableau|R,3.0,7.9,High School,1,9.91,174.7,0.02,9.03,0.284,0.346,0.205,confident,0.92,Male,18-25,0
+C0145,James Wilson 144,james.wilson.144@example.com,General,Communication|PowerPoint|Excel,3.0,0.6,High School,1,9.64,131.8,0.043,7.99,0.384,0.369,0.121,neutral,0.48,Female,18-25,0
+C0146,Karen Davis 145,karen.davis.145@example.com,General,Project Management|Python|Teamwork|Excel,4.0,8.8,High School,1,5.17,135.0,0.143,4.67,0.122,0.57,0.035,happy,0.501,Non-binary,26-35,0
+C0147,Liam Moore 146,liam.moore.146@example.com,Software Engineer,React|Python|REST APIs,3.0,7.4,Master's,3,6.66,162.6,0.108,4.17,0.063,0.512,0.081,happy,0.801,Male,36-45,0
+C0148,Mia Taylor 147,mia.taylor.147@example.com,Data Scientist,Statistics|R|TensorFlow|PyTorch|Tableau,5.0,9.4,PhD,4,6.19,128.8,0.075,6.97,0.184,0.302,0.031,happy,0.448,Non-binary,18-25,0
+C0149,Noah Anderson 148,noah.anderson.148@example.com,Software Engineer,Node.js|Python|Git,3.0,5.5,Bachelor's,2,4.25,176.8,0.005,8.62,0.357,0.462,0.067,neutral,0.571,Non-binary,36-45,0
+C0150,Olivia Thomas 149,olivia.thomas.149@example.com,Data Scientist,NLP|PyTorch|R,3.0,7.5,High School,1,4.26,164.3,0.147,9.68,0.034,0.386,0.085,anxious,0.513,Non-binary,46+,0
+C0151,Alice Johnson 150,alice.johnson.150@example.com,Software Engineer,Node.js|Docker|SQL|Kubernetes|Git,5.0,3.6,Master's,3,7.14,139.5,0.116,4.37,0.45,0.504,0.074,happy,0.906,Male,26-35,0
+C0152,Bob Smith 151,bob.smith.151@example.com,General,Communication|Teamwork|Agile|Problem Solving|Python,5.0,5.6,Master's,3,3.73,142.4,0.036,6.44,0.03,0.599,0.213,happy,0.329,Male,46+,0
+C0153,Carol Williams 152,carol.williams.152@example.com,General,SQL|Leadership|Python|PowerPoint|Agile,5.0,9.6,PhD,4,3.52,145.4,0.065,9.75,0.118,0.304,0.095,confident,0.755,Non-binary,36-45,0
+C0154,David Brown 153,david.brown.153@example.com,Data Scientist,TensorFlow|Deep Learning|R|Tableau|SQL|NLP,6.0,1.6,High School,1,4.15,137.3,0.061,6.75,0.482,0.283,0.092,anxious,0.854,Male,26-35,0
+C0155,Eva Martinez 154,eva.martinez.154@example.com,General,Agile|Communication|Excel|Problem Solving|Project Management,5.0,2.2,Bachelor's,2,9.78,131.7,0.007,5.09,0.41,0.27,0.286,confident,0.661,Non-binary,26-35,0
+C0156,Frank Lee 155,frank.lee.155@example.com,Software Engineer,Java|React|REST APIs|Python|AWS|Git,6.0,2.0,PhD,4,5.61,150.4,0.097,7.08,0.129,0.525,0.007,happy,0.429,Non-binary,46+,0
+C0157,Grace Kim 156,grace.kim.156@example.com,Software Engineer,Kubernetes|Java|Python,3.0,14.1,High School,1,4.18,145.9,0.123,5.76,0.015,0.473,0.052,neutral,0.89,Female,36-45,1
+C0158,Henry Patel 157,henry.patel.157@example.com,Data Scientist,Python|Deep Learning|TensorFlow|Statistics,4.0,6.2,PhD,4,3.43,122.4,0.021,4.4,0.442,0.41,0.189,happy,0.943,Non-binary,36-45,0
+C0159,Irene Chen 158,irene.chen.158@example.com,Data Scientist,Tableau|PyTorch|Statistics|Deep Learning|Machine Learning|R|Python,7.0,4.8,Bachelor's,2,3.21,164.9,0.042,8.66,0.236,0.343,0.175,neutral,0.933,Male,26-35,0
+C0160,James Wilson 159,james.wilson.159@example.com,General,PowerPoint|Python|Communication|Problem Solving,4.0,14.9,Bachelor's,2,7.03,178.6,0.058,9.55,0.496,0.269,0.071,anxious,0.824,Non-binary,36-45,1
+C0161,Karen Davis 160,karen.davis.160@example.com,General,Teamwork|Project Management|Excel,3.0,12.6,PhD,4,6.79,114.0,0.006,3.39,0.301,0.208,0.143,anxious,0.897,Male,26-35,0
+C0162,Liam Moore 161,liam.moore.161@example.com,Data Scientist,Machine Learning|PyTorch|Python|Tableau|R|TensorFlow|Statistics|SQL,8.0,12.7,Master's,3,9.72,129.9,0.141,5.77,0.051,0.321,0.041,neutral,0.776,Female,46+,1
+C0163,Mia Taylor 162,mia.taylor.162@example.com,General,Project Management|Python|Teamwork|Leadership|SQL,5.0,8.8,Bachelor's,2,5.65,158.7,0.044,4.24,0.001,0.481,0.172,happy,0.418,Female,26-35,0
+C0164,Noah Anderson 163,noah.anderson.163@example.com,General,Leadership|SQL|Project Management|Python|Teamwork|Communication|Agile,7.0,5.2,Master's,3,4.18,170.8,0.013,7.96,0.32,0.555,0.134,anxious,0.436,Non-binary,18-25,0
+C0165,Olivia Thomas 164,olivia.thomas.164@example.com,Data Scientist,R|Python|Statistics|Deep Learning|SQL,5.0,11.0,Bachelor's,2,9.19,139.4,0.057,6.82,0.051,0.392,0.259,neutral,0.406,Male,18-25,1
+C0166,Alice Johnson 165,alice.johnson.165@example.com,Data Scientist,PyTorch|TensorFlow|R,3.0,1.1,Bachelor's,2,9.22,112.9,0.011,9.59,0.489,0.335,0.296,confident,0.758,Female,26-35,0
+C0167,Bob Smith 166,bob.smith.166@example.com,General,Project Management|Communication|Leadership|Agile|SQL|Teamwork,6.0,6.1,Master's,3,7.62,123.8,0.014,5.75,0.275,0.396,0.016,happy,0.578,Female,46+,0
+C0168,Carol Williams 167,carol.williams.167@example.com,Software Engineer,Python|Node.js|React,3.0,9.6,High School,1,6.31,109.2,0.118,6.3,0.447,0.306,0.193,confident,0.42,Female,36-45,0
+C0169,David Brown 168,david.brown.168@example.com,Software Engineer,Python|Docker|Git|Node.js|React|Java,6.0,12.6,High School,1,4.06,155.7,0.015,7.68,0.404,0.366,0.227,neutral,0.66,Female,46+,0
+C0170,Eva Martinez 169,eva.martinez.169@example.com,General,SQL|Excel|Agile|Project Management|Communication|Python|Teamwork|Problem Solving,8.0,8.6,Bachelor's,2,3.84,160.6,0.026,9.89,0.486,0.523,0.038,confident,0.351,Non-binary,46+,0
+C0171,Frank Lee 170,frank.lee.170@example.com,Software Engineer,React|Docker|Kubernetes|Git|Python|AWS|Node.js|REST APIs,8.0,6.0,Master's,3,9.0,141.6,0.138,3.09,0.35,0.435,0.235,happy,0.569,Male,18-25,0
+C0172,Grace Kim 171,grace.kim.171@example.com,Software Engineer,Java|Docker|Kubernetes|Node.js|React|AWS|SQL,7.0,8.6,PhD,4,3.26,122.0,0.022,7.26,0.347,0.216,0.267,anxious,0.749,Male,46+,0
+C0173,Henry Patel 172,henry.patel.172@example.com,Data Scientist,Python|PyTorch|TensorFlow|Machine Learning|SQL,5.0,12.6,High School,1,9.81,118.2,0.045,8.21,0.387,0.328,0.219,happy,0.422,Male,46+,0
+C0174,Irene Chen 173,irene.chen.173@example.com,General,Python|Teamwork|Communication|PowerPoint|Leadership|SQL,6.0,4.7,PhD,4,3.95,168.1,0.132,3.2,0.096,0.533,0.251,neutral,0.321,Male,36-45,0
+C0175,James Wilson 174,james.wilson.174@example.com,General,PowerPoint|Teamwork|SQL|Agile,4.0,6.0,High School,1,7.77,119.4,0.073,6.12,0.48,0.39,0.165,anxious,0.406,Female,18-25,0
+C0176,Karen Davis 175,karen.davis.175@example.com,Data Scientist,SQL|Python|Machine Learning,3.0,12.8,Bachelor's,2,9.0,151.8,0.102,4.88,0.205,0.208,0.234,happy,0.608,Male,26-35,0
+C0177,Liam Moore 176,liam.moore.176@example.com,General,Excel|PowerPoint|Python,3.0,10.7,Master's,3,5.97,130.1,0.052,4.76,0.233,0.471,0.247,confident,0.68,Male,36-45,0
+C0178,Mia Taylor 177,mia.taylor.177@example.com,General,Agile|PowerPoint|Python|Teamwork|Communication|Excel|Problem Solving|Leadership,8.0,14.8,Master's,3,9.03,120.9,0.107,9.25,0.149,0.26,0.23,happy,0.824,Non-binary,46+,1
+C0179,Noah Anderson 178,noah.anderson.178@example.com,General,Project Management|Communication|SQL|Agile|Problem Solving,5.0,13.6,PhD,4,5.72,102.8,0.106,7.0,0.095,0.491,0.067,confident,0.889,Non-binary,36-45,1
+C0180,Olivia Thomas 179,olivia.thomas.179@example.com,General,Project Management|Python|Agile|SQL|Communication,5.0,7.1,Master's,3,8.08,144.7,0.137,9.63,0.45,0.462,0.067,neutral,0.784,Female,46+,1
+C0181,Alice Johnson 180,alice.johnson.180@example.com,Data Scientist,TensorFlow|NLP|Tableau|SQL|Python,5.0,7.1,High School,1,6.31,115.6,0.018,7.76,0.265,0.365,0.261,neutral,0.389,Male,36-45,0
+C0182,Bob Smith 181,bob.smith.181@example.com,Data Scientist,Tableau|Machine Learning|PyTorch|SQL|NLP|R|Python,7.0,7.3,Bachelor's,2,5.19,104.6,0.068,4.47,0.387,0.431,0.048,happy,0.384,Female,46+,0
+C0183,Carol Williams 182,carol.williams.182@example.com,Data Scientist,Tableau|SQL|Python|NLP|TensorFlow|R,6.0,11.0,High School,1,9.24,160.5,0.08,3.13,0.002,0.493,0.068,anxious,0.503,Male,46+,0
+C0184,David Brown 183,david.brown.183@example.com,General,PowerPoint|Project Management|Leadership|Problem Solving|Communication|Python|Agile,7.0,6.8,Master's,3,6.04,154.9,0.02,9.97,0.245,0.5,0.049,confident,0.312,Male,26-35,1
+C0185,Eva Martinez 184,eva.martinez.184@example.com,Software Engineer,Python|SQL|React|REST APIs|Git|AWS|Node.js|Kubernetes,8.0,3.8,High School,1,7.16,103.8,0.016,8.85,0.024,0.246,0.133,happy,0.656,Female,26-35,0
+C0186,Frank Lee 185,frank.lee.185@example.com,Software Engineer,Python|Docker|AWS|Kubernetes|REST APIs|SQL|React|Node.js,8.0,9.1,Bachelor's,2,5.93,171.9,0.077,7.32,0.141,0.514,0.149,neutral,0.806,Non-binary,26-35,1
+C0187,Grace Kim 186,grace.kim.186@example.com,Data Scientist,SQL|TensorFlow|Machine Learning|Python|Statistics|Deep Learning|R|Tableau,8.0,14.0,Master's,3,4.64,101.0,0.013,3.77,0.287,0.398,0.285,happy,0.77,Male,36-45,1
+C0188,Henry Patel 187,henry.patel.187@example.com,General,SQL|PowerPoint|Python|Excel,4.0,0.8,Bachelor's,2,9.12,168.2,0.054,7.74,0.213,0.246,0.255,happy,0.306,Male,26-35,0
+C0189,Irene Chen 188,irene.chen.188@example.com,Data Scientist,Tableau|TensorFlow|R|Machine Learning|SQL,5.0,2.7,PhD,4,5.8,136.5,0.125,7.83,0.239,0.369,0.266,neutral,0.373,Non-binary,18-25,0
+C0190,James Wilson 189,james.wilson.189@example.com,Software Engineer,AWS|Git|SQL,3.0,2.7,PhD,4,8.45,148.9,0.129,9.16,0.364,0.557,0.145,confident,0.373,Female,46+,0
+C0191,Karen Davis 190,karen.davis.190@example.com,Software Engineer,Docker|Kubernetes|Python,3.0,10.6,Bachelor's,2,9.85,153.6,0.051,6.66,0.35,0.238,0.199,neutral,0.613,Non-binary,46+,0
+C0192,Liam Moore 191,liam.moore.191@example.com,Software Engineer,REST APIs|Python|SQL|Kubernetes|Java|Docker|Node.js,7.0,12.8,Bachelor's,2,3.52,139.3,0.036,9.79,0.025,0.289,0.193,confident,0.831,Male,46+,1
+C0193,Mia Taylor 192,mia.taylor.192@example.com,Data Scientist,Tableau|R|NLP|Deep Learning|Machine Learning|Python|SQL,7.0,11.2,High School,1,3.72,133.0,0.084,3.0,0.045,0.442,0.186,anxious,0.879,Non-binary,26-35,0
+C0194,Noah Anderson 193,noah.anderson.193@example.com,General,SQL|Teamwork|Python|Problem Solving|Communication|Leadership|Excel|PowerPoint,8.0,8.4,PhD,4,8.02,129.1,0.068,3.68,0.329,0.201,0.107,anxious,0.656,Female,18-25,0
+C0195,Olivia Thomas 194,olivia.thomas.194@example.com,Software Engineer,Git|React|AWS|Python,4.0,3.8,Bachelor's,2,4.31,174.4,0.059,6.2,0.391,0.487,0.032,confident,0.33,Non-binary,18-25,0
+C0196,Alice Johnson 195,alice.johnson.195@example.com,Data Scientist,NLP|Statistics|Machine Learning|Deep Learning|Python|TensorFlow,6.0,11.0,PhD,4,8.87,138.6,0.076,9.45,0.089,0.431,0.219,neutral,0.367,Non-binary,36-45,1
+C0197,Bob Smith 196,bob.smith.196@example.com,General,Problem Solving|Excel|PowerPoint|Python|Project Management|Teamwork,6.0,6.8,Bachelor's,2,3.97,148.2,0.133,6.59,0.422,0.419,0.094,neutral,0.431,Non-binary,36-45,0
+C0198,Carol Williams 197,carol.williams.197@example.com,General,Project Management|Agile|Teamwork|SQL|Communication,5.0,11.4,PhD,4,7.08,175.4,0.107,7.72,0.447,0.414,0.263,confident,0.825,Non-binary,18-25,1
+C0199,David Brown 198,david.brown.198@example.com,Software Engineer,React|Python|SQL|Java|REST APIs|AWS,6.0,14.8,Master's,3,4.02,105.0,0.118,4.43,0.271,0.343,0.136,neutral,0.783,Non-binary,46+,1
+C0200,Eva Martinez 199,eva.martinez.199@example.com,Software Engineer,Docker|Python|AWS|Node.js|Git|React|SQL,7.0,0.2,Master's,3,4.42,169.5,0.129,6.1,0.113,0.454,0.213,anxious,0.791,Non-binary,26-35,0
+C0201,Frank Lee 200,frank.lee.200@example.com,General,PowerPoint|SQL|Project Management|Teamwork,4.0,1.1,Bachelor's,2,8.15,109.5,0.006,4.95,0.132,0.264,0.254,happy,0.515,Non-binary,26-35,0
+C0202,Grace Kim 201,grace.kim.201@example.com,Software Engineer,Kubernetes|Python|Docker|Node.js,4.0,11.8,Master's,3,3.51,156.6,0.079,9.7,0.26,0.515,0.048,confident,0.36,Male,26-35,0
+C0203,Henry Patel 202,henry.patel.202@example.com,General,Teamwork|Agile|PowerPoint|Leadership|SQL,5.0,8.0,High School,1,3.8,127.7,0.036,7.5,0.459,0.298,0.012,anxious,0.548,Male,46+,0
+C0204,Irene Chen 203,irene.chen.203@example.com,Data Scientist,TensorFlow|Python|PyTorch|NLP|SQL|Deep Learning|Tableau,7.0,0.7,Bachelor's,2,5.24,106.6,0.014,9.8,0.387,0.413,0.188,neutral,0.736,Male,46+,0
+C0205,James Wilson 204,james.wilson.204@example.com,Software Engineer,SQL|AWS|Java|Kubernetes,4.0,10.3,High School,1,6.21,126.5,0.013,3.38,0.397,0.423,0.172,neutral,0.892,Female,46+,0
+C0206,Karen Davis 205,karen.davis.205@example.com,Data Scientist,SQL|NLP|PyTorch|Python|Deep Learning|Statistics|TensorFlow|Machine Learning,8.0,10.8,High School,1,8.29,146.8,0.105,3.51,0.464,0.242,0.236,anxious,0.694,Female,46+,0
+C0207,Liam Moore 206,liam.moore.206@example.com,Data Scientist,Python|Tableau|Machine Learning|TensorFlow|R|PyTorch,6.0,11.2,Master's,3,9.72,111.5,0.102,9.4,0.398,0.492,0.112,happy,0.66,Non-binary,26-35,1
+C0208,Mia Taylor 207,mia.taylor.207@example.com,Software Engineer,Python|AWS|Java,3.0,4.6,Master's,3,4.48,172.5,0.128,4.0,0.092,0.447,0.076,happy,0.418,Non-binary,18-25,0
+C0209,Noah Anderson 208,noah.anderson.208@example.com,General,Python|Leadership|PowerPoint|Teamwork|Communication|Project Management,6.0,1.5,PhD,4,9.66,128.6,0.101,4.64,0.143,0.228,0.058,confident,0.593,Non-binary,36-45,0
+C0210,Olivia Thomas 209,olivia.thomas.209@example.com,General,Project Management|Teamwork|Python|Excel|Leadership|Communication|Agile,7.0,3.7,Bachelor's,2,7.99,151.3,0.042,5.52,0.34,0.333,0.144,confident,0.533,Female,46+,1
+C0211,Alice Johnson 210,alice.johnson.210@example.com,General,Project Management|Leadership|PowerPoint,3.0,12.9,Bachelor's,2,9.24,115.7,0.11,7.39,0.364,0.557,0.255,happy,0.828,Non-binary,46+,1
+C0212,Bob Smith 211,bob.smith.211@example.com,General,Communication|Python|PowerPoint|SQL,4.0,13.4,PhD,4,7.58,111.9,0.059,9.24,0.295,0.543,0.04,happy,0.558,Non-binary,18-25,1
+C0213,Carol Williams 212,carol.williams.212@example.com,General,Agile|Project Management|Python|Excel,4.0,2.4,Bachelor's,2,8.15,138.7,0.054,4.53,0.244,0.225,0.111,happy,0.735,Non-binary,36-45,0
+C0214,David Brown 213,david.brown.213@example.com,Data Scientist,Tableau|Python|Statistics|PyTorch|Machine Learning|NLP,6.0,10.6,Master's,3,8.84,121.1,0.082,4.22,0.327,0.346,0.196,happy,0.636,Female,26-35,1
+C0215,Eva Martinez 214,eva.martinez.214@example.com,General,Teamwork|Agile|SQL|Problem Solving|Excel|PowerPoint,6.0,0.1,Bachelor's,2,6.08,118.4,0.077,4.97,0.075,0.263,0.181,happy,0.73,Female,36-45,0
+C0216,Frank Lee 215,frank.lee.215@example.com,General,SQL|Agile|Python,3.0,3.2,Bachelor's,2,7.53,132.9,0.037,3.9,0.296,0.254,0.154,neutral,0.336,Female,26-35,0
+C0217,Grace Kim 216,grace.kim.216@example.com,General,Agile|Communication|PowerPoint|Python|Leadership|Excel,6.0,9.1,PhD,4,9.07,113.6,0.125,7.21,0.397,0.528,0.055,anxious,0.409,Non-binary,36-45,0
+C0218,Henry Patel 217,henry.patel.217@example.com,Data Scientist,NLP|R|Deep Learning|Tableau|SQL|Statistics|Python,7.0,0.2,PhD,4,8.79,148.4,0.027,9.31,0.3,0.551,0.159,happy,0.361,Non-binary,26-35,0
+C0219,Irene Chen 218,irene.chen.218@example.com,General,Communication|Problem Solving|Python|Project Management|Agile|PowerPoint|Excel,7.0,3.4,PhD,4,8.53,130.5,0.088,8.19,0.381,0.479,0.029,neutral,0.465,Male,18-25,0
+C0220,James Wilson 219,james.wilson.219@example.com,Data Scientist,Statistics|SQL|TensorFlow|R|Python|PyTorch|Tableau,7.0,7.8,PhD,4,7.58,155.0,0.047,5.54,0.077,0.461,0.076,confident,0.667,Non-binary,36-45,1
+C0221,Karen Davis 220,karen.davis.220@example.com,General,Excel|Problem Solving|SQL|Leadership|Project Management|PowerPoint,6.0,8.3,Master's,3,9.92,146.2,0.116,5.79,0.069,0.546,0.036,neutral,0.59,Non-binary,26-35,1
+C0222,Liam Moore 221,liam.moore.221@example.com,Software Engineer,SQL|AWS|Kubernetes|REST APIs,4.0,8.3,High School,1,4.13,177.2,0.001,3.64,0.073,0.57,0.131,happy,0.471,Female,18-25,0
+C0223,Mia Taylor 222,mia.taylor.222@example.com,General,Problem Solving|Agile|PowerPoint,3.0,10.7,High School,1,9.62,165.6,0.096,6.07,0.101,0.463,0.241,anxious,0.427,Non-binary,26-35,0
+C0224,Noah Anderson 223,noah.anderson.223@example.com,General,Communication|Teamwork|Excel|Python,4.0,0.0,Bachelor's,2,3.61,122.1,0.06,7.69,0.203,0.28,0.005,happy,0.897,Non-binary,36-45,0
+C0225,Olivia Thomas 224,olivia.thomas.224@example.com,General,Agile|Teamwork|Python|Problem Solving|Project Management|Leadership|PowerPoint,7.0,6.8,PhD,4,7.02,120.9,0.061,3.75,0.036,0.318,0.284,anxious,0.869,Non-binary,36-45,0
+C0226,Alice Johnson 225,alice.johnson.225@example.com,General,Problem Solving|SQL|Excel|Agile|Project Management|Python,6.0,10.2,High School,1,6.37,120.6,0.057,8.52,0.11,0.48,0.24,confident,0.921,Non-binary,18-25,1
+C0227,Bob Smith 226,bob.smith.226@example.com,General,Excel|PowerPoint|Leadership|Agile|Teamwork,5.0,11.2,Master's,3,3.53,174.5,0.071,5.47,0.447,0.308,0.284,neutral,0.624,Male,26-35,0
+C0228,Carol Williams 227,carol.williams.227@example.com,General,PowerPoint|Excel|Python|Leadership,4.0,12.5,Master's,3,4.09,108.5,0.138,7.73,0.332,0.446,0.229,happy,0.851,Female,36-45,0
+C0229,David Brown 228,david.brown.228@example.com,Data Scientist,TensorFlow|Tableau|Machine Learning|SQL|NLP|Statistics|Deep Learning,7.0,3.3,Bachelor's,2,3.38,163.9,0.072,6.79,0.251,0.357,0.206,neutral,0.597,Male,46+,0
+C0230,Eva Martinez 229,eva.martinez.229@example.com,Data Scientist,Python|NLP|Deep Learning|Tableau|TensorFlow|Statistics|Machine Learning|R,8.0,9.2,Master's,3,4.31,121.0,0.04,9.71,0.172,0.274,0.127,confident,0.755,Female,36-45,1
+C0231,Frank Lee 230,frank.lee.230@example.com,Data Scientist,Tableau|Machine Learning|Statistics|TensorFlow|PyTorch,5.0,3.4,High School,1,8.05,164.3,0.083,8.99,0.098,0.52,0.222,confident,0.824,Male,46+,0
+C0232,Grace Kim 231,grace.kim.231@example.com,Data Scientist,Statistics|NLP|PyTorch|SQL,4.0,7.3,Master's,3,6.93,145.4,0.06,7.83,0.03,0.526,0.143,happy,0.592,Female,36-45,0
+C0233,Henry Patel 232,henry.patel.232@example.com,Data Scientist,Statistics|NLP|TensorFlow|Machine Learning|Python,5.0,6.2,Master's,3,9.07,177.0,0.03,7.03,0.325,0.27,0.234,anxious,0.511,Non-binary,46+,0
+C0234,Irene Chen 233,irene.chen.233@example.com,General,Leadership|Problem Solving|PowerPoint|Excel|Teamwork|Agile,6.0,13.0,Master's,3,5.95,149.0,0.061,9.35,0.04,0.337,0.094,anxious,0.762,Non-binary,46+,1
+C0235,James Wilson 234,james.wilson.234@example.com,Data Scientist,PyTorch|Statistics|Tableau|Deep Learning|R|NLP,6.0,12.8,Bachelor's,2,8.09,153.0,0.141,7.9,0.04,0.267,0.031,happy,0.909,Female,18-25,1
+C0236,Karen Davis 235,karen.davis.235@example.com,Software Engineer,SQL|Java|REST APIs|React|Docker|Git,6.0,1.3,PhD,4,5.17,119.8,0.043,7.39,0.066,0.535,0.009,anxious,0.859,Female,46+,0
+C0237,Liam Moore 236,liam.moore.236@example.com,Data Scientist,TensorFlow|Statistics|Tableau|R|PyTorch|NLP|SQL,7.0,8.9,PhD,4,7.42,150.9,0.085,6.66,0.32,0.324,0.104,neutral,0.823,Female,36-45,0
+C0238,Mia Taylor 237,mia.taylor.237@example.com,Data Scientist,TensorFlow|Machine Learning|NLP|Python|SQL|Tableau,6.0,12.2,Bachelor's,2,5.41,137.5,0.001,9.45,0.473,0.391,0.003,confident,0.819,Non-binary,26-35,1
+C0239,Noah Anderson 238,noah.anderson.238@example.com,Software Engineer,Kubernetes|Node.js|AWS|Docker|SQL|REST APIs|Java,7.0,2.4,PhD,4,8.8,117.6,0.012,7.38,0.258,0.52,0.184,anxious,0.485,Non-binary,36-45,0
+C0240,Olivia Thomas 239,olivia.thomas.239@example.com,Data Scientist,R|Machine Learning|Statistics|Tableau,4.0,1.7,PhD,4,7.32,121.8,0.093,4.31,0.01,0.22,0.16,neutral,0.932,Female,36-45,0
+C0241,Alice Johnson 240,alice.johnson.240@example.com,Software Engineer,Git|Python|Node.js|SQL|Java|AWS|REST APIs|Docker,8.0,5.1,Master's,3,8.5,139.9,0.056,7.88,0.016,0.232,0.225,neutral,0.336,Female,18-25,0
+C0242,Bob Smith 241,bob.smith.241@example.com,General,Project Management|Excel|PowerPoint|Problem Solving|Python|Communication,6.0,1.8,Bachelor's,2,5.69,178.0,0.037,9.96,0.1,0.494,0.028,neutral,0.607,Non-binary,36-45,0
+C0243,Carol Williams 242,carol.williams.242@example.com,Data Scientist,Python|Statistics|R|Machine Learning,4.0,7.2,Master's,3,4.39,171.0,0.13,4.52,0.056,0.453,0.097,neutral,0.816,Non-binary,18-25,0
+C0244,David Brown 243,david.brown.243@example.com,Data Scientist,Python|NLP|Tableau|PyTorch,4.0,8.9,Master's,3,8.4,119.9,0.075,7.8,0.169,0.588,0.228,happy,0.339,Non-binary,26-35,0
+C0245,Eva Martinez 244,eva.martinez.244@example.com,General,Leadership|Project Management|SQL|Agile|Python|PowerPoint|Teamwork,7.0,12.1,PhD,4,8.13,101.7,0.057,8.07,0.125,0.216,0.212,anxious,0.653,Female,26-35,1
+C0246,Frank Lee 245,frank.lee.245@example.com,General,Python|Teamwork|Agile|SQL,4.0,7.0,Bachelor's,2,3.48,112.4,0.044,4.84,0.184,0.2,0.191,confident,0.777,Male,36-45,0
+C0247,Grace Kim 246,grace.kim.246@example.com,General,Teamwork|Leadership|Problem Solving|Python,4.0,7.9,PhD,4,8.36,112.3,0.042,5.87,0.161,0.239,0.198,happy,0.843,Male,26-35,0
+C0248,Henry Patel 247,henry.patel.247@example.com,Software Engineer,Java|Git|Node.js|Python,4.0,0.5,PhD,4,7.61,142.1,0.105,4.79,0.183,0.442,0.021,neutral,0.726,Male,46+,0
+C0249,Irene Chen 248,irene.chen.248@example.com,General,Teamwork|Python|Problem Solving,3.0,12.3,High School,1,8.77,121.3,0.006,3.49,0.152,0.578,0.288,happy,0.366,Male,46+,0
+C0250,James Wilson 249,james.wilson.249@example.com,Software Engineer,SQL|Node.js|React|Docker,4.0,11.2,PhD,4,8.22,161.3,0.086,7.72,0.351,0.371,0.031,neutral,0.657,Non-binary,36-45,1
+C0251,Karen Davis 250,karen.davis.250@example.com,General,Python|SQL|Teamwork|Project Management,4.0,8.3,Master's,3,8.91,133.0,0.095,8.78,0.162,0.296,0.164,confident,0.798,Non-binary,36-45,0
+C0252,Liam Moore 251,liam.moore.251@example.com,Data Scientist,Tableau|SQL|Python|PyTorch|NLP|Machine Learning,6.0,8.9,Bachelor's,2,9.95,124.1,0.045,4.55,0.428,0.209,0.247,anxious,0.897,Non-binary,26-35,1
+C0253,Mia Taylor 252,mia.taylor.252@example.com,Software Engineer,Git|Kubernetes|React,3.0,2.1,Master's,3,9.23,120.0,0.038,5.1,0.285,0.428,0.065,happy,0.77,Female,26-35,0
+C0254,Noah Anderson 253,noah.anderson.253@example.com,Data Scientist,NLP|R|TensorFlow|Python|PyTorch|Tableau|Deep Learning|SQL,8.0,11.7,Master's,3,5.44,165.4,0.062,9.07,0.435,0.291,0.196,happy,0.712,Non-binary,46+,1
+C0255,Olivia Thomas 254,olivia.thomas.254@example.com,Software Engineer,SQL|Python|Kubernetes|Docker|AWS,5.0,2.2,Bachelor's,2,4.07,153.9,0.15,9.8,0.376,0.43,0.027,confident,0.488,Female,26-35,0
+C0256,Alice Johnson 255,alice.johnson.255@example.com,Software Engineer,Java|Git|Python|Docker|Node.js,5.0,3.9,PhD,4,6.51,161.9,0.02,3.94,0.28,0.395,0.196,neutral,0.665,Non-binary,26-35,0
+C0257,Bob Smith 256,bob.smith.256@example.com,Software Engineer,Docker|AWS|Kubernetes,3.0,10.3,High School,1,3.79,133.1,0.055,4.33,0.172,0.462,0.231,neutral,0.942,Non-binary,46+,0
+C0258,Carol Williams 257,carol.williams.257@example.com,General,SQL|Communication|Excel|Leadership,4.0,10.3,Bachelor's,2,8.3,168.2,0.017,3.38,0.474,0.571,0.261,anxious,0.309,Non-binary,18-25,0
+C0259,David Brown 258,david.brown.258@example.com,Data Scientist,Tableau|Python|PyTorch|R|NLP|TensorFlow,6.0,3.2,Master's,3,6.84,149.8,0.149,7.87,0.334,0.351,0.272,happy,0.466,Male,36-45,0
+C0260,Eva Martinez 259,eva.martinez.259@example.com,Software Engineer,REST APIs|Docker|Python|Node.js|Kubernetes|Git|SQL|Java,8.0,9.9,Master's,3,9.05,101.5,0.13,7.55,0.116,0.352,0.293,happy,0.888,Female,18-25,1
+C0261,Frank Lee 260,frank.lee.260@example.com,Software Engineer,SQL|Git|Python|REST APIs,4.0,3.7,Master's,3,5.33,131.5,0.024,5.43,0.176,0.45,0.071,anxious,0.828,Non-binary,36-45,0
+C0262,Grace Kim 261,grace.kim.261@example.com,Data Scientist,Statistics|TensorFlow|Deep Learning,3.0,2.3,PhD,4,7.6,107.0,0.057,9.72,0.306,0.45,0.068,neutral,0.672,Female,36-45,0
+C0263,Henry Patel 262,henry.patel.262@example.com,General,SQL|Python|Project Management|Leadership|Teamwork,5.0,2.1,Bachelor's,2,9.04,124.7,0.106,6.67,0.068,0.598,0.293,neutral,0.727,Non-binary,26-35,0
+C0264,Irene Chen 263,irene.chen.263@example.com,Data Scientist,Statistics|NLP|R,3.0,2.8,Bachelor's,2,8.09,161.2,0.132,5.9,0.206,0.377,0.28,anxious,0.399,Male,18-25,0
+C0265,James Wilson 264,james.wilson.264@example.com,Software Engineer,Python|Docker|Node.js|SQL,4.0,3.5,High School,1,5.51,155.1,0.071,6.52,0.302,0.485,0.112,confident,0.619,Male,26-35,0
+C0266,Karen Davis 265,karen.davis.265@example.com,Software Engineer,Python|AWS|REST APIs|React,4.0,14.3,Bachelor's,2,8.2,179.1,0.114,3.46,0.464,0.594,0.26,confident,0.747,Female,26-35,0
+C0267,Liam Moore 266,liam.moore.266@example.com,Data Scientist,Python|SQL|PyTorch|Deep Learning|TensorFlow|Tableau,6.0,8.9,High School,1,6.64,136.1,0.124,3.3,0.498,0.407,0.119,happy,0.663,Non-binary,18-25,0
+C0268,Mia Taylor 267,mia.taylor.267@example.com,Software Engineer,Git|AWS|Docker|SQL|React,5.0,6.9,PhD,4,5.06,173.5,0.103,9.33,0.232,0.458,0.027,happy,0.417,Non-binary,26-35,0
+C0269,Noah Anderson 268,noah.anderson.268@example.com,Data Scientist,PyTorch|Tableau|Python|R|Deep Learning|TensorFlow,6.0,13.4,Bachelor's,2,9.18,107.2,0.049,7.54,0.356,0.266,0.22,happy,0.374,Female,36-45,1
+C0270,Olivia Thomas 269,olivia.thomas.269@example.com,Software Engineer,AWS|SQL|React|Node.js|Docker|REST APIs|Python,7.0,11.5,Master's,3,6.96,152.8,0.023,9.08,0.089,0.485,0.126,anxious,0.775,Female,36-45,1
+C0271,Alice Johnson 270,alice.johnson.270@example.com,General,Leadership|Project Management|Excel|Communication,4.0,9.3,Master's,3,3.09,139.8,0.075,8.65,0.304,0.397,0.065,confident,0.595,Female,18-25,0
+C0272,Bob Smith 271,bob.smith.271@example.com,General,Communication|Excel|PowerPoint|SQL|Teamwork|Problem Solving|Leadership,7.0,0.7,Bachelor's,2,3.39,127.9,0.022,3.23,0.289,0.441,0.099,happy,0.332,Female,26-35,0
+C0273,Carol Williams 272,carol.williams.272@example.com,Software Engineer,Docker|SQL|React|Node.js|Kubernetes|REST APIs|Git|Python,8.0,1.4,Master's,3,5.26,171.8,0.123,8.31,0.422,0.226,0.141,happy,0.752,Female,36-45,1
+C0274,David Brown 273,david.brown.273@example.com,General,Python|Excel|Agile|PowerPoint|Communication|Teamwork,6.0,8.6,High School,1,6.39,155.1,0.14,9.9,0.144,0.444,0.095,anxious,0.903,Non-binary,46+,1
+C0275,Eva Martinez 274,eva.martinez.274@example.com,General,SQL|Agile|Project Management|PowerPoint|Leadership|Python|Teamwork|Communication,8.0,1.8,PhD,4,7.38,109.4,0.127,8.6,0.499,0.366,0.1,neutral,0.307,Male,36-45,0
+C0276,Frank Lee 275,frank.lee.275@example.com,Data Scientist,TensorFlow|NLP|PyTorch,3.0,11.5,High School,1,7.8,127.3,0.109,7.31,0.015,0.27,0.099,anxious,0.899,Female,46+,0
+C0277,Grace Kim 276,grace.kim.276@example.com,Software Engineer,React|Git|REST APIs|Kubernetes|Node.js|Docker|SQL|Java,8.0,11.8,PhD,4,9.49,104.5,0.078,6.95,0.339,0.422,0.006,anxious,0.82,Female,18-25,1
+C0278,Henry Patel 277,henry.patel.277@example.com,Software Engineer,Python|Kubernetes|AWS|SQL|Docker,5.0,12.6,PhD,4,4.31,109.3,0.117,5.16,0.429,0.484,0.081,happy,0.623,Male,36-45,0
+C0279,Irene Chen 278,irene.chen.278@example.com,Data Scientist,Deep Learning|Statistics|TensorFlow|R|Python,5.0,5.6,High School,1,8.44,173.1,0.067,3.17,0.241,0.4,0.057,confident,0.776,Non-binary,36-45,0
+C0280,James Wilson 279,james.wilson.279@example.com,Data Scientist,R|Statistics|Machine Learning|NLP,4.0,10.9,PhD,4,5.71,169.2,0.017,5.18,0.022,0.539,0.262,anxious,0.603,Male,18-25,0
+C0281,Karen Davis 280,karen.davis.280@example.com,General,PowerPoint|Communication|Agile|Teamwork|Leadership|Project Management|Problem Solving|Python,8.0,4.3,Master's,3,8.41,153.7,0.041,4.1,0.057,0.583,0.168,happy,0.434,Female,36-45,0
+C0282,Liam Moore 281,liam.moore.281@example.com,Data Scientist,TensorFlow|Deep Learning|Machine Learning|Python,4.0,4.7,Master's,3,6.78,104.1,0.004,9.32,0.025,0.353,0.026,confident,0.416,Non-binary,46+,0
+C0283,Mia Taylor 282,mia.taylor.282@example.com,General,PowerPoint|Teamwork|Excel|Python|Problem Solving,5.0,12.1,High School,1,9.82,160.5,0.07,3.92,0.406,0.568,0.14,confident,0.502,Non-binary,46+,1
+C0284,Noah Anderson 283,noah.anderson.283@example.com,Data Scientist,Deep Learning|Machine Learning|TensorFlow|Statistics,4.0,5.9,Master's,3,8.52,170.6,0.068,3.21,0.238,0.341,0.138,neutral,0.483,Female,26-35,0
+C0285,Olivia Thomas 284,olivia.thomas.284@example.com,General,Problem Solving|Leadership|Teamwork,3.0,8.3,High School,1,8.55,142.6,0.06,5.89,0.31,0.419,0.292,confident,0.343,Male,46+,0
+C0286,Alice Johnson 285,alice.johnson.285@example.com,Data Scientist,PyTorch|Statistics|Deep Learning|R|NLP|Python|Tableau,7.0,1.7,PhD,4,5.28,107.8,0.067,5.16,0.203,0.439,0.206,confident,0.513,Non-binary,18-25,0
+C0287,Bob Smith 286,bob.smith.286@example.com,Software Engineer,React|Python|REST APIs|Kubernetes,4.0,2.2,Master's,3,5.73,146.2,0.029,7.77,0.158,0.428,0.274,anxious,0.897,Female,36-45,0
+C0288,Carol Williams 287,carol.williams.287@example.com,Software Engineer,Python|SQL|AWS|Git|Java|React|REST APIs,7.0,5.5,High School,1,3.01,144.8,0.147,3.77,0.141,0.212,0.13,confident,0.706,Non-binary,46+,0
+C0289,David Brown 288,david.brown.288@example.com,Data Scientist,SQL|Statistics|Deep Learning|PyTorch|R|Tableau,6.0,2.1,PhD,4,8.9,128.8,0.063,5.02,0.436,0.25,0.003,happy,0.394,Female,46+,0
+C0290,Eva Martinez 289,eva.martinez.289@example.com,Software Engineer,React|AWS|Git,3.0,13.4,PhD,4,7.36,136.4,0.064,8.74,0.192,0.29,0.127,happy,0.676,Non-binary,26-35,1
+C0291,Frank Lee 290,frank.lee.290@example.com,General,PowerPoint|Problem Solving|Teamwork|Communication|Python|Agile|Excel,7.0,10.6,High School,1,7.06,176.9,0.012,8.11,0.263,0.544,0.225,anxious,0.602,Male,18-25,0
+C0292,Grace Kim 291,grace.kim.291@example.com,Software Engineer,Java|SQL|Docker|Git|Python|React,6.0,8.0,High School,1,6.28,141.0,0.07,8.14,0.211,0.584,0.239,anxious,0.409,Non-binary,36-45,0
+C0293,Henry Patel 292,henry.patel.292@example.com,General,PowerPoint|Communication|SQL|Agile|Leadership|Problem Solving|Python,7.0,9.8,Master's,3,8.66,149.9,0.043,3.58,0.253,0.541,0.083,neutral,0.7,Female,36-45,0
+C0294,Irene Chen 293,irene.chen.293@example.com,Software Engineer,Java|React|SQL|Kubernetes|Node.js|Git|REST APIs|AWS,8.0,11.7,Bachelor's,2,6.39,163.9,0.129,5.4,0.042,0.258,0.28,neutral,0.844,Female,46+,1
+C0295,James Wilson 294,james.wilson.294@example.com,Software Engineer,Git|React|Node.js|Docker|Kubernetes|SQL|Python|AWS,8.0,4.0,High School,1,3.37,137.1,0.071,6.33,0.474,0.569,0.07,confident,0.608,Male,46+,0
+C0296,Karen Davis 295,karen.davis.295@example.com,Software Engineer,Git|AWS|Kubernetes|Docker|REST APIs,5.0,14.3,High School,1,9.42,151.0,0.143,6.02,0.459,0.543,0.1,anxious,0.822,Female,46+,1
+C0297,Liam Moore 296,liam.moore.296@example.com,Data Scientist,Deep Learning|NLP|PyTorch|Tableau|SQL|R|Machine Learning|Statistics,8.0,0.2,High School,1,8.82,101.0,0.015,3.73,0.223,0.288,0.085,neutral,0.322,Non-binary,18-25,0
+C0298,Mia Taylor 297,mia.taylor.297@example.com,Software Engineer,Node.js|Java|SQL|Python|Docker|Git|REST APIs,7.0,9.8,Bachelor's,2,9.27,155.7,0.038,6.27,0.468,0.456,0.277,anxious,0.8,Non-binary,36-45,1
+C0299,Noah Anderson 298,noah.anderson.298@example.com,Data Scientist,R|TensorFlow|Python|Deep Learning,4.0,5.8,High School,1,4.81,165.0,0.027,3.49,0.49,0.28,0.118,confident,0.37,Non-binary,46+,0
+C0300,Olivia Thomas 299,olivia.thomas.299@example.com,Software Engineer,Java|Git|Docker|Python|AWS|Kubernetes|SQL,7.0,8.6,Master's,3,8.44,101.5,0.075,7.57,0.0,0.215,0.117,neutral,0.755,Female,18-25,1
+C0301,Alice Johnson 300,alice.johnson.300@example.com,General,SQL|Agile|Problem Solving|Excel|Teamwork|Communication|Leadership|PowerPoint,8.0,5.8,PhD,4,3.85,142.8,0.149,5.33,0.151,0.222,0.299,happy,0.537,Female,18-25,0
+C0302,Bob Smith 301,bob.smith.301@example.com,Data Scientist,Deep Learning|Machine Learning|Python|NLP|PyTorch,5.0,2.9,PhD,4,9.28,150.4,0.054,3.59,0.316,0.494,0.042,neutral,0.316,Non-binary,26-35,0
+C0303,Carol Williams 302,carol.williams.302@example.com,Data Scientist,R|Statistics|TensorFlow|Deep Learning|Tableau|SQL,6.0,14.5,High School,1,3.26,104.5,0.118,3.3,0.059,0.523,0.2,confident,0.911,Non-binary,26-35,0
+C0304,David Brown 303,david.brown.303@example.com,General,Excel|Leadership|Communication|Teamwork|Python|Agile|SQL,7.0,7.1,High School,1,4.7,151.9,0.002,7.43,0.452,0.528,0.029,neutral,0.843,Male,18-25,0
+C0305,Eva Martinez 304,eva.martinez.304@example.com,Software Engineer,REST APIs|Node.js|Java|AWS|Git|SQL,6.0,5.1,PhD,4,5.27,178.1,0.086,3.96,0.418,0.517,0.229,neutral,0.518,Male,36-45,0
+C0306,Frank Lee 305,frank.lee.305@example.com,Software Engineer,React|Kubernetes|REST APIs|Node.js|Java|Docker,6.0,0.6,High School,1,8.54,150.6,0.056,4.1,0.44,0.232,0.002,happy,0.759,Non-binary,36-45,0
+C0307,Grace Kim 306,grace.kim.306@example.com,Data Scientist,Tableau|Machine Learning|Deep Learning|R|PyTorch|Statistics|NLP|SQL,8.0,3.6,Bachelor's,2,7.27,103.0,0.027,6.5,0.475,0.451,0.235,anxious,0.572,Non-binary,26-35,1
+C0308,Henry Patel 307,henry.patel.307@example.com,Software Engineer,SQL|Java|Kubernetes,3.0,12.9,Bachelor's,2,6.25,150.1,0.031,3.37,0.056,0.26,0.253,confident,0.623,Male,18-25,0
+C0309,Irene Chen 308,irene.chen.308@example.com,Software Engineer,Kubernetes|Docker|Node.js|Git|React|REST APIs|AWS|Python,8.0,1.6,High School,1,9.47,114.1,0.118,6.4,0.058,0.558,0.216,anxious,0.572,Non-binary,36-45,0
+C0310,James Wilson 309,james.wilson.309@example.com,Software Engineer,Kubernetes|Node.js|Java,3.0,3.6,PhD,4,9.09,130.0,0.033,6.3,0.242,0.556,0.043,confident,0.416,Female,26-35,0
+C0311,Karen Davis 310,karen.davis.310@example.com,Data Scientist,Deep Learning|PyTorch|TensorFlow|R|Machine Learning|SQL|Python|Statistics,8.0,8.5,Master's,3,3.96,168.1,0.069,4.2,0.172,0.555,0.181,neutral,0.676,Non-binary,26-35,0
+C0312,Liam Moore 311,liam.moore.311@example.com,Software Engineer,SQL|Git|Node.js|Docker|REST APIs|Kubernetes,6.0,4.2,PhD,4,8.15,119.7,0.049,7.06,0.446,0.437,0.045,happy,0.572,Male,18-25,1
+C0313,Mia Taylor 312,mia.taylor.312@example.com,Data Scientist,Statistics|Python|SQL|TensorFlow|Deep Learning|PyTorch|NLP|R,8.0,7.4,High School,1,6.91,101.0,0.11,9.65,0.066,0.318,0.194,happy,0.31,Non-binary,36-45,1
+C0314,Noah Anderson 313,noah.anderson.313@example.com,Software Engineer,Git|Python|REST APIs|Node.js|Java|AWS|Kubernetes|Docker,8.0,9.4,High School,1,9.02,105.7,0.134,5.33,0.016,0.37,0.081,neutral,0.812,Male,36-45,1
+C0315,Olivia Thomas 314,olivia.thomas.314@example.com,General,Python|Teamwork|Communication,3.0,1.7,Master's,3,6.26,103.3,0.055,7.54,0.352,0.424,0.232,neutral,0.938,Male,18-25,0
+C0316,Alice Johnson 315,alice.johnson.315@example.com,General,Agile|Excel|Python|Project Management|Problem Solving|Teamwork,6.0,7.6,PhD,4,4.94,105.1,0.052,6.4,0.263,0.249,0.213,anxious,0.594,Female,18-25,0
+C0317,Bob Smith 316,bob.smith.316@example.com,Software Engineer,Java|REST APIs|AWS|SQL|React|Python,6.0,1.6,Master's,3,3.78,111.8,0.023,4.43,0.476,0.209,0.125,neutral,0.608,Female,46+,0
+C0318,Carol Williams 317,carol.williams.317@example.com,General,Communication|PowerPoint|Excel|Agile|Problem Solving|Leadership|Project Management|Python,8.0,8.7,Master's,3,6.4,153.3,0.08,6.84,0.229,0.427,0.269,anxious,0.412,Female,26-35,0
+C0319,David Brown 318,david.brown.318@example.com,Data Scientist,TensorFlow|Python|Machine Learning|Tableau|SQL,5.0,6.8,Bachelor's,2,7.33,112.9,0.08,4.28,0.088,0.483,0.271,neutral,0.405,Male,18-25,0
+C0320,Eva Martinez 319,eva.martinez.319@example.com,Data Scientist,Machine Learning|Tableau|TensorFlow|NLP|R|PyTorch|Python,7.0,10.0,Master's,3,4.04,135.9,0.146,6.74,0.061,0.21,0.279,neutral,0.916,Female,26-35,1
+C0321,Frank Lee 320,frank.lee.320@example.com,Software Engineer,SQL|REST APIs|Kubernetes|Git|AWS|React|Node.js|Java,8.0,14.5,Bachelor's,2,8.6,158.3,0.138,5.37,0.056,0.392,0.012,happy,0.5,Female,26-35,1
+C0322,Grace Kim 321,grace.kim.321@example.com,Data Scientist,R|PyTorch|Python|TensorFlow|Statistics,5.0,2.9,Bachelor's,2,8.47,161.4,0.029,3.59,0.425,0.471,0.287,confident,0.426,Female,18-25,0
+C0323,Henry Patel 322,henry.patel.322@example.com,General,Problem Solving|Project Management|Agile|Python|Excel,5.0,5.6,Master's,3,5.41,124.6,0.067,6.93,0.108,0.555,0.222,confident,0.822,Female,26-35,0
+C0324,Irene Chen 323,irene.chen.323@example.com,General,Problem Solving|Project Management|Leadership|SQL|Agile|Python,6.0,7.1,Master's,3,3.46,176.8,0.113,3.62,0.205,0.566,0.124,confident,0.762,Male,26-35,0
+C0325,James Wilson 324,james.wilson.324@example.com,Software Engineer,Docker|SQL|Git|Python|React|REST APIs,6.0,4.6,PhD,4,4.57,163.3,0.023,5.1,0.32,0.455,0.037,anxious,0.571,Female,26-35,0
+C0326,Karen Davis 325,karen.davis.325@example.com,Software Engineer,Docker|Git|Java,3.0,9.0,Master's,3,7.07,145.2,0.13,7.4,0.238,0.478,0.036,happy,0.849,Male,18-25,0
+C0327,Liam Moore 326,liam.moore.326@example.com,Software Engineer,Git|React|Kubernetes|Java|Python,5.0,4.1,PhD,4,7.45,176.4,0.007,5.04,0.319,0.231,0.058,neutral,0.797,Non-binary,26-35,0
+C0328,Mia Taylor 327,mia.taylor.327@example.com,General,Teamwork|PowerPoint|Python|Agile|Problem Solving,5.0,10.3,High School,1,6.74,128.1,0.022,3.96,0.141,0.512,0.124,neutral,0.367,Male,26-35,0
+C0329,Noah Anderson 328,noah.anderson.328@example.com,Software Engineer,REST APIs|SQL|Java|Node.js|AWS|Python|Docker,7.0,12.3,High School,1,6.36,124.9,0.054,8.72,0.445,0.439,0.229,anxious,0.412,Female,18-25,1
+C0330,Olivia Thomas 329,olivia.thomas.329@example.com,General,Excel|Project Management|Python,3.0,10.3,Master's,3,3.88,110.4,0.012,7.84,0.392,0.231,0.232,confident,0.328,Male,18-25,0
+C0331,Alice Johnson 330,alice.johnson.330@example.com,General,Agile|Communication|SQL|Python|Project Management|Problem Solving|PowerPoint,7.0,4.5,High School,1,8.28,162.6,0.138,4.44,0.451,0.274,0.105,happy,0.395,Non-binary,36-45,0
+C0332,Bob Smith 331,bob.smith.331@example.com,General,Teamwork|Project Management|Excel|PowerPoint|Problem Solving,5.0,1.0,High School,1,6.7,157.3,0.145,4.2,0.377,0.202,0.218,neutral,0.898,Non-binary,46+,0
+C0333,Carol Williams 332,carol.williams.332@example.com,Data Scientist,NLP|Machine Learning|Tableau|PyTorch|Python|R|Statistics|TensorFlow,8.0,6.4,Bachelor's,2,5.85,160.9,0.047,6.26,0.26,0.398,0.108,anxious,0.662,Male,18-25,0
+C0334,David Brown 333,david.brown.333@example.com,Data Scientist,R|SQL|TensorFlow|Deep Learning|Tableau|Machine Learning,6.0,10.3,PhD,4,4.58,132.6,0.148,6.0,0.428,0.558,0.241,anxious,0.417,Non-binary,46+,0
+C0335,Eva Martinez 334,eva.martinez.334@example.com,General,Problem Solving|SQL|Leadership,3.0,1.8,PhD,4,5.8,147.2,0.015,9.48,0.489,0.226,0.293,anxious,0.43,Female,18-25,0
+C0336,Frank Lee 335,frank.lee.335@example.com,Software Engineer,Git|Docker|SQL|AWS|Kubernetes|Node.js,6.0,5.3,PhD,4,9.91,140.9,0.022,6.18,0.061,0.396,0.069,neutral,0.319,Non-binary,18-25,0
+C0337,Grace Kim 336,grace.kim.336@example.com,Software Engineer,Python|React|AWS|Docker|Kubernetes|SQL,6.0,2.3,High School,1,8.32,152.9,0.078,6.45,0.233,0.317,0.149,anxious,0.653,Non-binary,18-25,0
+C0338,Henry Patel 337,henry.patel.337@example.com,Software Engineer,Java|AWS|Git|React|Node.js|Kubernetes,6.0,6.9,High School,1,4.24,152.8,0.117,9.19,0.082,0.372,0.094,confident,0.617,Male,46+,0
+C0339,Irene Chen 338,irene.chen.338@example.com,General,Python|SQL|Agile|PowerPoint|Leadership|Problem Solving|Communication,7.0,5.9,PhD,4,7.14,130.2,0.101,8.37,0.142,0.225,0.177,neutral,0.844,Female,18-25,1
+C0340,James Wilson 339,james.wilson.339@example.com,General,Problem Solving|Leadership|Agile|Project Management|SQL,5.0,6.2,High School,1,7.63,119.8,0.097,7.15,0.455,0.226,0.091,anxious,0.41,Non-binary,36-45,0
+C0341,Karen Davis 340,karen.davis.340@example.com,Software Engineer,AWS|SQL|REST APIs|React|Python|Node.js,6.0,8.8,Master's,3,5.64,131.2,0.086,8.66,0.05,0.47,0.101,anxious,0.408,Female,36-45,0
+C0342,Liam Moore 341,liam.moore.341@example.com,Data Scientist,Tableau|R|Deep Learning|Machine Learning,4.0,4.0,Master's,3,9.97,132.2,0.034,8.2,0.046,0.538,0.028,anxious,0.478,Non-binary,46+,0
+C0343,Mia Taylor 342,mia.taylor.342@example.com,Data Scientist,PyTorch|R|TensorFlow|Tableau,4.0,12.1,PhD,4,7.64,125.1,0.062,4.76,0.258,0.469,0.164,happy,0.708,Non-binary,26-35,1
+C0344,Noah Anderson 343,noah.anderson.343@example.com,General,Excel|SQL|PowerPoint|Teamwork|Python|Problem Solving,6.0,12.8,PhD,4,9.54,158.1,0.009,4.4,0.231,0.296,0.224,anxious,0.849,Female,36-45,1
+C0345,Olivia Thomas 344,olivia.thomas.344@example.com,Software Engineer,Node.js|AWS|Docker|SQL|React|Java|Kubernetes|REST APIs,8.0,9.0,PhD,4,4.67,112.0,0.004,8.58,0.155,0.394,0.297,confident,0.72,Male,26-35,1
+C0346,Alice Johnson 345,alice.johnson.345@example.com,Software Engineer,React|Python|Docker|AWS|REST APIs,5.0,9.9,Bachelor's,2,7.51,103.4,0.108,8.48,0.028,0.559,0.094,anxious,0.864,Female,36-45,1
+C0347,Bob Smith 346,bob.smith.346@example.com,General,Leadership|Problem Solving|Project Management|Agile|Communication|PowerPoint|Teamwork|SQL,8.0,10.0,Master's,3,6.48,107.2,0.09,8.41,0.157,0.533,0.221,neutral,0.908,Male,26-35,1
+C0348,Carol Williams 347,carol.williams.347@example.com,Software Engineer,Node.js|Docker|Git|REST APIs,4.0,3.8,High School,1,6.43,130.0,0.142,5.22,0.212,0.473,0.289,neutral,0.536,Non-binary,36-45,0
+C0349,David Brown 348,david.brown.348@example.com,Data Scientist,NLP|Python|Statistics,3.0,10.4,Bachelor's,2,4.77,130.8,0.096,7.9,0.452,0.474,0.16,neutral,0.857,Female,18-25,0
+C0350,Eva Martinez 349,eva.martinez.349@example.com,Data Scientist,TensorFlow|R|Deep Learning|Machine Learning|Statistics,5.0,12.9,Bachelor's,2,9.41,150.5,0.132,8.37,0.203,0.214,0.26,confident,0.606,Female,36-45,1
+C0351,Frank Lee 350,frank.lee.350@example.com,General,Leadership|Project Management|PowerPoint|SQL|Communication|Python,6.0,6.3,Master's,3,6.17,102.2,0.008,7.49,0.315,0.516,0.041,confident,0.43,Female,36-45,0
+C0352,Grace Kim 351,grace.kim.351@example.com,General,Leadership|Project Management|Excel,3.0,7.7,Bachelor's,2,8.93,154.9,0.119,5.24,0.239,0.494,0.078,anxious,0.82,Male,18-25,0
+C0353,Henry Patel 352,henry.patel.352@example.com,Data Scientist,Machine Learning|SQL|Statistics|Tableau|TensorFlow,5.0,3.4,High School,1,9.46,151.8,0.094,9.35,0.487,0.279,0.21,neutral,0.332,Non-binary,46+,0
+C0354,Irene Chen 353,irene.chen.353@example.com,General,Project Management|Leadership|Teamwork|Python|PowerPoint,5.0,1.8,PhD,4,8.41,174.3,0.124,6.46,0.112,0.281,0.284,anxious,0.487,Female,46+,0
+C0355,James Wilson 354,james.wilson.354@example.com,Software Engineer,Node.js|REST APIs|Docker|Kubernetes|AWS|Java,6.0,6.3,PhD,4,8.55,102.3,0.146,4.65,0.225,0.299,0.175,confident,0.356,Female,26-35,0
+C0356,Karen Davis 355,karen.davis.355@example.com,Data Scientist,SQL|Deep Learning|NLP|PyTorch|Statistics|TensorFlow|Machine Learning|Python,8.0,1.4,High School,1,3.36,174.5,0.071,5.48,0.303,0.468,0.241,happy,0.303,Non-binary,46+,0
+C0357,Liam Moore 356,liam.moore.356@example.com,Data Scientist,PyTorch|Machine Learning|Python|TensorFlow|R|Statistics,6.0,2.5,PhD,4,9.51,170.2,0.02,5.22,0.265,0.257,0.035,happy,0.936,Female,36-45,0
+C0358,Mia Taylor 357,mia.taylor.357@example.com,General,Problem Solving|PowerPoint|Python|SQL|Project Management,5.0,7.8,PhD,4,9.25,125.2,0.149,8.35,0.076,0.541,0.197,confident,0.335,Male,18-25,0
+C0359,Noah Anderson 358,noah.anderson.358@example.com,Software Engineer,Python|Git|Docker|Java,4.0,10.6,PhD,4,3.81,171.6,0.074,6.09,0.494,0.424,0.137,happy,0.85,Male,18-25,0
+C0360,Olivia Thomas 359,olivia.thomas.359@example.com,Data Scientist,Deep Learning|TensorFlow|Machine Learning,3.0,12.5,Master's,3,6.94,153.1,0.032,9.99,0.002,0.507,0.054,happy,0.46,Female,18-25,0
+C0361,Alice Johnson 360,alice.johnson.360@example.com,Data Scientist,TensorFlow|R|SQL,3.0,5.6,High School,1,8.86,112.3,0.012,8.81,0.33,0.382,0.287,happy,0.514,Male,46+,0
+C0362,Bob Smith 361,bob.smith.361@example.com,Data Scientist,NLP|Machine Learning|Deep Learning|SQL|Python|Statistics|TensorFlow|PyTorch,8.0,11.2,PhD,4,3.65,120.4,0.036,8.4,0.199,0.208,0.062,confident,0.807,Female,26-35,1
+C0363,Carol Williams 362,carol.williams.362@example.com,Software Engineer,Git|AWS|Docker|Kubernetes|REST APIs,5.0,2.0,High School,1,8.82,141.0,0.073,9.2,0.238,0.425,0.127,confident,0.827,Non-binary,26-35,0
+C0364,David Brown 363,david.brown.363@example.com,Data Scientist,SQL|R|Python|TensorFlow|Machine Learning|Deep Learning|Statistics|PyTorch,8.0,10.3,Bachelor's,2,9.51,142.2,0.097,3.59,0.234,0.232,0.24,anxious,0.397,Male,36-45,1
+C0365,Eva Martinez 364,eva.martinez.364@example.com,Software Engineer,AWS|Docker|Python|SQL|Git|Kubernetes|REST APIs,7.0,7.7,PhD,4,3.66,152.9,0.085,4.77,0.127,0.233,0.151,happy,0.781,Female,26-35,1
+C0366,Frank Lee 365,frank.lee.365@example.com,Software Engineer,Python|Java|AWS|Kubernetes|React|Git,6.0,8.8,PhD,4,8.3,136.0,0.121,5.39,0.459,0.524,0.063,happy,0.786,Non-binary,36-45,1
+C0367,Grace Kim 366,grace.kim.366@example.com,General,Problem Solving|Python|Communication,3.0,0.1,High School,1,3.09,152.5,0.069,5.84,0.329,0.498,0.218,anxious,0.702,Non-binary,36-45,0
+C0368,Henry Patel 367,henry.patel.367@example.com,General,Problem Solving|PowerPoint|Leadership|SQL|Agile|Communication|Teamwork|Python,8.0,12.2,Bachelor's,2,9.01,116.7,0.097,7.55,0.218,0.45,0.237,neutral,0.356,Female,26-35,1
+C0369,Irene Chen 368,irene.chen.368@example.com,Data Scientist,Python|R|Machine Learning|Statistics|PyTorch|Deep Learning,6.0,14.5,PhD,4,3.14,136.0,0.036,5.06,0.415,0.357,0.1,happy,0.71,Non-binary,46+,1
+C0370,James Wilson 369,james.wilson.369@example.com,Data Scientist,NLP|Statistics|TensorFlow|Python|Deep Learning|PyTorch,6.0,7.3,PhD,4,4.62,104.9,0.003,7.03,0.277,0.307,0.194,confident,0.376,Non-binary,36-45,0
+C0371,Karen Davis 370,karen.davis.370@example.com,Data Scientist,SQL|Python|Machine Learning|Tableau|PyTorch|R|Deep Learning|TensorFlow,8.0,6.6,Bachelor's,2,7.11,154.8,0.138,8.97,0.358,0.387,0.265,confident,0.924,Non-binary,36-45,1
+C0372,Liam Moore 371,liam.moore.371@example.com,Data Scientist,NLP|Deep Learning|TensorFlow|PyTorch,4.0,11.2,PhD,4,3.9,116.0,0.091,3.71,0.208,0.598,0.091,neutral,0.662,Male,36-45,0
+C0373,Mia Taylor 372,mia.taylor.372@example.com,Data Scientist,Machine Learning|NLP|Python|SQL|Tableau,5.0,5.1,High School,1,7.32,109.7,0.034,4.8,0.17,0.342,0.014,anxious,0.883,Non-binary,18-25,0
+C0374,Noah Anderson 373,noah.anderson.373@example.com,General,SQL|Agile|Leadership,3.0,14.6,High School,1,8.77,103.4,0.016,7.41,0.435,0.564,0.047,anxious,0.76,Non-binary,46+,1
+C0375,Olivia Thomas 374,olivia.thomas.374@example.com,General,Project Management|Teamwork|Python,3.0,12.3,High School,1,8.94,135.1,0.062,8.38,0.123,0.524,0.102,neutral,0.355,Female,46+,1
+C0376,Alice Johnson 375,alice.johnson.375@example.com,Data Scientist,Deep Learning|Machine Learning|SQL|Tableau|R|PyTorch|NLP|TensorFlow,8.0,13.8,PhD,4,9.66,141.3,0.102,9.61,0.221,0.508,0.215,happy,0.355,Female,46+,1
+C0377,Bob Smith 376,bob.smith.376@example.com,Software Engineer,Python|AWS|REST APIs|Kubernetes|SQL|Java,6.0,13.5,High School,1,9.84,178.4,0.12,9.13,0.486,0.368,0.266,anxious,0.769,Female,36-45,1
+C0378,Carol Williams 377,carol.williams.377@example.com,Software Engineer,SQL|React|AWS|Node.js|Kubernetes,5.0,3.1,PhD,4,7.88,171.0,0.117,5.83,0.099,0.321,0.011,anxious,0.553,Non-binary,26-35,0
+C0379,David Brown 378,david.brown.378@example.com,General,PowerPoint|Excel|Leadership|Agile|Problem Solving|Project Management|Teamwork,7.0,11.4,Bachelor's,2,3.16,171.2,0.081,4.81,0.416,0.322,0.127,happy,0.776,Female,36-45,1
+C0380,Eva Martinez 379,eva.martinez.379@example.com,General,Teamwork|Leadership|Communication|Problem Solving|Agile|SQL|Excel,7.0,4.5,High School,1,6.17,178.6,0.121,9.92,0.283,0.558,0.188,neutral,0.528,Female,26-35,0
+C0381,Frank Lee 380,frank.lee.380@example.com,General,Python|Excel|Leadership|Project Management|PowerPoint|Teamwork,6.0,2.9,Master's,3,6.18,111.7,0.064,5.88,0.046,0.37,0.039,neutral,0.59,Female,46+,0
+C0382,Grace Kim 381,grace.kim.381@example.com,General,Python|Problem Solving|PowerPoint|SQL|Excel|Teamwork|Agile,7.0,10.3,PhD,4,8.12,133.4,0.024,6.54,0.242,0.383,0.29,happy,0.751,Female,46+,1
+C0383,Henry Patel 382,henry.patel.382@example.com,Software Engineer,React|SQL|Kubernetes|Python|Docker|Node.js|AWS|Git,8.0,5.5,Master's,3,3.28,112.3,0.056,9.94,0.152,0.394,0.237,neutral,0.809,Female,18-25,0
+C0384,Irene Chen 383,irene.chen.383@example.com,Data Scientist,Deep Learning|Machine Learning|Tableau|Python|SQL,5.0,8.2,High School,1,9.09,133.4,0.086,6.96,0.45,0.513,0.143,neutral,0.795,Non-binary,46+,0
+C0385,James Wilson 384,james.wilson.384@example.com,Data Scientist,Tableau|Machine Learning|PyTorch|Python|TensorFlow|NLP|Deep Learning|R,8.0,3.5,PhD,4,5.37,103.7,0.101,6.1,0.139,0.235,0.05,happy,0.672,Non-binary,36-45,0
+C0386,Karen Davis 385,karen.davis.385@example.com,General,Leadership|Python|Agile|SQL|PowerPoint|Teamwork|Communication|Project Management,8.0,7.8,PhD,4,6.52,101.5,0.099,6.72,0.481,0.31,0.062,confident,0.355,Non-binary,36-45,1
+C0387,Liam Moore 386,liam.moore.386@example.com,Data Scientist,Python|Tableau|NLP|Machine Learning|Deep Learning|R|PyTorch,7.0,0.4,Master's,3,5.67,107.3,0.147,6.79,0.143,0.273,0.23,neutral,0.499,Female,26-35,0
+C0388,Mia Taylor 387,mia.taylor.387@example.com,Software Engineer,Kubernetes|React|Python|REST APIs|Git|SQL|Node.js,7.0,1.5,Bachelor's,2,5.89,125.9,0.056,8.79,0.06,0.281,0.226,neutral,0.62,Non-binary,46+,1
+C0389,Noah Anderson 388,noah.anderson.388@example.com,Software Engineer,Python|Kubernetes|Git|Docker|Node.js,5.0,1.0,High School,1,5.85,118.7,0.133,4.88,0.482,0.47,0.074,neutral,0.498,Female,46+,0
+C0390,Olivia Thomas 389,olivia.thomas.389@example.com,Software Engineer,SQL|Node.js|React|Git|Docker|Java|Kubernetes|AWS,8.0,14.3,PhD,4,3.29,165.0,0.144,7.35,0.327,0.267,0.018,confident,0.478,Female,46+,1
+C0391,Alice Johnson 390,alice.johnson.390@example.com,Data Scientist,Deep Learning|Statistics|TensorFlow|Python|R|Tableau|SQL|PyTorch,8.0,1.3,High School,1,8.81,158.0,0.15,9.15,0.105,0.402,0.241,anxious,0.713,Non-binary,46+,0
+C0392,Bob Smith 391,bob.smith.391@example.com,Data Scientist,PyTorch|NLP|Deep Learning|Tableau,4.0,14.4,Master's,3,3.11,155.3,0.097,3.01,0.238,0.561,0.202,confident,0.661,Non-binary,46+,0
+C0393,Carol Williams 392,carol.williams.392@example.com,Data Scientist,R|NLP|Python|SQL|PyTorch|Deep Learning|Tableau,7.0,5.3,PhD,4,8.79,128.6,0.027,8.38,0.349,0.203,0.139,neutral,0.589,Male,18-25,0
+C0394,David Brown 393,david.brown.393@example.com,Data Scientist,PyTorch|Deep Learning|R|SQL|TensorFlow|Machine Learning|Tableau|Python,8.0,14.7,Master's,3,3.26,139.4,0.106,7.24,0.004,0.594,0.192,happy,0.865,Non-binary,46+,1
+C0395,Eva Martinez 394,eva.martinez.394@example.com,Software Engineer,Node.js|React|Java|Docker|Git|Python|Kubernetes,7.0,3.9,Bachelor's,2,9.17,158.3,0.041,8.93,0.012,0.588,0.203,anxious,0.742,Female,18-25,1
+C0396,Frank Lee 395,frank.lee.395@example.com,Data Scientist,Python|PyTorch|SQL|Tableau|Deep Learning|Machine Learning|NLP|TensorFlow,8.0,7.8,PhD,4,5.53,160.7,0.133,4.57,0.139,0.368,0.135,happy,0.555,Female,18-25,0
+C0397,Grace Kim 396,grace.kim.396@example.com,General,Excel|Problem Solving|Leadership,3.0,13.8,Bachelor's,2,4.15,124.9,0.094,3.68,0.24,0.523,0.178,anxious,0.846,Male,18-25,0
+C0398,Henry Patel 397,henry.patel.397@example.com,Data Scientist,PyTorch|Python|NLP|TensorFlow,4.0,11.9,High School,1,8.43,149.6,0.115,7.38,0.289,0.234,0.018,happy,0.545,Non-binary,18-25,1
+C0399,Irene Chen 398,irene.chen.398@example.com,Software Engineer,Git|Python|Docker,3.0,9.2,PhD,4,3.46,154.2,0.084,5.06,0.191,0.238,0.226,neutral,0.862,Non-binary,18-25,0
+C0400,James Wilson 399,james.wilson.399@example.com,Data Scientist,Tableau|SQL|R|Machine Learning|PyTorch|Python,6.0,6.8,Master's,3,7.11,108.6,0.002,7.99,0.296,0.536,0.271,neutral,0.714,Female,36-45,1
+C0401,Karen Davis 400,karen.davis.400@example.com,Data Scientist,NLP|Tableau|Machine Learning|R|SQL|Python,6.0,0.9,Master's,3,7.09,141.1,0.098,5.5,0.292,0.416,0.044,confident,0.501,Female,36-45,0
+C0402,Liam Moore 401,liam.moore.401@example.com,Data Scientist,Statistics|Machine Learning|Python,3.0,3.6,High School,1,5.95,115.6,0.03,9.36,0.393,0.337,0.2,confident,0.69,Female,36-45,0
+C0403,Mia Taylor 402,mia.taylor.402@example.com,General,Problem Solving|Teamwork|Project Management|Communication|Excel,5.0,13.1,High School,1,6.47,173.6,0.096,7.85,0.233,0.285,0.144,anxious,0.825,Female,26-35,1
+C0404,Noah Anderson 403,noah.anderson.403@example.com,Data Scientist,Python|PyTorch|NLP|Tableau,4.0,5.4,High School,1,4.0,135.2,0.095,9.39,0.18,0.59,0.06,anxious,0.413,Female,26-35,0
+C0405,Olivia Thomas 404,olivia.thomas.404@example.com,Data Scientist,Deep Learning|Machine Learning|NLP|Python|R|Statistics|SQL,7.0,0.3,Bachelor's,2,5.65,163.0,0.017,9.55,0.153,0.296,0.243,neutral,0.912,Non-binary,46+,0
+C0406,Alice Johnson 405,alice.johnson.405@example.com,General,Leadership|Project Management|Python,3.0,11.9,Bachelor's,2,6.73,155.5,0.048,6.01,0.318,0.568,0.229,neutral,0.855,Female,26-35,0
+C0407,Bob Smith 406,bob.smith.406@example.com,Data Scientist,Python|TensorFlow|Machine Learning|SQL,4.0,7.6,PhD,4,4.46,106.5,0.071,7.64,0.032,0.403,0.225,anxious,0.624,Female,26-35,0
+C0408,Carol Williams 407,carol.williams.407@example.com,Data Scientist,PyTorch|Statistics|Tableau|NLP|Deep Learning|SQL|Machine Learning|TensorFlow,8.0,6.0,High School,1,4.45,171.6,0.068,4.64,0.109,0.37,0.113,neutral,0.908,Female,36-45,0
+C0409,David Brown 408,david.brown.408@example.com,General,Project Management|Leadership|PowerPoint,3.0,6.7,Master's,3,4.61,103.3,0.077,5.35,0.226,0.373,0.11,confident,0.506,Female,18-25,0
+C0410,Eva Martinez 409,eva.martinez.409@example.com,Software Engineer,Node.js|Docker|Java|React|Python|AWS,6.0,12.6,High School,1,8.5,174.1,0.015,3.5,0.019,0.28,0.059,anxious,0.463,Non-binary,36-45,0
+C0411,Frank Lee 410,frank.lee.410@example.com,Software Engineer,REST APIs|React|Docker|Python|SQL|Kubernetes|Git|Java,8.0,14.2,High School,1,6.3,141.0,0.114,4.04,0.199,0.291,0.225,confident,0.452,Non-binary,46+,1
+C0412,Grace Kim 411,grace.kim.411@example.com,General,Teamwork|Leadership|Agile|Problem Solving|Python|Excel,6.0,11.6,PhD,4,4.47,136.0,0.084,5.62,0.289,0.251,0.283,happy,0.625,Non-binary,36-45,0
+C0413,Henry Patel 412,henry.patel.412@example.com,Data Scientist,SQL|NLP|Statistics|Tableau,4.0,11.7,Master's,3,5.28,101.9,0.118,9.46,0.077,0.581,0.099,confident,0.937,Male,46+,0
+C0414,Irene Chen 413,irene.chen.413@example.com,Software Engineer,AWS|Node.js|Git|Python|React|Docker|SQL,7.0,9.6,Master's,3,3.65,108.3,0.083,3.22,0.345,0.395,0.056,happy,0.892,Female,36-45,1
+C0415,James Wilson 414,james.wilson.414@example.com,Software Engineer,Docker|SQL|Java|Node.js,4.0,0.9,High School,1,4.2,168.8,0.062,4.1,0.055,0.415,0.143,happy,0.553,Male,26-35,0
+C0416,Karen Davis 415,karen.davis.415@example.com,Software Engineer,AWS|Git|React|Docker|REST APIs,5.0,14.1,Bachelor's,2,6.52,154.8,0.041,3.05,0.071,0.226,0.12,neutral,0.642,Non-binary,46+,0
+C0417,Liam Moore 416,liam.moore.416@example.com,Data Scientist,NLP|Python|R|Machine Learning|PyTorch|Deep Learning,6.0,5.2,Master's,3,5.74,165.9,0.127,5.91,0.09,0.447,0.13,confident,0.892,Male,18-25,1
+C0418,Mia Taylor 417,mia.taylor.417@example.com,Data Scientist,Python|Deep Learning|Machine Learning|Tableau|PyTorch|TensorFlow|SQL|Statistics,8.0,13.7,Bachelor's,2,9.36,132.9,0.114,3.85,0.184,0.502,0.151,anxious,0.567,Male,36-45,1
+C0419,Noah Anderson 418,noah.anderson.418@example.com,Software Engineer,Python|Git|REST APIs|SQL|Kubernetes|Node.js|Docker,7.0,5.2,PhD,4,8.99,131.7,0.002,3.8,0.459,0.331,0.225,confident,0.6,Male,26-35,1
+C0420,Olivia Thomas 419,olivia.thomas.419@example.com,General,Project Management|SQL|PowerPoint|Problem Solving|Leadership|Teamwork,6.0,12.6,High School,1,4.24,109.9,0.111,4.18,0.336,0.204,0.082,confident,0.533,Male,18-25,0
+C0421,Alice Johnson 420,alice.johnson.420@example.com,General,Excel|SQL|Communication|Problem Solving|Teamwork|PowerPoint|Python,7.0,5.9,Master's,3,6.11,147.9,0.007,5.64,0.101,0.3,0.273,neutral,0.359,Female,18-25,1
+C0422,Bob Smith 421,bob.smith.421@example.com,Software Engineer,Node.js|Java|REST APIs|Python|Kubernetes,5.0,2.5,Bachelor's,2,3.31,141.0,0.122,5.26,0.313,0.45,0.28,confident,0.91,Male,26-35,0
+C0423,Carol Williams 422,carol.williams.422@example.com,Software Engineer,Kubernetes|REST APIs|React,3.0,0.2,Master's,3,3.08,117.0,0.033,7.61,0.139,0.45,0.013,neutral,0.567,Non-binary,46+,0
+C0424,David Brown 423,david.brown.423@example.com,Software Engineer,SQL|React|Docker|Python|Git|REST APIs|Node.js|Kubernetes,8.0,13.9,Bachelor's,2,5.32,150.8,0.133,5.23,0.426,0.393,0.101,confident,0.549,Non-binary,26-35,1
+C0425,Eva Martinez 424,eva.martinez.424@example.com,General,Communication|Excel|Agile|PowerPoint|SQL|Project Management|Leadership,7.0,11.1,Bachelor's,2,7.34,104.8,0.056,5.08,0.076,0.282,0.011,confident,0.781,Female,26-35,1
+C0426,Frank Lee 425,frank.lee.425@example.com,Data Scientist,Python|Statistics|SQL|PyTorch|Machine Learning,5.0,11.3,Bachelor's,2,8.93,126.5,0.036,6.78,0.453,0.466,0.075,neutral,0.695,Female,36-45,1
+C0427,Grace Kim 426,grace.kim.426@example.com,Software Engineer,Python|Java|Git|REST APIs|SQL|AWS,6.0,9.5,Bachelor's,2,9.57,110.0,0.026,6.84,0.398,0.282,0.152,confident,0.771,Female,26-35,0
+C0428,Henry Patel 427,henry.patel.427@example.com,General,Excel|Problem Solving|Project Management|PowerPoint,4.0,3.7,Master's,3,7.03,177.4,0.03,9.04,0.241,0.58,0.108,confident,0.409,Female,46+,0
+C0429,Irene Chen 428,irene.chen.428@example.com,General,Problem Solving|Project Management|SQL|Communication|Excel|Teamwork|Agile,7.0,11.4,Master's,3,7.17,112.2,0.109,4.8,0.232,0.381,0.113,confident,0.347,Male,46+,1
+C0430,James Wilson 429,james.wilson.429@example.com,Software Engineer,Node.js|Python|SQL|AWS,4.0,7.5,Master's,3,6.44,174.1,0.141,9.79,0.187,0.396,0.192,happy,0.566,Male,18-25,0
+C0431,Karen Davis 430,karen.davis.430@example.com,Data Scientist,Machine Learning|Deep Learning|SQL|NLP|PyTorch|Tableau|Statistics,7.0,9.5,Master's,3,7.88,152.1,0.139,8.15,0.121,0.214,0.244,happy,0.753,Non-binary,26-35,1
+C0432,Liam Moore 431,liam.moore.431@example.com,Data Scientist,Tableau|Machine Learning|TensorFlow|R|NLP|PyTorch|SQL,7.0,0.2,High School,1,7.51,173.4,0.06,7.1,0.45,0.407,0.057,confident,0.408,Female,36-45,0
+C0433,Mia Taylor 432,mia.taylor.432@example.com,General,Python|Agile|Problem Solving|PowerPoint|Project Management,5.0,11.0,High School,1,3.76,145.8,0.12,8.7,0.135,0.284,0.224,anxious,0.304,Male,46+,0
+C0434,Noah Anderson 433,noah.anderson.433@example.com,Software Engineer,Java|AWS|SQL,3.0,9.8,PhD,4,4.19,130.0,0.106,4.39,0.091,0.579,0.135,neutral,0.421,Male,26-35,0
+C0435,Olivia Thomas 434,olivia.thomas.434@example.com,Software Engineer,AWS|Git|Java|REST APIs|Kubernetes,5.0,2.5,Master's,3,3.6,110.0,0.01,3.21,0.117,0.394,0.228,happy,0.34,Male,18-25,0
+C0436,Alice Johnson 435,alice.johnson.435@example.com,Software Engineer,SQL|Python|AWS|Docker,4.0,7.8,Master's,3,9.52,137.9,0.051,6.01,0.185,0.556,0.3,neutral,0.912,Non-binary,46+,1
+C0437,Bob Smith 436,bob.smith.436@example.com,Data Scientist,Python|PyTorch|Statistics|SQL|NLP|Tableau|Deep Learning,7.0,13.1,PhD,4,8.08,171.0,0.021,7.21,0.435,0.312,0.21,neutral,0.539,Non-binary,46+,1
+C0438,Carol Williams 437,carol.williams.437@example.com,General,Excel|Communication|Teamwork|Python|SQL|Project Management,6.0,13.1,Master's,3,7.75,118.7,0.073,8.17,0.397,0.339,0.282,confident,0.941,Non-binary,18-25,1
+C0439,David Brown 438,david.brown.438@example.com,General,PowerPoint|Excel|Project Management|Problem Solving|Agile|Teamwork,6.0,11.8,High School,1,3.9,163.7,0.045,7.71,0.274,0.55,0.05,confident,0.921,Female,26-35,0
+C0440,Eva Martinez 439,eva.martinez.439@example.com,Software Engineer,React|Java|SQL|Node.js,4.0,14.9,High School,1,4.12,174.3,0.135,8.36,0.11,0.303,0.143,happy,0.733,Non-binary,46+,0
+C0441,Frank Lee 440,frank.lee.440@example.com,Software Engineer,Kubernetes|Node.js|Java|REST APIs|React|SQL|Docker|AWS,8.0,9.6,PhD,4,8.66,117.9,0.017,3.61,0.045,0.496,0.281,happy,0.672,Male,36-45,1
+C0442,Grace Kim 441,grace.kim.441@example.com,Data Scientist,Python|TensorFlow|NLP|Statistics|SQL|R|Deep Learning,7.0,14.7,Master's,3,8.4,163.8,0.14,3.88,0.332,0.436,0.032,happy,0.65,Female,36-45,1
+C0443,Henry Patel 442,henry.patel.442@example.com,Software Engineer,Node.js|Git|SQL|Java|Docker,5.0,4.3,High School,1,7.19,124.7,0.149,3.86,0.498,0.483,0.143,neutral,0.622,Non-binary,46+,0
+C0444,Irene Chen 443,irene.chen.443@example.com,Software Engineer,React|Node.js|SQL|Kubernetes|AWS,5.0,0.8,Bachelor's,2,9.0,158.2,0.045,8.71,0.456,0.264,0.006,confident,0.519,Non-binary,46+,0
+C0445,James Wilson 444,james.wilson.444@example.com,Data Scientist,SQL|R|TensorFlow|Machine Learning|PyTorch|Statistics,6.0,10.5,PhD,4,3.68,125.9,0.119,9.06,0.027,0.574,0.091,neutral,0.675,Female,46+,0
+C0446,Karen Davis 445,karen.davis.445@example.com,Data Scientist,Deep Learning|NLP|Statistics|PyTorch,4.0,9.8,Master's,3,8.08,146.1,0.102,9.92,0.074,0.58,0.128,neutral,0.902,Male,36-45,1
+C0447,Liam Moore 446,liam.moore.446@example.com,Data Scientist,Python|R|PyTorch|TensorFlow,4.0,6.5,Bachelor's,2,7.39,132.3,0.005,4.69,0.244,0.475,0.286,confident,0.804,Non-binary,18-25,0
+C0448,Mia Taylor 447,mia.taylor.447@example.com,Data Scientist,SQL|TensorFlow|Tableau|Machine Learning|Python|PyTorch|Statistics|Deep Learning,8.0,1.8,Bachelor's,2,3.16,145.8,0.086,4.92,0.373,0.518,0.054,confident,0.95,Non-binary,46+,0
+C0449,Noah Anderson 448,noah.anderson.448@example.com,Data Scientist,Machine Learning|R|PyTorch|Python|Tableau|TensorFlow|Statistics,7.0,6.1,High School,1,5.76,165.4,0.118,6.71,0.032,0.535,0.162,happy,0.79,Male,18-25,0
+C0450,Olivia Thomas 449,olivia.thomas.449@example.com,Software Engineer,React|Python|Git|AWS|REST APIs|SQL|Docker,7.0,1.9,Bachelor's,2,7.57,107.0,0.039,8.27,0.042,0.25,0.09,neutral,0.575,Non-binary,18-25,0
+C0451,Alice Johnson 450,alice.johnson.450@example.com,Software Engineer,Python|SQL|Docker|Kubernetes|Git,5.0,6.7,PhD,4,7.87,141.8,0.148,5.46,0.269,0.284,0.03,happy,0.454,Male,26-35,0
+C0452,Bob Smith 451,bob.smith.451@example.com,Data Scientist,Machine Learning|Statistics|Deep Learning|TensorFlow,4.0,5.4,Bachelor's,2,8.1,133.8,0.082,4.82,0.325,0.265,0.137,anxious,0.74,Non-binary,26-35,0
+C0453,Carol Williams 452,carol.williams.452@example.com,General,Leadership|PowerPoint|Excel|Teamwork,4.0,5.6,Bachelor's,2,5.94,112.3,0.149,6.04,0.013,0.441,0.023,happy,0.645,Non-binary,46+,0
+C0454,David Brown 453,david.brown.453@example.com,Software Engineer,Java|Kubernetes|SQL|AWS|React,5.0,2.2,Bachelor's,2,4.92,107.8,0.147,4.56,0.476,0.513,0.037,anxious,0.683,Female,18-25,0
+C0455,Eva Martinez 454,eva.martinez.454@example.com,General,Agile|PowerPoint|Python|SQL|Communication,5.0,13.4,Bachelor's,2,5.23,160.1,0.027,8.64,0.339,0.515,0.166,confident,0.61,Male,36-45,0
+C0456,Frank Lee 455,frank.lee.455@example.com,Software Engineer,SQL|React|REST APIs|Java|Node.js|Docker|Git|Python,8.0,13.8,Master's,3,7.95,119.9,0.091,7.95,0.092,0.594,0.24,anxious,0.479,Female,26-35,1
+C0457,Grace Kim 456,grace.kim.456@example.com,Data Scientist,R|TensorFlow|SQL|Tableau|Machine Learning|Python|Statistics|Deep Learning,8.0,10.9,High School,1,4.16,104.6,0.112,6.88,0.246,0.55,0.289,confident,0.74,Non-binary,26-35,0
+C0458,Henry Patel 457,henry.patel.457@example.com,Data Scientist,Statistics|NLP|R|Deep Learning|Python|TensorFlow,6.0,2.9,High School,1,8.0,156.2,0.112,4.71,0.369,0.58,0.247,happy,0.695,Male,26-35,0
+C0459,Irene Chen 458,irene.chen.458@example.com,Software Engineer,Kubernetes|React|REST APIs,3.0,14.3,PhD,4,6.47,113.6,0.145,5.37,0.34,0.533,0.255,happy,0.489,Female,36-45,0
+C0460,James Wilson 459,james.wilson.459@example.com,Data Scientist,Python|SQL|Deep Learning|Machine Learning,4.0,13.9,High School,1,9.55,171.4,0.127,3.4,0.003,0.384,0.09,happy,0.303,Non-binary,26-35,0
+C0461,Karen Davis 460,karen.davis.460@example.com,Data Scientist,Python|R|SQL|Deep Learning|Statistics,5.0,1.3,Bachelor's,2,5.88,173.0,0.001,8.39,0.125,0.388,0.112,anxious,0.578,Male,36-45,0
+C0462,Liam Moore 461,liam.moore.461@example.com,Software Engineer,Git|React|SQL|REST APIs|Kubernetes|Node.js,6.0,0.1,Bachelor's,2,3.77,122.8,0.02,5.95,0.166,0.213,0.2,confident,0.924,Female,18-25,0
+C0463,Mia Taylor 462,mia.taylor.462@example.com,Data Scientist,Statistics|Tableau|Machine Learning|NLP|Deep Learning|TensorFlow,6.0,10.9,PhD,4,3.92,176.6,0.119,3.88,0.172,0.205,0.205,happy,0.741,Female,46+,0
+C0464,Noah Anderson 463,noah.anderson.463@example.com,General,Communication|Problem Solving|SQL|Project Management|Python|Excel|Agile|Leadership,8.0,3.7,Bachelor's,2,8.1,114.9,0.042,3.81,0.132,0.48,0.2,confident,0.429,Non-binary,18-25,0
+C0465,Olivia Thomas 464,olivia.thomas.464@example.com,General,Python|Project Management|Excel|Problem Solving|PowerPoint|Leadership|Teamwork|Communication,8.0,2.0,High School,1,4.92,115.4,0.022,3.12,0.1,0.546,0.114,anxious,0.755,Male,26-35,0
+C0466,Alice Johnson 465,alice.johnson.465@example.com,Data Scientist,Tableau|Python|SQL|PyTorch|Statistics|Machine Learning,6.0,1.7,Master's,3,4.96,128.1,0.063,5.24,0.024,0.216,0.016,anxious,0.438,Female,36-45,0
+C0467,Bob Smith 466,bob.smith.466@example.com,General,Problem Solving|Project Management|PowerPoint,3.0,14.2,Master's,3,5.34,108.9,0.1,7.78,0.385,0.252,0.108,anxious,0.783,Non-binary,36-45,1
+C0468,Carol Williams 467,carol.williams.467@example.com,Software Engineer,Docker|Node.js|AWS|Python|Git|Java|Kubernetes|SQL,8.0,8.8,Bachelor's,2,4.35,135.7,0.015,9.59,0.31,0.321,0.142,neutral,0.647,Male,18-25,1
+C0469,David Brown 468,david.brown.468@example.com,Software Engineer,AWS|SQL|Docker|REST APIs,4.0,12.8,Master's,3,9.26,135.9,0.108,9.38,0.034,0.368,0.279,happy,0.409,Female,26-35,1
+C0470,Eva Martinez 469,eva.martinez.469@example.com,Data Scientist,NLP|Python|Deep Learning,3.0,11.1,PhD,4,6.47,142.6,0.077,3.52,0.219,0.404,0.169,confident,0.561,Female,26-35,0
+C0471,Frank Lee 470,frank.lee.470@example.com,Software Engineer,React|Node.js|Python,3.0,13.2,PhD,4,6.53,157.6,0.039,8.97,0.148,0.307,0.036,neutral,0.33,Male,36-45,0
+C0472,Grace Kim 471,grace.kim.471@example.com,Software Engineer,React|Docker|REST APIs|Git|Python|Java|SQL|AWS,8.0,1.7,Master's,3,7.43,177.8,0.049,9.62,0.442,0.306,0.04,anxious,0.511,Male,18-25,0
+C0473,Henry Patel 472,henry.patel.472@example.com,Data Scientist,TensorFlow|Machine Learning|NLP|Python,4.0,8.1,High School,1,8.06,155.0,0.142,4.8,0.313,0.442,0.062,confident,0.443,Female,26-35,0
+C0474,Irene Chen 473,irene.chen.473@example.com,General,Problem Solving|Project Management|SQL|Leadership|Teamwork|Excel|Python|Communication,8.0,13.5,High School,1,6.47,136.8,0.122,4.23,0.285,0.577,0.054,anxious,0.314,Male,26-35,1
+C0475,James Wilson 474,james.wilson.474@example.com,Data Scientist,NLP|Deep Learning|R|Tableau|Python|Statistics|SQL|TensorFlow,8.0,13.6,PhD,4,3.7,142.1,0.109,8.66,0.302,0.351,0.006,happy,0.796,Non-binary,18-25,1
+C0476,Karen Davis 475,karen.davis.475@example.com,Software Engineer,Java|Docker|React|Kubernetes,4.0,9.0,High School,1,9.7,108.5,0.11,5.37,0.354,0.281,0.144,confident,0.83,Female,36-45,0
+C0477,Liam Moore 476,liam.moore.476@example.com,Data Scientist,Deep Learning|Python|TensorFlow|PyTorch,4.0,8.2,High School,1,8.77,108.2,0.045,6.58,0.418,0.257,0.274,happy,0.447,Female,26-35,0
+C0478,Mia Taylor 477,mia.taylor.477@example.com,Data Scientist,TensorFlow|Deep Learning|SQL|PyTorch|Tableau|Python|Statistics|NLP,8.0,14.9,Bachelor's,2,3.71,176.5,0.054,7.31,0.059,0.569,0.276,happy,0.693,Male,46+,1
+C0479,Noah Anderson 478,noah.anderson.478@example.com,General,Agile|Project Management|Problem Solving|Leadership|Teamwork,5.0,10.3,Master's,3,5.44,108.3,0.137,7.63,0.466,0.524,0.213,happy,0.813,Male,26-35,1
+C0480,Olivia Thomas 479,olivia.thomas.479@example.com,Data Scientist,SQL|Tableau|Statistics|NLP,4.0,1.0,PhD,4,9.72,122.3,0.014,9.96,0.091,0.354,0.096,confident,0.613,Female,36-45,1
+C0481,Alice Johnson 480,alice.johnson.480@example.com,Software Engineer,Node.js|AWS|SQL|Docker|REST APIs|Git|Kubernetes|React,8.0,8.0,Bachelor's,2,5.69,146.5,0.063,7.05,0.347,0.499,0.211,neutral,0.535,Male,18-25,0
+C0482,Bob Smith 481,bob.smith.481@example.com,Data Scientist,Tableau|Machine Learning|R|Python|Statistics|PyTorch|NLP,7.0,4.4,Bachelor's,2,8.85,144.1,0.14,5.95,0.105,0.29,0.224,happy,0.925,Non-binary,26-35,0
+C0483,Carol Williams 482,carol.williams.482@example.com,Data Scientist,Python|SQL|PyTorch|NLP|Tableau|Statistics|TensorFlow|R,8.0,12.6,Bachelor's,2,3.21,129.2,0.012,3.54,0.285,0.525,0.045,neutral,0.605,Male,36-45,0
+C0484,David Brown 483,david.brown.483@example.com,Data Scientist,PyTorch|Tableau|Python|Machine Learning|Statistics|R,6.0,0.9,High School,1,7.23,113.9,0.024,5.77,0.212,0.579,0.136,anxious,0.897,Non-binary,36-45,0
+C0485,Eva Martinez 484,eva.martinez.484@example.com,General,Problem Solving|Project Management|PowerPoint|Communication,4.0,7.8,Bachelor's,2,8.2,132.0,0.008,5.75,0.411,0.59,0.182,happy,0.831,Female,46+,0
+C0486,Frank Lee 485,frank.lee.485@example.com,Data Scientist,SQL|NLP|Machine Learning|Python|Tableau|Deep Learning|R|TensorFlow,8.0,1.6,High School,1,5.54,162.3,0.05,4.68,0.081,0.243,0.064,happy,0.792,Female,26-35,0
+C0487,Grace Kim 486,grace.kim.486@example.com,General,Communication|Excel|PowerPoint|Agile,4.0,14.6,High School,1,6.95,163.2,0.007,5.2,0.472,0.203,0.107,anxious,0.923,Non-binary,26-35,0
+C0488,Henry Patel 487,henry.patel.487@example.com,Data Scientist,PyTorch|Machine Learning|R|Statistics|Deep Learning|TensorFlow,6.0,1.5,Bachelor's,2,3.17,163.7,0.072,9.08,0.019,0.264,0.205,happy,0.875,Male,26-35,0
+C0489,Irene Chen 488,irene.chen.488@example.com,Software Engineer,React|REST APIs|Kubernetes|Node.js|Java|SQL|Docker|Git,8.0,9.4,PhD,4,3.28,157.0,0.102,4.67,0.499,0.443,0.287,confident,0.363,Male,26-35,1
+C0490,James Wilson 489,james.wilson.489@example.com,Data Scientist,R|Tableau|NLP|Deep Learning|Machine Learning|Statistics|PyTorch,7.0,2.4,Master's,3,7.04,128.3,0.011,7.97,0.23,0.594,0.294,confident,0.723,Male,18-25,1
+C0491,Karen Davis 490,karen.davis.490@example.com,General,Communication|Teamwork|PowerPoint|Excel|Problem Solving|SQL,6.0,13.8,Bachelor's,2,6.09,141.0,0.094,5.2,0.042,0.365,0.135,happy,0.703,Non-binary,18-25,1
+C0492,Liam Moore 491,liam.moore.491@example.com,General,Python|Communication|Project Management|Problem Solving,4.0,1.6,PhD,4,4.11,131.9,0.011,5.72,0.231,0.237,0.14,confident,0.371,Male,18-25,0
+C0493,Mia Taylor 492,mia.taylor.492@example.com,Data Scientist,Deep Learning|SQL|PyTorch|Python|Machine Learning|Tableau,6.0,14.9,PhD,4,4.49,159.3,0.017,6.18,0.273,0.579,0.044,neutral,0.508,Male,46+,1
+C0494,Noah Anderson 493,noah.anderson.493@example.com,Software Engineer,AWS|Git|Node.js|Python|Java,5.0,13.0,PhD,4,4.89,150.9,0.013,3.48,0.203,0.319,0.214,confident,0.641,Non-binary,36-45,0
+C0495,Olivia Thomas 494,olivia.thomas.494@example.com,Software Engineer,Java|AWS|Kubernetes,3.0,14.5,Master's,3,4.15,127.9,0.063,6.33,0.344,0.264,0.209,anxious,0.893,Non-binary,46+,1
+C0496,Alice Johnson 495,alice.johnson.495@example.com,Software Engineer,REST APIs|Node.js|Java|Kubernetes|AWS|Docker|Git,7.0,4.9,Master's,3,3.1,171.7,0.14,6.5,0.158,0.517,0.202,anxious,0.638,Male,46+,0
+C0497,Bob Smith 496,bob.smith.496@example.com,Software Engineer,Git|Java|Python|SQL|Kubernetes|AWS|Node.js|React,8.0,8.2,Bachelor's,2,7.21,117.3,0.031,4.34,0.34,0.582,0.111,anxious,0.311,Female,18-25,0
+C0498,Carol Williams 497,carol.williams.497@example.com,General,SQL|Problem Solving|Python|Project Management|Agile|PowerPoint,6.0,6.4,Master's,3,3.79,114.1,0.064,4.24,0.297,0.417,0.114,confident,0.712,Non-binary,18-25,0
+C0499,David Brown 498,david.brown.498@example.com,Software Engineer,Java|Python|AWS,3.0,1.6,High School,1,7.43,140.3,0.121,7.67,0.426,0.285,0.233,confident,0.374,Female,18-25,0
+C0500,Eva Martinez 499,eva.martinez.499@example.com,Data Scientist,SQL|NLP|Python|Machine Learning|R|TensorFlow,6.0,4.3,Master's,3,5.15,172.2,0.136,7.71,0.002,0.564,0.01,happy,0.4,Female,36-45,0
+C0501,Frank Lee 500,frank.lee.500@example.com,Data Scientist,NLP|SQL|Deep Learning|TensorFlow,4.0,14.6,Bachelor's,2,7.31,131.5,0.008,9.52,0.215,0.576,0.117,neutral,0.562,Female,26-35,1
+C0502,Grace Kim 501,grace.kim.501@example.com,Data Scientist,R|Machine Learning|NLP|PyTorch,4.0,8.7,PhD,4,8.9,150.2,0.039,6.87,0.474,0.282,0.028,confident,0.307,Non-binary,26-35,1
+C0503,Henry Patel 502,henry.patel.502@example.com,Software Engineer,SQL|Java|AWS|Python|Kubernetes|REST APIs|Node.js,7.0,9.5,Master's,3,4.31,152.2,0.033,4.36,0.42,0.491,0.242,confident,0.801,Non-binary,18-25,0
+C0504,Irene Chen 503,irene.chen.503@example.com,Data Scientist,Machine Learning|Python|R,3.0,1.7,High School,1,3.75,122.6,0.134,3.65,0.247,0.345,0.251,confident,0.365,Male,46+,0
+C0505,James Wilson 504,james.wilson.504@example.com,Software Engineer,Java|Node.js|AWS|SQL|React|Git,6.0,12.1,Bachelor's,2,5.09,172.3,0.099,7.42,0.427,0.247,0.103,anxious,0.615,Non-binary,18-25,0
+C0506,Karen Davis 505,karen.davis.505@example.com,Software Engineer,Docker|Java|Node.js|REST APIs|Python|AWS|Kubernetes,7.0,7.8,Bachelor's,2,4.51,129.2,0.135,3.21,0.069,0.233,0.207,neutral,0.474,Female,26-35,0
+C0507,Liam Moore 506,liam.moore.506@example.com,Software Engineer,SQL|Docker|Git|Kubernetes|Node.js,5.0,6.5,PhD,4,9.46,120.0,0.03,8.92,0.359,0.585,0.031,anxious,0.408,Male,46+,0
+C0508,Mia Taylor 507,mia.taylor.507@example.com,Data Scientist,SQL|TensorFlow|PyTorch|Statistics|Python|NLP,6.0,5.7,Bachelor's,2,6.97,129.9,0.095,3.45,0.084,0.214,0.153,confident,0.491,Non-binary,36-45,0
+C0509,Noah Anderson 508,noah.anderson.508@example.com,Data Scientist,R|Machine Learning|PyTorch,3.0,6.4,Bachelor's,2,5.5,105.8,0.099,5.6,0.39,0.249,0.096,happy,0.766,Male,46+,0
+C0510,Olivia Thomas 509,olivia.thomas.509@example.com,General,Excel|Python|Leadership|Agile|Project Management,5.0,9.0,Bachelor's,2,3.72,122.2,0.091,9.18,0.43,0.23,0.268,confident,0.743,Female,36-45,0
+C0511,Alice Johnson 510,alice.johnson.510@example.com,Data Scientist,Deep Learning|Python|Tableau|NLP,4.0,0.7,Master's,3,5.95,109.9,0.026,5.29,0.191,0.431,0.086,happy,0.893,Female,26-35,0
+C0512,Bob Smith 511,bob.smith.511@example.com,Data Scientist,Statistics|NLP|Python,3.0,5.1,High School,1,3.49,107.6,0.12,8.06,0.137,0.501,0.12,anxious,0.621,Male,46+,0
+C0513,Carol Williams 512,carol.williams.512@example.com,Data Scientist,Tableau|NLP|R|SQL|Machine Learning|TensorFlow|Python|Deep Learning,8.0,3.4,High School,1,3.97,179.5,0.129,8.07,0.113,0.235,0.217,anxious,0.83,Non-binary,18-25,0
+C0514,David Brown 513,david.brown.513@example.com,General,PowerPoint|Communication|Leadership,3.0,0.7,Master's,3,3.53,126.3,0.092,8.69,0.135,0.268,0.041,confident,0.378,Female,26-35,0
+C0515,Eva Martinez 514,eva.martinez.514@example.com,General,SQL|Leadership|Excel|PowerPoint|Agile|Teamwork,6.0,14.6,Master's,3,8.41,138.6,0.014,8.36,0.356,0.341,0.251,neutral,0.729,Non-binary,26-35,1
+C0516,Frank Lee 515,frank.lee.515@example.com,General,Leadership|SQL|Communication,3.0,3.2,Bachelor's,2,6.28,130.8,0.073,5.38,0.407,0.505,0.154,anxious,0.794,Female,46+,0
+C0517,Grace Kim 516,grace.kim.516@example.com,General,Python|Leadership|Project Management|Agile,4.0,13.8,PhD,4,9.83,169.4,0.077,8.46,0.094,0.311,0.049,anxious,0.918,Non-binary,18-25,1
+C0518,Henry Patel 517,henry.patel.517@example.com,Software Engineer,Java|REST APIs|Node.js|Python|Git|SQL,6.0,4.0,PhD,4,7.63,136.2,0.04,9.49,0.042,0.373,0.045,confident,0.63,Male,46+,0
+C0519,Irene Chen 518,irene.chen.518@example.com,Data Scientist,R|Python|SQL|PyTorch|Deep Learning,5.0,2.9,Bachelor's,2,5.82,147.5,0.079,6.46,0.217,0.472,0.194,happy,0.443,Male,18-25,0
+C0520,James Wilson 519,james.wilson.519@example.com,General,Excel|Leadership|Python|Project Management|SQL,5.0,13.2,PhD,4,5.74,108.1,0.11,9.16,0.134,0.282,0.236,anxious,0.714,Non-binary,36-45,1
+C0521,Karen Davis 520,karen.davis.520@example.com,General,Leadership|Project Management|SQL,3.0,11.1,Bachelor's,2,4.19,154.5,0.025,5.33,0.228,0.585,0.2,confident,0.517,Male,36-45,0
+C0522,Liam Moore 521,liam.moore.521@example.com,Software Engineer,Python|Kubernetes|Git|Docker,4.0,0.0,Bachelor's,2,6.31,103.6,0.003,7.76,0.145,0.291,0.151,neutral,0.804,Male,36-45,0
+C0523,Mia Taylor 522,mia.taylor.522@example.com,General,SQL|Agile|Teamwork|PowerPoint|Project Management,5.0,10.0,Master's,3,5.55,101.1,0.053,7.97,0.446,0.51,0.257,confident,0.373,Non-binary,18-25,0
+C0524,Noah Anderson 523,noah.anderson.523@example.com,Software Engineer,Node.js|React|Kubernetes|REST APIs|Python|Java,6.0,8.7,PhD,4,5.52,159.5,0.029,9.68,0.319,0.586,0.263,confident,0.942,Non-binary,26-35,1
+C0525,Olivia Thomas 524,olivia.thomas.524@example.com,Data Scientist,PyTorch|NLP|SQL|TensorFlow|Deep Learning|Machine Learning|Tableau|Python,8.0,0.6,Master's,3,8.84,109.8,0.119,6.97,0.396,0.339,0.033,happy,0.624,Non-binary,26-35,0
+C0526,Alice Johnson 525,alice.johnson.525@example.com,Data Scientist,Machine Learning|Statistics|TensorFlow|Tableau|SQL|R|NLP|PyTorch,8.0,4.3,Master's,3,3.11,103.3,0.042,7.15,0.027,0.322,0.129,happy,0.332,Male,36-45,0
+C0527,Bob Smith 526,bob.smith.526@example.com,Data Scientist,Statistics|Machine Learning|R|PyTorch|NLP|Tableau|TensorFlow,7.0,6.5,High School,1,5.04,102.6,0.14,4.74,0.339,0.354,0.12,happy,0.88,Female,36-45,0
+C0528,Carol Williams 527,carol.williams.527@example.com,Software Engineer,AWS|Kubernetes|React|SQL|Java|Git|REST APIs,7.0,6.2,Bachelor's,2,5.11,106.8,0.085,7.4,0.273,0.35,0.263,confident,0.362,Non-binary,46+,0
+C0529,David Brown 528,david.brown.528@example.com,General,Python|Teamwork|SQL|Project Management|Excel,5.0,7.0,PhD,4,6.23,173.0,0.004,8.37,0.044,0.256,0.272,neutral,0.677,Female,26-35,1
+C0530,Eva Martinez 529,eva.martinez.529@example.com,General,Agile|PowerPoint|Communication|Problem Solving|Excel|Leadership|Teamwork,7.0,10.1,PhD,4,8.65,170.0,0.069,3.38,0.027,0.532,0.195,anxious,0.686,Female,46+,0
+C0531,Frank Lee 530,frank.lee.530@example.com,General,Communication|Leadership|Agile|Teamwork|Python,5.0,7.7,PhD,4,3.95,171.6,0.096,4.08,0.314,0.488,0.281,confident,0.705,Male,18-25,0
+C0532,Grace Kim 531,grace.kim.531@example.com,Software Engineer,React|Java|SQL,3.0,3.7,High School,1,6.32,166.6,0.067,3.39,0.061,0.362,0.295,neutral,0.847,Non-binary,36-45,0
+C0533,Henry Patel 532,henry.patel.532@example.com,General,SQL|Leadership|Problem Solving|Python|Teamwork|Communication|Agile|PowerPoint,8.0,12.3,Bachelor's,2,4.2,159.3,0.082,6.33,0.145,0.467,0.288,confident,0.539,Female,46+,0
+C0534,Irene Chen 533,irene.chen.533@example.com,Data Scientist,R|Tableau|SQL|Statistics|Deep Learning|NLP|Python|TensorFlow,8.0,6.9,PhD,4,3.08,124.2,0.097,9.25,0.31,0.217,0.272,neutral,0.604,Non-binary,46+,0
+C0535,James Wilson 534,james.wilson.534@example.com,Data Scientist,Machine Learning|PyTorch|Deep Learning,3.0,5.2,PhD,4,6.59,114.0,0.023,7.59,0.282,0.384,0.258,neutral,0.481,Non-binary,36-45,0
+C0536,Karen Davis 535,karen.davis.535@example.com,Data Scientist,Tableau|SQL|NLP,3.0,9.1,Bachelor's,2,7.03,174.2,0.116,6.68,0.065,0.33,0.287,anxious,0.68,Female,18-25,0
+C0537,Liam Moore 536,liam.moore.536@example.com,Software Engineer,React|Node.js|Java,3.0,10.0,PhD,4,9.54,138.1,0.114,9.87,0.404,0.493,0.071,neutral,0.773,Female,46+,1
+C0538,Mia Taylor 537,mia.taylor.537@example.com,Software Engineer,REST APIs|Docker|Java,3.0,0.6,High School,1,6.09,129.9,0.095,3.21,0.087,0.243,0.135,neutral,0.943,Non-binary,26-35,0
+C0539,Noah Anderson 538,noah.anderson.538@example.com,Software Engineer,Git|REST APIs|Docker|Java|AWS,5.0,11.1,PhD,4,8.7,164.7,0.029,7.07,0.315,0.467,0.061,neutral,0.881,Female,46+,1
+C0540,Olivia Thomas 539,olivia.thomas.539@example.com,General,Leadership|Teamwork|Project Management|Python|Problem Solving|PowerPoint|Excel,7.0,2.9,Bachelor's,2,6.99,137.9,0.053,7.33,0.279,0.255,0.02,confident,0.707,Male,18-25,0
+C0541,Alice Johnson 540,alice.johnson.540@example.com,Software Engineer,Docker|Java|SQL|Node.js|Git|Python|React,7.0,0.3,Master's,3,9.46,120.1,0.105,3.48,0.436,0.587,0.022,neutral,0.855,Non-binary,36-45,0
+C0542,Bob Smith 541,bob.smith.541@example.com,Data Scientist,Python|Statistics|R|TensorFlow|Deep Learning|Machine Learning|NLP,7.0,0.5,PhD,4,4.83,126.8,0.115,3.98,0.274,0.494,0.277,happy,0.453,Male,18-25,0
+C0543,Carol Williams 542,carol.williams.542@example.com,Data Scientist,SQL|R|Tableau,3.0,14.2,Master's,3,8.06,108.3,0.074,4.58,0.175,0.391,0.234,neutral,0.314,Male,18-25,0
+C0544,David Brown 543,david.brown.543@example.com,Software Engineer,REST APIs|AWS|Python|Docker|Node.js|Git|Kubernetes,7.0,11.5,Bachelor's,2,6.01,134.1,0.021,6.07,0.449,0.593,0.11,neutral,0.523,Male,26-35,1
+C0545,Eva Martinez 544,eva.martinez.544@example.com,Software Engineer,REST APIs|Python|Node.js,3.0,6.2,High School,1,9.94,101.2,0.108,8.69,0.038,0.251,0.054,happy,0.504,Non-binary,26-35,0
+C0546,Frank Lee 545,frank.lee.545@example.com,Data Scientist,NLP|SQL|Tableau|PyTorch,4.0,1.8,High School,1,3.53,175.1,0.031,7.94,0.407,0.559,0.258,confident,0.764,Female,36-45,0
+C0547,Grace Kim 546,grace.kim.546@example.com,General,Python|PowerPoint|Teamwork|SQL,4.0,8.1,High School,1,3.38,172.0,0.106,7.35,0.14,0.281,0.041,neutral,0.498,Non-binary,26-35,0
+C0548,Henry Patel 547,henry.patel.547@example.com,Software Engineer,React|Python|Node.js|Kubernetes|Git,5.0,9.7,PhD,4,9.67,101.7,0.125,4.89,0.294,0.32,0.29,happy,0.481,Non-binary,46+,0
+C0549,Irene Chen 548,irene.chen.548@example.com,Data Scientist,SQL|NLP|Tableau,3.0,0.7,Bachelor's,2,5.66,152.8,0.08,7.62,0.016,0.505,0.281,anxious,0.9,Female,26-35,0
+C0550,James Wilson 549,james.wilson.549@example.com,Software Engineer,REST APIs|AWS|SQL|Git|Kubernetes,5.0,13.9,High School,1,8.65,144.3,0.143,9.53,0.144,0.596,0.16,confident,0.672,Non-binary,36-45,1
+C0551,Karen Davis 550,karen.davis.550@example.com,Software Engineer,Git|Node.js|React|Python|REST APIs|Kubernetes,6.0,1.3,Bachelor's,2,8.4,123.7,0.086,3.27,0.137,0.307,0.075,happy,0.381,Non-binary,36-45,0
+C0552,Liam Moore 551,liam.moore.551@example.com,Data Scientist,Tableau|NLP|Python|Deep Learning,4.0,0.1,High School,1,9.76,138.4,0.127,4.52,0.029,0.576,0.083,anxious,0.92,Female,26-35,0
+C0553,Mia Taylor 552,mia.taylor.552@example.com,Data Scientist,TensorFlow|Tableau|Machine Learning|R|PyTorch,5.0,2.6,High School,1,4.63,152.4,0.028,6.55,0.22,0.327,0.166,neutral,0.34,Non-binary,36-45,0
+C0554,Noah Anderson 553,noah.anderson.553@example.com,Data Scientist,PyTorch|Statistics|Python,3.0,9.0,Master's,3,3.76,140.6,0.017,3.54,0.102,0.428,0.249,confident,0.346,Female,36-45,0
+C0555,Olivia Thomas 554,olivia.thomas.554@example.com,Software Engineer,Kubernetes|REST APIs|SQL,3.0,14.6,Master's,3,6.29,177.9,0.093,4.12,0.022,0.572,0.274,happy,0.369,Male,36-45,0
+C0556,Alice Johnson 555,alice.johnson.555@example.com,General,Python|Teamwork|Excel|SQL|PowerPoint|Communication|Leadership|Problem Solving,8.0,11.4,High School,1,9.69,176.7,0.149,6.96,0.499,0.452,0.22,happy,0.851,Non-binary,18-25,1
+C0557,Bob Smith 556,bob.smith.556@example.com,General,Python|Agile|SQL|Project Management|Problem Solving|Leadership,6.0,12.5,Master's,3,9.38,126.3,0.12,9.84,0.115,0.326,0.292,neutral,0.589,Female,36-45,1
+C0558,Carol Williams 557,carol.williams.557@example.com,Software Engineer,SQL|REST APIs|Java|React|Kubernetes,5.0,7.3,Bachelor's,2,6.14,133.5,0.085,8.79,0.063,0.415,0.233,confident,0.738,Non-binary,26-35,0
+C0559,David Brown 558,david.brown.558@example.com,General,PowerPoint|Teamwork|Python|Communication|Problem Solving,5.0,6.1,Bachelor's,2,7.03,150.6,0.116,9.3,0.438,0.206,0.036,anxious,0.798,Non-binary,46+,0
+C0560,Eva Martinez 559,eva.martinez.559@example.com,General,Project Management|Communication|Problem Solving,3.0,0.4,Bachelor's,2,9.93,110.6,0.13,9.43,0.452,0.342,0.121,neutral,0.763,Male,36-45,0
+C0561,Frank Lee 560,frank.lee.560@example.com,Data Scientist,NLP|R|Python|Tableau|PyTorch|Machine Learning|Deep Learning,7.0,13.7,PhD,4,8.18,134.9,0.114,7.9,0.367,0.489,0.177,happy,0.399,Male,36-45,1
+C0562,Grace Kim 561,grace.kim.561@example.com,General,SQL|Problem Solving|Teamwork|Excel|Leadership|PowerPoint|Project Management|Communication,8.0,3.5,PhD,4,5.39,145.1,0.135,7.06,0.422,0.371,0.097,anxious,0.792,Male,18-25,1
+C0563,Henry Patel 562,henry.patel.562@example.com,General,Excel|Problem Solving|PowerPoint|SQL|Python|Project Management|Communication|Leadership,8.0,4.3,High School,1,5.01,138.9,0.034,4.19,0.47,0.304,0.182,happy,0.901,Non-binary,36-45,0
+C0564,Irene Chen 563,irene.chen.563@example.com,Software Engineer,Node.js|SQL|React,3.0,0.4,High School,1,9.72,143.2,0.12,3.05,0.416,0.21,0.061,confident,0.776,Non-binary,26-35,0
+C0565,James Wilson 564,james.wilson.564@example.com,Data Scientist,R|NLP|Tableau|Deep Learning|SQL,5.0,3.9,Bachelor's,2,9.95,158.5,0.017,5.48,0.04,0.517,0.218,anxious,0.402,Female,36-45,0
+C0566,Karen Davis 565,karen.davis.565@example.com,Data Scientist,Statistics|R|PyTorch|Python|Deep Learning|SQL|Machine Learning|TensorFlow,8.0,12.6,High School,1,9.64,150.2,0.037,7.1,0.436,0.288,0.059,confident,0.398,Male,46+,1
+C0567,Liam Moore 566,liam.moore.566@example.com,Data Scientist,Deep Learning|R|NLP|Python,4.0,6.5,PhD,4,6.9,116.7,0.027,5.93,0.132,0.352,0.175,anxious,0.615,Non-binary,26-35,0
+C0568,Mia Taylor 567,mia.taylor.567@example.com,Data Scientist,TensorFlow|Tableau|Statistics|SQL,4.0,9.5,Master's,3,6.8,123.6,0.033,9.74,0.448,0.506,0.126,confident,0.512,Non-binary,46+,0
+C0569,Noah Anderson 568,noah.anderson.568@example.com,Software Engineer,Git|Kubernetes|Java|React,4.0,10.5,Bachelor's,2,8.42,138.7,0.121,6.42,0.206,0.294,0.087,neutral,0.878,Female,18-25,0
+C0570,Olivia Thomas 569,olivia.thomas.569@example.com,General,PowerPoint|Teamwork|Problem Solving|Excel|SQL,5.0,6.4,Master's,3,9.39,121.5,0.109,5.38,0.409,0.323,0.123,neutral,0.648,Non-binary,18-25,0
+C0571,Alice Johnson 570,alice.johnson.570@example.com,General,Teamwork|Project Management|Communication|Agile|SQL|Excel|Problem Solving,7.0,11.7,Master's,3,9.39,161.3,0.083,7.58,0.259,0.345,0.06,neutral,0.845,Female,26-35,1
+C0572,Bob Smith 571,bob.smith.571@example.com,Data Scientist,PyTorch|NLP|SQL|R,4.0,8.3,Bachelor's,2,9.58,102.9,0.003,9.58,0.051,0.359,0.145,neutral,0.484,Male,26-35,1
+C0573,Carol Williams 572,carol.williams.572@example.com,General,Excel|Communication|PowerPoint|Teamwork|Python|Agile|SQL|Problem Solving,8.0,12.3,Master's,3,9.03,106.1,0.076,7.92,0.366,0.208,0.223,neutral,0.362,Non-binary,46+,1
+C0574,David Brown 573,david.brown.573@example.com,Software Engineer,Docker|Kubernetes|AWS|REST APIs|SQL|Python|React,7.0,4.1,Bachelor's,2,3.7,177.5,0.086,5.64,0.215,0.289,0.122,anxious,0.614,Non-binary,26-35,0
+C0575,Eva Martinez 574,eva.martinez.574@example.com,Data Scientist,Tableau|SQL|PyTorch,3.0,11.4,High School,1,6.17,146.2,0.004,8.4,0.224,0.391,0.033,anxious,0.516,Non-binary,18-25,0
+C0576,Frank Lee 575,frank.lee.575@example.com,Software Engineer,React|Node.js|Git|Docker|Java|Python|Kubernetes,7.0,6.0,PhD,4,6.66,167.2,0.114,3.41,0.247,0.365,0.222,neutral,0.324,Non-binary,46+,0
+C0577,Grace Kim 576,grace.kim.576@example.com,Software Engineer,Node.js|SQL|Git|Docker|REST APIs,5.0,4.7,Bachelor's,2,5.25,156.7,0.077,9.01,0.496,0.233,0.032,happy,0.544,Male,26-35,0
+C0578,Henry Patel 577,henry.patel.577@example.com,General,Leadership|Project Management|Excel|SQL|Communication|Teamwork|Problem Solving|Agile,8.0,2.6,PhD,4,3.98,169.9,0.063,3.06,0.059,0.598,0.216,anxious,0.64,Non-binary,36-45,0
+C0579,Irene Chen 578,irene.chen.578@example.com,General,Project Management|Agile|PowerPoint|SQL|Teamwork|Leadership|Python|Excel,8.0,9.1,PhD,4,6.24,174.9,0.139,8.04,0.426,0.254,0.157,confident,0.306,Female,26-35,0
+C0580,James Wilson 579,james.wilson.579@example.com,Software Engineer,Java|Python|Docker|Kubernetes|REST APIs|AWS,6.0,10.4,PhD,4,5.32,104.9,0.07,4.1,0.175,0.424,0.068,happy,0.903,Female,36-45,1
+C0581,Karen Davis 580,karen.davis.580@example.com,Data Scientist,TensorFlow|PyTorch|SQL|Machine Learning|NLP|Statistics|R,7.0,1.2,Bachelor's,2,3.72,117.3,0.027,6.95,0.063,0.409,0.193,confident,0.515,Non-binary,36-45,0
+C0582,Liam Moore 581,liam.moore.581@example.com,General,SQL|Excel|Project Management|Communication|Leadership|Teamwork|Problem Solving,7.0,13.9,Bachelor's,2,4.0,138.0,0.0,3.54,0.485,0.255,0.242,confident,0.732,Female,36-45,0
+C0583,Mia Taylor 582,mia.taylor.582@example.com,General,Excel|Python|Problem Solving,3.0,5.7,PhD,4,7.94,128.4,0.126,5.22,0.039,0.442,0.064,neutral,0.915,Female,26-35,0
+C0584,Noah Anderson 583,noah.anderson.583@example.com,Data Scientist,Tableau|NLP|TensorFlow|PyTorch|Python|Statistics|Deep Learning,7.0,9.8,Bachelor's,2,3.18,129.3,0.07,7.69,0.364,0.286,0.168,neutral,0.549,Male,18-25,1
+C0585,Olivia Thomas 584,olivia.thomas.584@example.com,Software Engineer,Kubernetes|SQL|Node.js|Python|Docker|React,6.0,4.9,Master's,3,9.41,140.2,0.002,4.91,0.324,0.457,0.119,anxious,0.478,Male,18-25,0
+C0586,Alice Johnson 585,alice.johnson.585@example.com,General,Agile|SQL|Python|Leadership|Excel|PowerPoint,6.0,12.1,High School,1,5.59,149.0,0.107,7.94,0.088,0.54,0.025,happy,0.336,Non-binary,18-25,0
+C0587,Bob Smith 586,bob.smith.586@example.com,Data Scientist,Statistics|TensorFlow|Deep Learning,3.0,9.8,High School,1,5.33,153.8,0.135,9.28,0.085,0.595,0.217,anxious,0.636,Non-binary,46+,0
+C0588,Carol Williams 587,carol.williams.587@example.com,Data Scientist,Python|R|Deep Learning|SQL|TensorFlow|Statistics|Machine Learning|NLP,8.0,2.6,High School,1,4.93,115.9,0.076,4.21,0.373,0.535,0.001,anxious,0.664,Male,36-45,0
+C0589,David Brown 588,david.brown.588@example.com,Data Scientist,R|Tableau|NLP|Python|SQL|Statistics|PyTorch,7.0,2.8,High School,1,8.37,163.1,0.033,5.62,0.041,0.49,0.074,neutral,0.786,Non-binary,26-35,0
+C0590,Eva Martinez 589,eva.martinez.589@example.com,Data Scientist,SQL|TensorFlow|Machine Learning,3.0,4.2,Master's,3,5.9,166.8,0.041,4.39,0.49,0.304,0.132,happy,0.618,Non-binary,36-45,0
+C0591,Frank Lee 590,frank.lee.590@example.com,Data Scientist,Statistics|Tableau|Machine Learning|Python|TensorFlow|Deep Learning|R|NLP,8.0,8.5,PhD,4,5.43,164.9,0.119,4.45,0.35,0.402,0.249,anxious,0.359,Male,36-45,0
+C0592,Grace Kim 591,grace.kim.591@example.com,Software Engineer,Docker|Python|Java|REST APIs|Kubernetes|Git,6.0,7.1,PhD,4,7.11,129.8,0.057,7.12,0.017,0.481,0.189,happy,0.403,Female,36-45,0
+C0593,Henry Patel 592,henry.patel.592@example.com,Data Scientist,R|Machine Learning|PyTorch|Statistics|NLP|Deep Learning|Tableau|Python,8.0,6.6,PhD,4,7.16,155.6,0.11,6.32,0.122,0.489,0.18,confident,0.741,Female,18-25,1
+C0594,Irene Chen 593,irene.chen.593@example.com,Software Engineer,Java|AWS|SQL|Git|React|Docker|Node.js,7.0,8.9,Bachelor's,2,6.59,173.8,0.133,9.76,0.471,0.279,0.292,neutral,0.384,Female,18-25,1
+C0595,James Wilson 594,james.wilson.594@example.com,Software Engineer,React|Kubernetes|Git|Node.js|Java,5.0,6.9,Bachelor's,2,4.4,113.8,0.046,4.29,0.429,0.375,0.217,neutral,0.745,Female,18-25,0
+C0596,Karen Davis 595,karen.davis.595@example.com,Data Scientist,PyTorch|R|Tableau|TensorFlow,4.0,10.3,Bachelor's,2,9.39,153.5,0.125,7.94,0.382,0.238,0.039,neutral,0.56,Female,36-45,0
+C0597,Liam Moore 596,liam.moore.596@example.com,General,Problem Solving|Agile|Leadership|Project Management|Excel|PowerPoint|Communication|Teamwork,8.0,13.3,Bachelor's,2,8.37,129.5,0.051,8.76,0.305,0.501,0.274,neutral,0.39,Male,18-25,1
+C0598,Mia Taylor 597,mia.taylor.597@example.com,Software Engineer,AWS|Java|Kubernetes|Node.js|Git,5.0,2.7,Bachelor's,2,4.99,130.9,0.123,3.24,0.479,0.369,0.049,happy,0.602,Male,36-45,0
+C0599,Noah Anderson 598,noah.anderson.598@example.com,General,Leadership|Problem Solving|Communication|Agile|Project Management|Python|Excel|Teamwork,8.0,6.8,PhD,4,7.58,153.6,0.063,3.38,0.212,0.497,0.035,confident,0.626,Female,36-45,0
+C0600,Olivia Thomas 599,olivia.thomas.599@example.com,General,Leadership|Project Management|Problem Solving|PowerPoint|Excel,5.0,13.1,High School,1,4.05,127.0,0.14,7.13,0.099,0.525,0.218,confident,0.583,Female,36-45,0
+C0601,Alice Johnson 600,alice.johnson.600@example.com,Software Engineer,Git|REST APIs|Kubernetes,3.0,0.8,Master's,3,4.77,127.0,0.044,8.73,0.271,0.271,0.107,happy,0.59,Female,18-25,0
+C0602,Bob Smith 601,bob.smith.601@example.com,General,Teamwork|Communication|Problem Solving,3.0,3.7,High School,1,6.74,110.1,0.022,6.45,0.446,0.338,0.137,neutral,0.897,Non-binary,46+,0
+C0603,Carol Williams 602,carol.williams.602@example.com,Software Engineer,Kubernetes|REST APIs|Python,3.0,2.2,High School,1,5.67,178.4,0.012,9.49,0.375,0.369,0.007,anxious,0.769,Non-binary,18-25,0
+C0604,David Brown 603,david.brown.603@example.com,Data Scientist,Deep Learning|TensorFlow|Statistics,3.0,9.2,Bachelor's,2,7.86,103.9,0.086,4.51,0.468,0.31,0.207,neutral,0.48,Non-binary,18-25,0
+C0605,Eva Martinez 604,eva.martinez.604@example.com,General,Project Management|PowerPoint|Python|Communication|Excel|Leadership,6.0,0.3,PhD,4,7.6,122.0,0.069,8.53,0.317,0.239,0.067,anxious,0.444,Non-binary,36-45,0
+C0606,Frank Lee 605,frank.lee.605@example.com,General,Agile|SQL|Problem Solving|Teamwork|PowerPoint|Project Management|Excel|Leadership,8.0,13.9,High School,1,5.4,125.6,0.123,4.06,0.427,0.4,0.16,neutral,0.737,Female,46+,1
+C0607,Grace Kim 606,grace.kim.606@example.com,Software Engineer,REST APIs|Java|Git|Docker|React|Python|SQL|Kubernetes,8.0,14.8,Master's,3,5.13,160.1,0.068,6.27,0.078,0.434,0.187,confident,0.57,Male,36-45,1
+C0608,Henry Patel 607,henry.patel.607@example.com,General,SQL|Excel|Problem Solving|PowerPoint|Leadership|Python|Communication|Agile,8.0,5.9,Bachelor's,2,9.94,145.7,0.027,4.11,0.389,0.494,0.12,confident,0.529,Male,46+,0
+C0609,Irene Chen 608,irene.chen.608@example.com,General,Teamwork|Agile|Leadership|Python|Problem Solving,5.0,14.4,Master's,3,6.52,142.6,0.034,5.83,0.378,0.315,0.277,neutral,0.901,Male,46+,0
+C0610,James Wilson 609,james.wilson.609@example.com,Data Scientist,Statistics|PyTorch|Tableau,3.0,9.8,High School,1,5.68,152.2,0.146,5.87,0.318,0.448,0.042,happy,0.69,Non-binary,46+,0
+C0611,Karen Davis 610,karen.davis.610@example.com,Software Engineer,REST APIs|Node.js|React|Docker|Kubernetes,5.0,7.1,High School,1,9.66,101.8,0.09,8.53,0.195,0.405,0.058,neutral,0.598,Non-binary,26-35,0
+C0612,Liam Moore 611,liam.moore.611@example.com,Software Engineer,Node.js|Kubernetes|React|Git|Python|SQL,6.0,3.1,PhD,4,6.21,154.7,0.067,4.69,0.088,0.385,0.192,anxious,0.867,Male,26-35,0
+C0613,Mia Taylor 612,mia.taylor.612@example.com,Data Scientist,R|Python|Statistics|PyTorch|SQL|Deep Learning|TensorFlow|NLP,8.0,1.1,PhD,4,9.7,170.7,0.081,8.01,0.303,0.596,0.214,confident,0.613,Non-binary,18-25,1
+C0614,Noah Anderson 613,noah.anderson.613@example.com,Data Scientist,Python|PyTorch|SQL|Statistics|TensorFlow|Deep Learning,6.0,6.4,High School,1,3.73,167.8,0.114,7.06,0.396,0.489,0.11,anxious,0.392,Male,46+,0
+C0615,Olivia Thomas 614,olivia.thomas.614@example.com,Software Engineer,Java|Kubernetes|REST APIs|Node.js|SQL,5.0,7.4,Bachelor's,2,8.3,127.4,0.103,5.31,0.225,0.303,0.083,happy,0.795,Male,36-45,1
+C0616,Alice Johnson 615,alice.johnson.615@example.com,Software Engineer,Kubernetes|REST APIs|Docker|React,4.0,14.2,Bachelor's,2,6.97,124.4,0.107,7.71,0.077,0.522,0.039,anxious,0.858,Female,26-35,1
+C0617,Bob Smith 616,bob.smith.616@example.com,Software Engineer,REST APIs|Docker|React|SQL,4.0,0.2,Master's,3,8.05,159.6,0.149,5.84,0.309,0.268,0.103,neutral,0.682,Non-binary,36-45,0
+C0618,Carol Williams 617,carol.williams.617@example.com,General,Problem Solving|SQL|Project Management|Agile|PowerPoint,5.0,7.2,PhD,4,9.28,101.1,0.142,5.4,0.155,0.29,0.083,happy,0.722,Female,46+,1
+C0619,David Brown 618,david.brown.618@example.com,Data Scientist,Python|Statistics|Deep Learning|PyTorch|R|Machine Learning|NLP,7.0,6.0,High School,1,9.66,140.6,0.041,9.73,0.423,0.415,0.024,happy,0.59,Non-binary,26-35,1
+C0620,Eva Martinez 619,eva.martinez.619@example.com,Software Engineer,React|Node.js|SQL|Kubernetes|AWS,5.0,6.8,High School,1,9.86,121.3,0.042,8.2,0.367,0.567,0.272,neutral,0.64,Male,26-35,0
+C0621,Frank Lee 620,frank.lee.620@example.com,Software Engineer,REST APIs|Git|SQL|Python,4.0,8.1,High School,1,5.23,150.7,0.029,3.81,0.042,0.279,0.163,neutral,0.689,Female,18-25,0
+C0622,Grace Kim 621,grace.kim.621@example.com,General,Leadership|SQL|Excel|PowerPoint|Teamwork|Problem Solving,6.0,11.3,High School,1,4.76,132.6,0.041,7.42,0.164,0.393,0.085,anxious,0.472,Non-binary,26-35,0
+C0623,Henry Patel 622,henry.patel.622@example.com,Data Scientist,Statistics|NLP|TensorFlow|PyTorch|Deep Learning,5.0,1.7,Bachelor's,2,6.41,125.5,0.146,6.29,0.082,0.226,0.13,anxious,0.361,Female,36-45,0
+C0624,Irene Chen 623,irene.chen.623@example.com,General,Python|Project Management|Excel|Problem Solving|Communication|Leadership|PowerPoint|SQL,8.0,7.5,Master's,3,8.36,137.8,0.103,9.49,0.105,0.469,0.097,neutral,0.798,Male,26-35,1
+C0625,James Wilson 624,james.wilson.624@example.com,General,Project Management|Teamwork|SQL|Python|PowerPoint|Excel|Agile|Communication,8.0,14.0,PhD,4,9.54,166.8,0.056,5.14,0.363,0.532,0.095,anxious,0.576,Female,46+,1
+C0626,Karen Davis 625,karen.davis.625@example.com,Software Engineer,Python|AWS|Kubernetes|Git|Java|Node.js,6.0,11.5,High School,1,8.73,116.2,0.099,4.79,0.416,0.209,0.128,confident,0.512,Non-binary,26-35,0
+C0627,Liam Moore 626,liam.moore.626@example.com,Software Engineer,SQL|Git|Docker|Python|AWS|Java|REST APIs,7.0,4.9,PhD,4,9.59,147.4,0.143,9.63,0.391,0.356,0.288,confident,0.462,Non-binary,46+,0
+C0628,Mia Taylor 627,mia.taylor.627@example.com,Software Engineer,Python|Kubernetes|Docker,3.0,8.1,PhD,4,9.47,108.9,0.02,8.25,0.162,0.51,0.124,neutral,0.868,Non-binary,36-45,1
+C0629,Noah Anderson 628,noah.anderson.628@example.com,General,Python|Leadership|SQL|Agile,4.0,4.9,Master's,3,6.9,165.4,0.103,3.98,0.385,0.548,0.21,anxious,0.922,Female,46+,0
+C0630,Olivia Thomas 629,olivia.thomas.629@example.com,General,Project Management|Teamwork|SQL|Leadership,4.0,6.9,Master's,3,4.39,177.7,0.039,7.23,0.466,0.256,0.193,confident,0.558,Female,18-25,0
+C0631,Alice Johnson 630,alice.johnson.630@example.com,General,Python|Teamwork|Communication,3.0,8.5,High School,1,9.72,169.8,0.049,6.77,0.141,0.334,0.02,happy,0.667,Non-binary,18-25,0
+C0632,Bob Smith 631,bob.smith.631@example.com,General,Python|Leadership|SQL|PowerPoint,4.0,9.8,Bachelor's,2,8.26,161.4,0.065,4.94,0.226,0.552,0.222,anxious,0.347,Non-binary,36-45,0
+C0633,Carol Williams 632,carol.williams.632@example.com,Data Scientist,SQL|Python|NLP|TensorFlow|Machine Learning|Statistics|Deep Learning,7.0,0.3,Bachelor's,2,5.26,112.0,0.128,7.09,0.384,0.413,0.196,neutral,0.8,Non-binary,36-45,0
+C0634,David Brown 633,david.brown.633@example.com,General,Project Management|Excel|Agile|Leadership|SQL|Problem Solving|Communication,7.0,0.4,High School,1,8.46,143.2,0.143,5.29,0.158,0.292,0.063,anxious,0.406,Female,26-35,0
+C0635,Eva Martinez 634,eva.martinez.634@example.com,Software Engineer,Python|React|Git|REST APIs|Node.js,5.0,0.4,Bachelor's,2,5.66,135.7,0.06,4.44,0.19,0.526,0.028,neutral,0.629,Non-binary,18-25,0
+C0636,Frank Lee 635,frank.lee.635@example.com,Software Engineer,Java|Git|Kubernetes|SQL,4.0,14.9,PhD,4,4.34,178.8,0.12,5.52,0.128,0.245,0.137,happy,0.547,Female,46+,0
+C0637,Grace Kim 636,grace.kim.636@example.com,Software Engineer,Kubernetes|Docker|Java|Node.js|REST APIs,5.0,4.5,High School,1,7.55,164.8,0.131,3.11,0.482,0.492,0.269,happy,0.391,Male,26-35,0
+C0638,Henry Patel 637,henry.patel.637@example.com,General,Project Management|Python|Agile,3.0,2.1,PhD,4,8.34,104.9,0.12,9.06,0.33,0.349,0.124,neutral,0.573,Male,26-35,0
+C0639,Irene Chen 638,irene.chen.638@example.com,General,Project Management|Teamwork|Leadership|Problem Solving|SQL|Communication|Excel|PowerPoint,8.0,4.6,Master's,3,9.36,121.2,0.048,8.48,0.166,0.556,0.01,neutral,0.894,Male,46+,1
+C0640,James Wilson 639,james.wilson.639@example.com,General,Python|Project Management|Agile|Communication|Problem Solving|SQL|Leadership|Teamwork,8.0,6.3,High School,1,3.79,138.1,0.148,8.99,0.268,0.254,0.181,happy,0.502,Female,36-45,0
+C0641,Karen Davis 640,karen.davis.640@example.com,Software Engineer,SQL|Kubernetes|Java|Node.js|AWS,5.0,11.2,Bachelor's,2,3.88,141.2,0.121,4.0,0.33,0.497,0.215,anxious,0.876,Male,26-35,0
+C0642,Liam Moore 641,liam.moore.641@example.com,Software Engineer,React|Docker|Kubernetes|Git|Node.js,5.0,10.0,Master's,3,8.32,110.5,0.063,7.63,0.29,0.574,0.01,confident,0.711,Male,26-35,1
+C0643,Mia Taylor 642,mia.taylor.642@example.com,Software Engineer,Python|Node.js|React|SQL,4.0,4.8,PhD,4,6.39,127.5,0.094,8.72,0.289,0.381,0.064,anxious,0.655,Male,36-45,0
+C0644,Noah Anderson 643,noah.anderson.643@example.com,General,Teamwork|Agile|Project Management|SQL|Problem Solving|Excel|PowerPoint,7.0,9.9,Master's,3,8.34,121.0,0.117,5.99,0.013,0.417,0.028,confident,0.84,Male,36-45,0
+C0645,Olivia Thomas 644,olivia.thomas.644@example.com,Software Engineer,Docker|Git|AWS|REST APIs|Python,5.0,14.5,Bachelor's,2,5.78,175.3,0.15,4.36,0.42,0.289,0.005,anxious,0.642,Male,18-25,0
+C0646,Alice Johnson 645,alice.johnson.645@example.com,General,Python|Excel|Project Management|SQL|Leadership,5.0,1.5,Bachelor's,2,7.44,168.7,0.034,9.51,0.358,0.416,0.287,confident,0.858,Female,18-25,0
+C0647,Bob Smith 646,bob.smith.646@example.com,Data Scientist,SQL|Statistics|NLP|Deep Learning|Tableau,5.0,4.8,Master's,3,3.0,120.1,0.083,5.18,0.462,0.445,0.288,happy,0.791,Male,26-35,0
+C0648,Carol Williams 647,carol.williams.647@example.com,Data Scientist,Deep Learning|SQL|Machine Learning|PyTorch,4.0,6.3,Bachelor's,2,4.74,128.0,0.034,9.64,0.07,0.361,0.218,neutral,0.434,Male,36-45,0
+C0649,David Brown 648,david.brown.648@example.com,Data Scientist,R|Statistics|TensorFlow,3.0,7.9,PhD,4,4.63,135.1,0.123,6.79,0.305,0.261,0.264,anxious,0.869,Male,46+,0
+C0650,Eva Martinez 649,eva.martinez.649@example.com,Data Scientist,Tableau|SQL|Machine Learning,3.0,13.1,PhD,4,8.31,118.0,0.015,9.98,0.302,0.44,0.109,confident,0.844,Female,46+,1
+C0651,Frank Lee 650,frank.lee.650@example.com,Software Engineer,Java|Docker|SQL|React|Kubernetes|Git|AWS|REST APIs,8.0,10.0,Master's,3,9.88,106.6,0.015,8.64,0.121,0.398,0.177,anxious,0.368,Non-binary,46+,1
+C0652,Grace Kim 651,grace.kim.651@example.com,General,Agile|Problem Solving|Python|Communication|PowerPoint|SQL|Teamwork,7.0,8.6,High School,1,9.77,119.1,0.087,7.97,0.302,0.526,0.215,happy,0.526,Female,46+,1
+C0653,Henry Patel 652,henry.patel.652@example.com,General,Communication|Problem Solving|Python|Teamwork|Agile|Leadership|PowerPoint,7.0,0.4,Master's,3,3.69,173.7,0.12,8.1,0.425,0.301,0.246,anxious,0.529,Male,36-45,0
+C0654,Irene Chen 653,irene.chen.653@example.com,Data Scientist,PyTorch|Tableau|TensorFlow,3.0,11.5,Bachelor's,2,4.47,161.7,0.082,5.25,0.201,0.339,0.245,confident,0.857,Female,36-45,0
+C0655,James Wilson 654,james.wilson.654@example.com,General,Excel|Teamwork|PowerPoint|Communication|Python|Problem Solving|Agile,7.0,4.7,PhD,4,7.48,160.5,0.03,8.99,0.243,0.335,0.131,anxious,0.791,Male,36-45,1
+C0656,Karen Davis 655,karen.davis.655@example.com,Software Engineer,Node.js|Docker|SQL,3.0,11.4,Bachelor's,2,5.79,155.7,0.03,3.63,0.299,0.551,0.121,anxious,0.395,Female,36-45,0
+C0657,Liam Moore 656,liam.moore.656@example.com,Data Scientist,SQL|R|TensorFlow|Tableau,4.0,8.6,High School,1,5.27,118.0,0.124,4.72,0.078,0.597,0.008,neutral,0.842,Male,26-35,0
+C0658,Mia Taylor 657,mia.taylor.657@example.com,Software Engineer,Node.js|React|Python|SQL|Java|Git,6.0,12.9,PhD,4,8.87,133.2,0.083,6.98,0.206,0.539,0.174,confident,0.785,Non-binary,36-45,1
+C0659,Noah Anderson 658,noah.anderson.658@example.com,Data Scientist,PyTorch|NLP|Deep Learning|Machine Learning|TensorFlow|SQL,6.0,1.2,Bachelor's,2,5.25,166.2,0.105,8.57,0.289,0.239,0.275,confident,0.648,Male,26-35,0
+C0660,Olivia Thomas 659,olivia.thomas.659@example.com,General,Python|Excel|SQL|Project Management|PowerPoint,5.0,12.5,PhD,4,7.33,139.8,0.065,9.67,0.086,0.424,0.168,happy,0.882,Female,26-35,1
+C0661,Alice Johnson 660,alice.johnson.660@example.com,Software Engineer,Kubernetes|Java|Docker|Git|React|Python|Node.js|SQL,8.0,10.6,Bachelor's,2,9.9,117.2,0.068,6.77,0.337,0.332,0.171,confident,0.394,Non-binary,36-45,1
+C0662,Bob Smith 661,bob.smith.661@example.com,Software Engineer,Python|Kubernetes|Java|AWS|REST APIs|Docker|SQL,7.0,7.9,Bachelor's,2,8.13,119.9,0.09,8.31,0.09,0.272,0.195,confident,0.774,Female,18-25,1
+C0663,Carol Williams 662,carol.williams.662@example.com,Software Engineer,REST APIs|AWS|SQL|Node.js|Kubernetes|Git,6.0,2.1,Master's,3,4.28,124.9,0.027,6.01,0.126,0.236,0.078,neutral,0.447,Non-binary,18-25,0
+C0664,David Brown 663,david.brown.663@example.com,Data Scientist,R|Statistics|TensorFlow|Python|Tableau|SQL,6.0,14.7,High School,1,7.78,107.6,0.0,9.9,0.006,0.331,0.092,anxious,0.859,Male,26-35,1
+C0665,Eva Martinez 664,eva.martinez.664@example.com,General,SQL|Project Management|Excel|Python|Communication|Leadership|Problem Solving,7.0,8.6,PhD,4,7.94,170.4,0.027,4.04,0.409,0.212,0.012,happy,0.825,Female,36-45,1
+C0666,Frank Lee 665,frank.lee.665@example.com,Software Engineer,React|SQL|REST APIs|Python|Node.js,5.0,2.9,Bachelor's,2,9.98,173.6,0.141,9.5,0.274,0.356,0.134,happy,0.735,Male,36-45,0
+C0667,Grace Kim 666,grace.kim.666@example.com,Software Engineer,React|Node.js|Git|Java|SQL,5.0,0.6,High School,1,9.42,173.7,0.122,9.37,0.354,0.536,0.03,happy,0.731,Female,46+,0
+C0668,Henry Patel 667,henry.patel.667@example.com,General,Excel|PowerPoint|Teamwork|Leadership|Agile|Problem Solving|Project Management|SQL,8.0,6.4,PhD,4,5.64,139.2,0.074,5.25,0.242,0.356,0.149,anxious,0.801,Non-binary,18-25,1
+C0669,Irene Chen 668,irene.chen.668@example.com,General,Excel|Leadership|PowerPoint,3.0,13.4,Bachelor's,2,7.49,159.1,0.08,3.33,0.151,0.275,0.289,happy,0.835,Non-binary,46+,0
+C0670,James Wilson 669,james.wilson.669@example.com,General,Python|Project Management|Teamwork|SQL|Problem Solving|Communication|Leadership,7.0,1.5,Bachelor's,2,9.25,157.0,0.011,4.43,0.103,0.456,0.005,confident,0.434,Non-binary,18-25,0
+C0671,Karen Davis 670,karen.davis.670@example.com,Data Scientist,Deep Learning|PyTorch|Machine Learning,3.0,14.8,Bachelor's,2,5.6,167.0,0.007,3.99,0.123,0.467,0.265,confident,0.742,Non-binary,36-45,0
+C0672,Liam Moore 671,liam.moore.671@example.com,Software Engineer,Docker|AWS|Python|Node.js|SQL|Kubernetes|React|Git,8.0,12.3,PhD,4,4.77,100.8,0.104,3.29,0.384,0.252,0.207,happy,0.714,Male,26-35,0
+C0673,Mia Taylor 672,mia.taylor.672@example.com,Data Scientist,Machine Learning|Statistics|PyTorch,3.0,2.5,Master's,3,9.69,157.2,0.104,4.99,0.143,0.542,0.078,happy,0.557,Male,18-25,0
+C0674,Noah Anderson 673,noah.anderson.673@example.com,General,Excel|Project Management|Communication|Agile|Problem Solving|SQL,6.0,1.7,High School,1,8.83,114.8,0.114,8.64,0.121,0.446,0.131,neutral,0.587,Male,26-35,0
+C0675,Olivia Thomas 674,olivia.thomas.674@example.com,Software Engineer,Kubernetes|Python|SQL|Java|React|REST APIs|AWS|Node.js,8.0,6.9,High School,1,5.74,112.2,0.044,3.45,0.092,0.278,0.197,confident,0.316,Female,18-25,0
+C0676,Alice Johnson 675,alice.johnson.675@example.com,Software Engineer,SQL|Docker|React|Java|REST APIs|Git|Python,7.0,1.7,High School,1,5.87,142.7,0.093,4.19,0.466,0.348,0.043,happy,0.745,Male,46+,0
+C0677,Bob Smith 676,bob.smith.676@example.com,Software Engineer,Python|AWS|Java|SQL|Git|REST APIs|Docker,7.0,0.3,PhD,4,9.56,151.6,0.042,7.31,0.225,0.499,0.205,anxious,0.524,Non-binary,46+,0
+C0678,Carol Williams 677,carol.williams.677@example.com,Data Scientist,Tableau|Statistics|PyTorch|R,4.0,2.2,Bachelor's,2,9.74,131.1,0.039,4.12,0.37,0.373,0.09,happy,0.599,Non-binary,26-35,0
+C0679,David Brown 678,david.brown.678@example.com,Data Scientist,PyTorch|Deep Learning|SQL|Statistics,4.0,13.3,PhD,4,8.13,135.5,0.058,5.54,0.163,0.36,0.217,neutral,0.46,Non-binary,26-35,1
+C0680,Eva Martinez 679,eva.martinez.679@example.com,General,Agile|Teamwork|SQL|PowerPoint,4.0,12.9,PhD,4,5.62,124.6,0.059,6.29,0.271,0.381,0.271,confident,0.333,Male,36-45,1
+C0681,Frank Lee 680,frank.lee.680@example.com,General,Problem Solving|Python|Agile|Leadership,4.0,14.1,High School,1,7.86,130.9,0.1,4.91,0.373,0.425,0.047,confident,0.674,Male,26-35,0
+C0682,Grace Kim 681,grace.kim.681@example.com,Data Scientist,Tableau|Deep Learning|Machine Learning|SQL|Statistics,5.0,4.7,High School,1,7.73,163.0,0.013,3.06,0.431,0.221,0.256,anxious,0.906,Female,26-35,0
+C0683,Henry Patel 682,henry.patel.682@example.com,General,Excel|PowerPoint|Leadership|Project Management,4.0,9.3,Master's,3,7.08,166.3,0.071,7.93,0.145,0.241,0.169,neutral,0.406,Male,46+,0
+C0684,Irene Chen 683,irene.chen.683@example.com,Software Engineer,SQL|Git|Docker|Kubernetes|Java|Python|AWS,7.0,13.6,High School,1,8.29,110.8,0.057,5.66,0.085,0.208,0.206,anxious,0.905,Non-binary,26-35,1
+C0685,James Wilson 684,james.wilson.684@example.com,Data Scientist,Tableau|PyTorch|Statistics,3.0,14.8,Master's,3,3.48,110.8,0.045,5.76,0.075,0.597,0.237,neutral,0.925,Female,36-45,0
+C0686,Karen Davis 685,karen.davis.685@example.com,General,Teamwork|SQL|Communication,3.0,9.3,PhD,4,9.94,129.2,0.038,6.59,0.491,0.562,0.007,anxious,0.889,Male,26-35,1
+C0687,Liam Moore 686,liam.moore.686@example.com,General,PowerPoint|SQL|Problem Solving|Project Management|Communication,5.0,4.1,PhD,4,7.62,126.6,0.005,9.1,0.463,0.204,0.172,anxious,0.547,Female,46+,0
+C0688,Mia Taylor 687,mia.taylor.687@example.com,Data Scientist,TensorFlow|SQL|PyTorch,3.0,5.5,PhD,4,5.85,127.4,0.141,8.03,0.276,0.396,0.08,confident,0.897,Male,36-45,0
+C0689,Noah Anderson 688,noah.anderson.688@example.com,General,Communication|Project Management|Leadership,3.0,3.6,Bachelor's,2,5.61,112.3,0.12,8.45,0.432,0.204,0.004,anxious,0.866,Non-binary,18-25,0
+C0690,Olivia Thomas 689,olivia.thomas.689@example.com,Software Engineer,Git|Kubernetes|Java|Docker|Python|SQL|REST APIs,7.0,3.0,High School,1,4.3,157.5,0.014,6.03,0.343,0.284,0.215,confident,0.508,Non-binary,26-35,0
+C0691,Alice Johnson 690,alice.johnson.690@example.com,Data Scientist,Tableau|Machine Learning|NLP|Statistics,4.0,11.0,High School,1,6.1,140.6,0.012,9.82,0.132,0.551,0.173,neutral,0.755,Non-binary,18-25,0
+C0692,Bob Smith 691,bob.smith.691@example.com,Software Engineer,Kubernetes|Node.js|React|SQL,4.0,9.5,Master's,3,7.21,140.5,0.043,5.99,0.412,0.494,0.159,anxious,0.483,Male,18-25,0
+C0693,Carol Williams 692,carol.williams.692@example.com,Software Engineer,Git|Kubernetes|Python,3.0,9.3,PhD,4,3.56,161.2,0.107,3.08,0.372,0.235,0.176,anxious,0.754,Non-binary,18-25,0
+C0694,David Brown 693,david.brown.693@example.com,General,Teamwork|SQL|Agile|Python|Excel,5.0,5.6,Master's,3,8.34,125.1,0.15,4.33,0.294,0.217,0.106,confident,0.872,Female,46+,0
+C0695,Eva Martinez 694,eva.martinez.694@example.com,Data Scientist,Tableau|Machine Learning|Statistics|PyTorch|Deep Learning|SQL,6.0,14.2,Bachelor's,2,8.52,130.5,0.131,4.05,0.183,0.374,0.245,neutral,0.398,Male,26-35,1
+C0696,Frank Lee 695,frank.lee.695@example.com,Software Engineer,AWS|Git|React,3.0,4.1,Bachelor's,2,3.15,131.4,0.046,9.69,0.275,0.291,0.146,confident,0.581,Male,46+,0
+C0697,Grace Kim 696,grace.kim.696@example.com,General,Teamwork|Leadership|Python,3.0,14.3,PhD,4,7.25,111.3,0.078,6.46,0.108,0.396,0.287,neutral,0.52,Female,46+,1
+C0698,Henry Patel 697,henry.patel.697@example.com,General,Agile|Project Management|PowerPoint,3.0,5.1,Master's,3,8.65,169.1,0.055,9.79,0.032,0.379,0.125,neutral,0.914,Non-binary,26-35,0
+C0699,Irene Chen 698,irene.chen.698@example.com,Data Scientist,Tableau|TensorFlow|PyTorch|Statistics|Machine Learning|R|SQL|Deep Learning,8.0,11.7,Bachelor's,2,7.96,148.8,0.122,4.74,0.282,0.556,0.094,happy,0.55,Male,36-45,1
+C0700,James Wilson 699,james.wilson.699@example.com,Software Engineer,Git|REST APIs|Docker|Python|Node.js|Kubernetes|Java,7.0,11.9,Master's,3,7.98,129.1,0.117,6.32,0.112,0.201,0.107,confident,0.665,Female,36-45,1
+C0701,Karen Davis 700,karen.davis.700@example.com,Data Scientist,NLP|Statistics|Deep Learning|SQL|PyTorch,5.0,2.8,High School,1,5.07,104.8,0.133,6.66,0.252,0.299,0.113,happy,0.494,Male,26-35,0
+C0702,Liam Moore 701,liam.moore.701@example.com,Data Scientist,Python|SQL|R,3.0,5.5,Bachelor's,2,6.13,130.6,0.024,6.11,0.157,0.575,0.137,neutral,0.759,Female,36-45,0
+C0703,Mia Taylor 702,mia.taylor.702@example.com,Software Engineer,React|Kubernetes|Python|Git|AWS|REST APIs|Node.js,7.0,5.5,Master's,3,8.82,130.0,0.004,6.04,0.162,0.271,0.184,happy,0.718,Female,18-25,0
+C0704,Noah Anderson 703,noah.anderson.703@example.com,General,Project Management|SQL|Leadership,3.0,13.9,Bachelor's,2,4.06,141.8,0.141,4.65,0.377,0.589,0.101,confident,0.523,Male,46+,0
+C0705,Olivia Thomas 704,olivia.thomas.704@example.com,Data Scientist,Python|Statistics|SQL|PyTorch|Deep Learning|R|NLP,7.0,12.2,PhD,4,4.11,161.0,0.13,4.59,0.028,0.473,0.007,neutral,0.611,Male,26-35,0
+C0706,Alice Johnson 705,alice.johnson.705@example.com,Software Engineer,React|SQL|Kubernetes|REST APIs,4.0,5.8,PhD,4,3.13,161.2,0.074,7.69,0.349,0.42,0.012,happy,0.436,Non-binary,46+,0
+C0707,Bob Smith 706,bob.smith.706@example.com,Software Engineer,Java|Kubernetes|React|Node.js|REST APIs,5.0,2.3,High School,1,9.41,159.5,0.042,6.89,0.255,0.264,0.06,anxious,0.517,Female,36-45,0
+C0708,Carol Williams 707,carol.williams.707@example.com,Data Scientist,TensorFlow|Tableau|Python,3.0,6.7,PhD,4,4.43,109.0,0.058,3.75,0.467,0.282,0.228,anxious,0.841,Non-binary,26-35,0
+C0709,David Brown 708,david.brown.708@example.com,General,Teamwork|SQL|Communication|Agile|Problem Solving,5.0,3.4,Master's,3,4.52,101.9,0.002,8.81,0.43,0.283,0.284,confident,0.768,Female,46+,0
+C0710,Eva Martinez 709,eva.martinez.709@example.com,General,SQL|Agile|PowerPoint|Problem Solving,4.0,14.8,Bachelor's,2,3.54,108.6,0.0,3.22,0.025,0.204,0.082,happy,0.497,Female,26-35,0
+C0711,Frank Lee 710,frank.lee.710@example.com,Software Engineer,Kubernetes|Node.js|SQL,3.0,14.6,Master's,3,3.53,133.4,0.003,8.39,0.449,0.321,0.079,neutral,0.378,Non-binary,18-25,0
+C0712,Grace Kim 711,grace.kim.711@example.com,Data Scientist,Python|R|Statistics|PyTorch,4.0,3.5,Master's,3,4.89,156.2,0.072,8.12,0.077,0.226,0.203,happy,0.324,Female,46+,0
+C0713,Henry Patel 712,henry.patel.712@example.com,Data Scientist,Python|NLP|R|SQL,4.0,13.1,Master's,3,8.03,116.2,0.04,7.7,0.482,0.275,0.207,happy,0.947,Male,46+,1
+C0714,Irene Chen 713,irene.chen.713@example.com,General,SQL|Excel|Communication|Project Management|Problem Solving|Agile|Teamwork|Leadership,8.0,12.3,Bachelor's,2,5.61,172.1,0.109,6.79,0.16,0.456,0.122,confident,0.542,Female,36-45,1
+C0715,James Wilson 714,james.wilson.714@example.com,Software Engineer,Git|SQL|AWS|React|Node.js|Python|REST APIs|Docker,8.0,5.0,Master's,3,7.52,136.1,0.081,7.76,0.445,0.337,0.275,neutral,0.689,Non-binary,26-35,1
+C0716,Karen Davis 715,karen.davis.715@example.com,General,Excel|Problem Solving|Leadership|Python,4.0,6.3,High School,1,9.93,143.5,0.078,7.03,0.127,0.42,0.283,neutral,0.745,Female,46+,0
+C0717,Liam Moore 716,liam.moore.716@example.com,Software Engineer,Kubernetes|SQL|AWS|Docker|REST APIs,5.0,12.3,Bachelor's,2,7.04,160.0,0.103,9.92,0.113,0.458,0.047,neutral,0.766,Non-binary,18-25,1
+C0718,Mia Taylor 717,mia.taylor.717@example.com,Data Scientist,R|TensorFlow|Deep Learning|SQL,4.0,6.1,Bachelor's,2,6.79,107.7,0.122,3.16,0.016,0.248,0.056,happy,0.344,Female,18-25,0
+C0719,Noah Anderson 718,noah.anderson.718@example.com,Data Scientist,SQL|Python|TensorFlow|Machine Learning|Deep Learning,5.0,5.6,Master's,3,6.0,147.2,0.072,7.3,0.021,0.397,0.009,anxious,0.528,Female,46+,0
+C0720,Olivia Thomas 719,olivia.thomas.719@example.com,Data Scientist,R|SQL|PyTorch|Tableau|Deep Learning|Python|Statistics,7.0,0.6,PhD,4,8.31,106.9,0.038,3.64,0.123,0.532,0.189,happy,0.596,Non-binary,36-45,0
+C0721,Alice Johnson 720,alice.johnson.720@example.com,Software Engineer,Git|Python|Kubernetes|React|Docker|Node.js|Java,7.0,9.2,High School,1,3.07,110.3,0.129,8.47,0.468,0.378,0.151,confident,0.479,Non-binary,46+,0
+C0722,Bob Smith 721,bob.smith.721@example.com,General,Communication|PowerPoint|Leadership|Teamwork|Python|Excel|SQL|Problem Solving,8.0,4.4,Bachelor's,2,3.28,148.1,0.064,7.81,0.484,0.231,0.145,neutral,0.304,Non-binary,26-35,0
+C0723,Carol Williams 722,carol.williams.722@example.com,Data Scientist,TensorFlow|Machine Learning|Deep Learning,3.0,5.1,PhD,4,4.6,135.6,0.105,9.38,0.051,0.256,0.222,happy,0.585,Female,46+,0
+C0724,David Brown 723,david.brown.723@example.com,Software Engineer,SQL|Kubernetes|Java|Node.js|AWS|Python|React|Git,8.0,8.4,PhD,4,3.47,107.0,0.132,7.65,0.237,0.403,0.073,neutral,0.379,Male,18-25,1
+C0725,Eva Martinez 724,eva.martinez.724@example.com,General,Excel|SQL|Teamwork|PowerPoint,4.0,3.9,High School,1,9.8,152.5,0.087,3.81,0.02,0.281,0.09,confident,0.307,Male,18-25,0
+C0726,Frank Lee 725,frank.lee.725@example.com,Software Engineer,Docker|SQL|Python|React|Java|AWS|Kubernetes,7.0,12.9,Bachelor's,2,4.32,138.0,0.072,3.69,0.194,0.453,0.162,happy,0.395,Male,26-35,0
+C0727,Grace Kim 726,grace.kim.726@example.com,Software Engineer,SQL|Java|React|REST APIs|Kubernetes|Node.js,6.0,12.6,Master's,3,9.56,166.2,0.061,8.27,0.021,0.328,0.118,neutral,0.737,Female,46+,1
+C0728,Henry Patel 727,henry.patel.727@example.com,Data Scientist,Deep Learning|Machine Learning|Tableau|TensorFlow|SQL|NLP|R,7.0,3.6,Master's,3,6.48,106.0,0.09,5.92,0.281,0.482,0.233,happy,0.54,Female,36-45,0
+C0729,Irene Chen 728,irene.chen.728@example.com,Data Scientist,PyTorch|TensorFlow|NLP|Machine Learning|Deep Learning|Statistics|Tableau|R,8.0,11.4,Bachelor's,2,6.29,107.3,0.073,5.4,0.258,0.453,0.075,anxious,0.907,Female,26-35,1
+C0730,James Wilson 729,james.wilson.729@example.com,Data Scientist,Deep Learning|NLP|PyTorch|Machine Learning|R,5.0,12.4,PhD,4,4.95,147.8,0.1,4.32,0.307,0.515,0.241,anxious,0.423,Non-binary,36-45,0
+C0731,Karen Davis 730,karen.davis.730@example.com,General,Python|Teamwork|Excel|Problem Solving|SQL|PowerPoint|Leadership,7.0,1.8,Master's,3,7.47,116.5,0.118,8.81,0.092,0.459,0.149,neutral,0.555,Non-binary,36-45,0
+C0732,Liam Moore 731,liam.moore.731@example.com,General,Python|Teamwork|Project Management|SQL|PowerPoint|Communication,6.0,3.8,PhD,4,8.69,178.7,0.0,4.32,0.467,0.571,0.136,anxious,0.632,Female,26-35,0
+C0733,Mia Taylor 732,mia.taylor.732@example.com,Data Scientist,SQL|Tableau|R,3.0,7.1,PhD,4,5.19,111.2,0.018,8.32,0.497,0.216,0.021,happy,0.657,Female,26-35,0
+C0734,Noah Anderson 733,noah.anderson.733@example.com,Software Engineer,AWS|Node.js|Python|Kubernetes|Docker|Git|REST APIs|SQL,8.0,5.1,Master's,3,4.99,119.3,0.033,7.23,0.376,0.571,0.106,neutral,0.399,Non-binary,36-45,0
+C0735,Olivia Thomas 734,olivia.thomas.734@example.com,Software Engineer,AWS|Node.js|Python|Java,4.0,1.4,Master's,3,8.67,110.0,0.037,5.84,0.121,0.444,0.268,neutral,0.482,Male,26-35,0
+C0736,Alice Johnson 735,alice.johnson.735@example.com,General,Problem Solving|Agile|SQL|Leadership|Python,5.0,1.5,High School,1,5.86,135.5,0.023,9.22,0.425,0.5,0.007,anxious,0.433,Non-binary,46+,0
+C0737,Bob Smith 736,bob.smith.736@example.com,Data Scientist,PyTorch|NLP|Python|Deep Learning|TensorFlow|Statistics|SQL,7.0,12.6,Bachelor's,2,5.61,156.3,0.09,7.89,0.189,0.515,0.062,anxious,0.53,Female,26-35,1
+C0738,Carol Williams 737,carol.williams.737@example.com,General,Excel|Problem Solving|SQL|Communication|Teamwork,5.0,14.0,Bachelor's,2,7.52,105.2,0.107,3.15,0.286,0.344,0.006,confident,0.771,Female,18-25,1
+C0739,David Brown 738,david.brown.738@example.com,Data Scientist,PyTorch|Deep Learning|TensorFlow|Machine Learning|SQL,5.0,7.2,Bachelor's,2,4.53,146.8,0.078,6.72,0.098,0.215,0.114,happy,0.794,Male,26-35,0
+C0740,Eva Martinez 739,eva.martinez.739@example.com,Software Engineer,SQL|Python|Docker|REST APIs|Git|React|Node.js,7.0,2.2,Bachelor's,2,9.01,122.3,0.137,4.6,0.156,0.408,0.07,happy,0.704,Non-binary,26-35,0
+C0741,Frank Lee 740,frank.lee.740@example.com,Data Scientist,Tableau|SQL|Machine Learning|R|Python|Statistics|PyTorch,7.0,1.0,High School,1,4.88,162.7,0.08,8.45,0.277,0.348,0.054,neutral,0.46,Male,36-45,0
+C0742,Grace Kim 741,grace.kim.741@example.com,Software Engineer,SQL|Python|REST APIs|Node.js|Java,5.0,2.5,PhD,4,4.09,110.6,0.129,8.84,0.287,0.312,0.074,neutral,0.762,Non-binary,26-35,0
+C0743,Henry Patel 742,henry.patel.742@example.com,Software Engineer,REST APIs|Python|Java|Node.js|Git|SQL|React|Kubernetes,8.0,7.9,PhD,4,7.74,131.6,0.081,5.83,0.263,0.585,0.283,anxious,0.811,Non-binary,46+,1
+C0744,Irene Chen 743,irene.chen.743@example.com,Data Scientist,SQL|Machine Learning|Tableau|R|Python|NLP|PyTorch,7.0,9.0,Master's,3,8.89,109.2,0.136,5.68,0.15,0.21,0.146,happy,0.44,Non-binary,26-35,1
+C0745,James Wilson 744,james.wilson.744@example.com,Data Scientist,Machine Learning|TensorFlow|SQL|R|Tableau|Python|PyTorch,7.0,13.6,Master's,3,6.41,137.3,0.07,9.18,0.232,0.366,0.015,neutral,0.883,Male,36-45,1
+C0746,Karen Davis 745,karen.davis.745@example.com,Data Scientist,PyTorch|Tableau|SQL,3.0,13.3,PhD,4,3.55,123.5,0.123,6.86,0.02,0.593,0.254,happy,0.529,Male,36-45,0
+C0747,Liam Moore 746,liam.moore.746@example.com,General,Communication|Leadership|Project Management|Teamwork,4.0,10.7,Master's,3,3.42,140.8,0.095,5.6,0.224,0.334,0.184,anxious,0.704,Female,36-45,0
+C0748,Mia Taylor 747,mia.taylor.747@example.com,Software Engineer,REST APIs|Java|Git|AWS|Node.js|Kubernetes|Python,7.0,10.0,High School,1,9.99,112.3,0.124,5.31,0.357,0.493,0.191,neutral,0.392,Male,18-25,0
+C0749,Noah Anderson 748,noah.anderson.748@example.com,General,PowerPoint|Problem Solving|Excel|Communication|Python|Project Management,6.0,0.2,Bachelor's,2,4.36,145.5,0.063,8.78,0.076,0.419,0.077,neutral,0.3,Male,26-35,0
+C0750,Olivia Thomas 749,olivia.thomas.749@example.com,Software Engineer,Git|Java|Node.js|REST APIs|SQL,5.0,13.9,PhD,4,3.8,153.6,0.122,5.4,0.364,0.349,0.141,anxious,0.675,Non-binary,36-45,0
+C0751,Alice Johnson 750,alice.johnson.750@example.com,General,Teamwork|Python|Project Management|Agile|Problem Solving|PowerPoint|SQL|Excel,8.0,11.7,Bachelor's,2,4.58,101.8,0.073,5.3,0.254,0.4,0.217,confident,0.333,Non-binary,36-45,0
+C0752,Bob Smith 751,bob.smith.751@example.com,Data Scientist,Machine Learning|Statistics|Deep Learning,3.0,12.7,Bachelor's,2,9.17,119.9,0.136,9.48,0.349,0.402,0.124,confident,0.573,Female,36-45,0
+C0753,Carol Williams 752,carol.williams.752@example.com,Software Engineer,React|Git|Java|AWS,4.0,4.7,High School,1,6.05,165.2,0.023,6.31,0.015,0.575,0.035,neutral,0.616,Female,46+,0
+C0754,David Brown 753,david.brown.753@example.com,General,Problem Solving|Agile|Excel|Project Management,4.0,3.6,Bachelor's,2,5.35,147.8,0.089,8.97,0.05,0.233,0.221,neutral,0.651,Female,18-25,0
+C0755,Eva Martinez 754,eva.martinez.754@example.com,General,Project Management|Communication|Python|Excel|Leadership|SQL|Teamwork|Problem Solving,8.0,14.8,Master's,3,7.75,173.4,0.105,7.66,0.044,0.266,0.093,happy,0.325,Non-binary,18-25,1
+C0756,Frank Lee 755,frank.lee.755@example.com,Software Engineer,Python|Node.js|React|SQL|AWS|REST APIs|Git,7.0,8.9,High School,1,8.82,122.8,0.01,7.24,0.13,0.457,0.21,happy,0.623,Male,36-45,1
+C0757,Grace Kim 756,grace.kim.756@example.com,Software Engineer,Kubernetes|React|Git|AWS|Node.js|SQL,6.0,14.3,Master's,3,5.06,156.5,0.06,8.65,0.118,0.594,0.093,anxious,0.437,Female,26-35,1
+C0758,Henry Patel 757,henry.patel.757@example.com,General,Communication|Leadership|Agile|PowerPoint,4.0,13.1,Bachelor's,2,3.75,135.9,0.022,3.51,0.385,0.475,0.174,confident,0.583,Male,36-45,0
+C0759,Irene Chen 758,irene.chen.758@example.com,General,SQL|Communication|Teamwork|Leadership,4.0,5.9,Master's,3,3.46,102.5,0.128,4.77,0.093,0.399,0.197,confident,0.809,Female,46+,0
+C0760,James Wilson 759,james.wilson.759@example.com,Software Engineer,AWS|Kubernetes|React|Python|Java,5.0,14.3,PhD,4,3.65,170.0,0.05,3.29,0.07,0.405,0.149,anxious,0.89,Non-binary,26-35,1
+C0761,Karen Davis 760,karen.davis.760@example.com,Data Scientist,Python|PyTorch|Statistics,3.0,12.0,Master's,3,5.36,108.4,0.116,9.78,0.101,0.259,0.204,anxious,0.645,Non-binary,26-35,0
+C0762,Liam Moore 761,liam.moore.761@example.com,Data Scientist,Python|Tableau|TensorFlow|Statistics|Deep Learning|NLP|Machine Learning|R,8.0,0.3,High School,1,6.32,170.3,0.139,9.4,0.304,0.292,0.095,neutral,0.592,Female,18-25,0
+C0763,Mia Taylor 762,mia.taylor.762@example.com,Software Engineer,REST APIs|Docker|AWS|React|Python|SQL|Java|Kubernetes,8.0,3.3,PhD,4,4.67,100.2,0.007,3.53,0.402,0.414,0.27,confident,0.311,Non-binary,36-45,0
+C0764,Noah Anderson 763,noah.anderson.763@example.com,General,Communication|SQL|Excel|PowerPoint|Teamwork|Problem Solving|Project Management|Agile,8.0,12.8,PhD,4,6.93,126.3,0.082,4.4,0.343,0.232,0.194,confident,0.313,Male,36-45,1
+C0765,Olivia Thomas 764,olivia.thomas.764@example.com,Software Engineer,Docker|REST APIs|AWS|Java|Node.js|Git|SQL|Kubernetes,8.0,1.5,Master's,3,5.17,143.4,0.082,3.48,0.491,0.549,0.256,happy,0.92,Male,36-45,0
+C0766,Alice Johnson 765,alice.johnson.765@example.com,Software Engineer,Git|Kubernetes|Java,3.0,7.5,PhD,4,6.58,138.5,0.092,8.5,0.178,0.237,0.053,neutral,0.654,Female,18-25,0
+C0767,Bob Smith 766,bob.smith.766@example.com,General,Leadership|Project Management|Python,3.0,5.1,Bachelor's,2,6.35,174.0,0.095,3.21,0.427,0.517,0.13,confident,0.438,Male,46+,0
+C0768,Carol Williams 767,carol.williams.767@example.com,General,Leadership|Excel|SQL|PowerPoint|Python|Teamwork|Project Management|Problem Solving,8.0,5.5,High School,1,3.25,115.0,0.086,3.12,0.332,0.349,0.102,happy,0.93,Female,18-25,0
+C0769,David Brown 768,david.brown.768@example.com,Software Engineer,REST APIs|SQL|Java,3.0,8.9,PhD,4,6.46,179.7,0.109,5.38,0.312,0.213,0.251,anxious,0.46,Non-binary,46+,0
+C0770,Eva Martinez 769,eva.martinez.769@example.com,Data Scientist,R|Python|TensorFlow,3.0,10.0,Bachelor's,2,7.87,165.3,0.15,4.96,0.425,0.593,0.293,anxious,0.349,Female,36-45,0
+C0771,Frank Lee 770,frank.lee.770@example.com,Data Scientist,Python|TensorFlow|PyTorch,3.0,2.8,High School,1,9.09,174.5,0.09,8.96,0.181,0.238,0.079,anxious,0.507,Male,26-35,0
+C0772,Grace Kim 771,grace.kim.771@example.com,General,Agile|Leadership|Excel|Communication,4.0,4.1,High School,1,8.68,143.9,0.087,7.83,0.149,0.421,0.089,confident,0.789,Male,36-45,0
+C0773,Henry Patel 772,henry.patel.772@example.com,Data Scientist,PyTorch|TensorFlow|Python,3.0,2.1,High School,1,9.64,147.1,0.016,6.34,0.235,0.344,0.163,anxious,0.403,Non-binary,26-35,0
+C0774,Irene Chen 773,irene.chen.773@example.com,Software Engineer,React|REST APIs|Java|Kubernetes|Python,5.0,7.1,Bachelor's,2,4.19,176.6,0.13,6.57,0.495,0.202,0.157,anxious,0.675,Non-binary,26-35,0
+C0775,James Wilson 774,james.wilson.774@example.com,Data Scientist,Deep Learning|Python|SQL|R|TensorFlow|NLP|Tableau,7.0,12.4,Master's,3,5.41,132.4,0.089,9.38,0.144,0.3,0.257,happy,0.759,Female,46+,1
+C0776,Karen Davis 775,karen.davis.775@example.com,Software Engineer,AWS|Node.js|Docker,3.0,10.4,Bachelor's,2,8.7,146.4,0.145,4.74,0.356,0.292,0.075,happy,0.775,Non-binary,46+,0
+C0777,Liam Moore 776,liam.moore.776@example.com,Software Engineer,Docker|Java|Python|Kubernetes,4.0,3.2,High School,1,8.81,101.1,0.016,4.44,0.072,0.49,0.236,anxious,0.511,Female,46+,0
+C0778,Mia Taylor 777,mia.taylor.777@example.com,General,PowerPoint|SQL|Excel|Problem Solving|Teamwork|Leadership|Agile,7.0,5.8,Bachelor's,2,9.09,168.6,0.099,6.43,0.475,0.375,0.076,confident,0.601,Male,18-25,0
+C0779,Noah Anderson 778,noah.anderson.778@example.com,General,Python|PowerPoint|Excel|SQL|Communication|Project Management,6.0,2.1,Master's,3,4.24,161.5,0.071,8.34,0.033,0.382,0.091,neutral,0.592,Non-binary,36-45,0
+C0780,Olivia Thomas 779,olivia.thomas.779@example.com,Data Scientist,TensorFlow|Machine Learning|Tableau|R|Deep Learning|SQL,6.0,0.3,Bachelor's,2,7.52,130.8,0.148,6.86,0.321,0.258,0.08,anxious,0.639,Non-binary,18-25,0
+C0781,Alice Johnson 780,alice.johnson.780@example.com,Data Scientist,Statistics|TensorFlow|SQL|Python|Tableau|NLP|PyTorch|Deep Learning,8.0,13.5,Master's,3,8.67,160.6,0.1,6.89,0.307,0.52,0.159,neutral,0.708,Non-binary,18-25,1
+C0782,Bob Smith 781,bob.smith.781@example.com,Software Engineer,Kubernetes|SQL|AWS,3.0,8.5,High School,1,6.37,115.0,0.11,8.05,0.212,0.478,0.082,neutral,0.709,Non-binary,36-45,0
+C0783,Carol Williams 782,carol.williams.782@example.com,Software Engineer,Git|Node.js|SQL|React|Python|AWS,6.0,5.4,Bachelor's,2,6.73,139.5,0.065,6.94,0.345,0.241,0.269,neutral,0.567,Male,26-35,0
+C0784,David Brown 783,david.brown.783@example.com,Data Scientist,Statistics|R|NLP|PyTorch|TensorFlow|Deep Learning,6.0,10.8,Bachelor's,2,8.17,117.5,0.015,4.8,0.459,0.364,0.297,confident,0.881,Male,36-45,1
+C0785,Eva Martinez 784,eva.martinez.784@example.com,Software Engineer,Java|REST APIs|Docker|AWS|Git|Kubernetes|SQL,7.0,0.7,Master's,3,6.79,152.6,0.104,3.04,0.421,0.527,0.065,confident,0.877,Male,18-25,0
+C0786,Frank Lee 785,frank.lee.785@example.com,General,Excel|PowerPoint|Communication|Agile|Teamwork|Project Management|Python,7.0,11.3,Bachelor's,2,3.19,107.8,0.094,3.15,0.138,0.269,0.047,happy,0.776,Male,26-35,0
+C0787,Grace Kim 786,grace.kim.786@example.com,Software Engineer,Docker|Git|Python|Kubernetes,4.0,6.7,Bachelor's,2,3.22,158.1,0.109,5.57,0.378,0.504,0.25,confident,0.4,Male,26-35,0
+C0788,Henry Patel 787,henry.patel.787@example.com,Data Scientist,Python|Machine Learning|PyTorch|NLP|TensorFlow|R,6.0,10.3,PhD,4,3.76,161.2,0.032,4.08,0.054,0.292,0.244,anxious,0.764,Non-binary,36-45,0
+C0789,Irene Chen 788,irene.chen.788@example.com,Data Scientist,NLP|Statistics|Deep Learning|Tableau,4.0,6.4,PhD,4,4.95,120.8,0.032,8.13,0.386,0.208,0.122,confident,0.802,Female,18-25,0
+C0790,James Wilson 789,james.wilson.789@example.com,General,Project Management|Communication|Excel,3.0,11.1,High School,1,6.92,131.6,0.097,7.99,0.408,0.221,0.054,neutral,0.819,Male,18-25,0
+C0791,Karen Davis 790,karen.davis.790@example.com,General,Python|Leadership|Excel|PowerPoint|Problem Solving|Communication|Project Management,7.0,7.9,High School,1,4.82,126.6,0.02,4.25,0.214,0.54,0.062,neutral,0.754,Male,26-35,0
+C0792,Liam Moore 791,liam.moore.791@example.com,General,Leadership|Problem Solving|Agile|Teamwork|Project Management|Excel,6.0,2.5,Master's,3,9.95,127.0,0.005,3.08,0.014,0.466,0.007,happy,0.354,Male,18-25,0
+C0793,Mia Taylor 792,mia.taylor.792@example.com,Software Engineer,Node.js|Git|Java|REST APIs|Docker|React|Python|Kubernetes,8.0,11.2,High School,1,8.03,179.1,0.047,7.71,0.397,0.402,0.087,anxious,0.47,Male,26-35,1
+C0794,Noah Anderson 793,noah.anderson.793@example.com,General,Agile|Python|SQL|Project Management|Excel|PowerPoint|Communication|Teamwork,8.0,2.6,Master's,3,6.51,163.1,0.047,6.28,0.254,0.387,0.013,happy,0.302,Female,26-35,0
+C0795,Olivia Thomas 794,olivia.thomas.794@example.com,Data Scientist,PyTorch|R|NLP|Tableau|TensorFlow,5.0,4.1,Bachelor's,2,5.84,145.0,0.035,4.04,0.135,0.291,0.096,happy,0.538,Male,46+,0
+C0796,Alice Johnson 795,alice.johnson.795@example.com,General,Python|Communication|SQL,3.0,0.8,Bachelor's,2,4.68,148.2,0.092,6.22,0.178,0.599,0.232,neutral,0.382,Male,36-45,0
+C0797,Bob Smith 796,bob.smith.796@example.com,Software Engineer,AWS|Docker|Java,3.0,13.4,High School,1,4.83,158.7,0.144,7.51,0.274,0.389,0.264,neutral,0.635,Female,26-35,0
+C0798,Carol Williams 797,carol.williams.797@example.com,General,Leadership|Problem Solving|PowerPoint|Agile|Python|Communication|Teamwork|Project Management,8.0,6.0,Master's,3,8.08,141.7,0.097,7.67,0.154,0.319,0.006,confident,0.792,Male,36-45,1
+C0799,David Brown 798,david.brown.798@example.com,General,Python|Problem Solving|Excel|Communication|Project Management|Teamwork|Agile|Leadership,8.0,13.1,PhD,4,5.04,178.6,0.058,5.48,0.375,0.503,0.26,happy,0.421,Male,36-45,1
+C0800,Eva Martinez 799,eva.martinez.799@example.com,Data Scientist,Machine Learning|TensorFlow|Deep Learning|SQL|PyTorch|Python|Statistics,7.0,7.0,Master's,3,5.88,122.4,0.044,7.03,0.407,0.402,0.275,neutral,0.775,Female,26-35,1
+C0801,Frank Lee 800,frank.lee.800@example.com,General,Python|Agile|Project Management|Problem Solving|SQL|Teamwork|Leadership|Excel,8.0,9.2,High School,1,7.72,127.2,0.043,7.47,0.497,0.317,0.061,neutral,0.436,Female,26-35,1
+C0802,Grace Kim 801,grace.kim.801@example.com,General,Agile|Teamwork|Leadership|Excel|Python,5.0,3.3,Bachelor's,2,8.64,107.2,0.107,6.18,0.233,0.551,0.037,happy,0.694,Male,26-35,0
+C0803,Henry Patel 802,henry.patel.802@example.com,General,Excel|SQL|Agile,3.0,2.0,Master's,3,10.0,103.1,0.061,3.24,0.038,0.234,0.225,confident,0.793,Female,46+,0
+C0804,Irene Chen 803,irene.chen.803@example.com,Software Engineer,SQL|AWS|Python|Git|Java|Kubernetes,6.0,12.3,High School,1,7.1,126.8,0.062,6.85,0.419,0.41,0.004,confident,0.517,Non-binary,46+,0
+C0805,James Wilson 804,james.wilson.804@example.com,Data Scientist,TensorFlow|R|SQL|Python|NLP|Statistics|Deep Learning|PyTorch,8.0,9.1,Master's,3,3.94,104.6,0.047,3.5,0.062,0.41,0.232,anxious,0.371,Female,26-35,0
+C0806,Karen Davis 805,karen.davis.805@example.com,Software Engineer,SQL|Git|Kubernetes|AWS|Python|Docker,6.0,2.1,PhD,4,4.36,165.2,0.024,4.51,0.301,0.259,0.072,anxious,0.518,Female,18-25,0
+C0807,Liam Moore 806,liam.moore.806@example.com,Software Engineer,Python|Docker|React|SQL|AWS,5.0,6.1,High School,1,8.81,150.4,0.117,5.36,0.246,0.358,0.131,happy,0.638,Male,18-25,0
+C0808,Mia Taylor 807,mia.taylor.807@example.com,General,Problem Solving|Communication|Python|Leadership,4.0,13.1,High School,1,6.64,116.3,0.059,9.19,0.044,0.548,0.008,neutral,0.745,Male,36-45,0
+C0809,Noah Anderson 808,noah.anderson.808@example.com,General,Leadership|Project Management|Excel|Python,4.0,13.5,Master's,3,3.36,134.4,0.083,6.05,0.054,0.451,0.146,neutral,0.704,Non-binary,36-45,1
+C0810,Olivia Thomas 809,olivia.thomas.809@example.com,Data Scientist,Python|R|Deep Learning|Machine Learning|TensorFlow|NLP|Tableau|PyTorch,8.0,5.1,Bachelor's,2,6.34,153.4,0.083,9.26,0.068,0.218,0.07,anxious,0.699,Male,18-25,0
+C0811,Alice Johnson 810,alice.johnson.810@example.com,Software Engineer,Kubernetes|Git|Python|Docker|SQL|AWS|React|Node.js,8.0,8.7,High School,1,8.62,122.9,0.027,3.11,0.498,0.597,0.175,neutral,0.562,Non-binary,46+,0
+C0812,Bob Smith 811,bob.smith.811@example.com,General,Problem Solving|PowerPoint|SQL|Communication|Python|Project Management|Leadership,7.0,8.0,Master's,3,7.05,150.9,0.085,4.03,0.283,0.318,0.232,anxious,0.67,Male,26-35,0
+C0813,Carol Williams 812,carol.williams.812@example.com,Software Engineer,React|Node.js|Docker,3.0,11.7,PhD,4,5.83,144.8,0.141,5.85,0.35,0.596,0.142,confident,0.716,Female,46+,1
+C0814,David Brown 813,david.brown.813@example.com,Software Engineer,Git|React|Node.js|SQL|Docker|Java|Kubernetes|REST APIs,8.0,10.1,Master's,3,7.55,171.9,0.078,7.6,0.281,0.207,0.246,anxious,0.838,Female,46+,1
+C0815,Eva Martinez 814,eva.martinez.814@example.com,General,Project Management|Problem Solving|Teamwork,3.0,0.4,Bachelor's,2,5.84,161.0,0.082,4.03,0.33,0.237,0.165,confident,0.524,Non-binary,18-25,0
+C0816,Frank Lee 815,frank.lee.815@example.com,Software Engineer,SQL|Git|AWS,3.0,1.5,Bachelor's,2,8.37,164.6,0.047,5.36,0.462,0.248,0.253,anxious,0.559,Male,26-35,0
+C0817,Grace Kim 816,grace.kim.816@example.com,General,Python|PowerPoint|Communication|Problem Solving|SQL,5.0,12.5,Bachelor's,2,6.35,117.9,0.001,8.97,0.217,0.356,0.266,happy,0.949,Male,46+,1
+C0818,Henry Patel 817,henry.patel.817@example.com,General,Leadership|Agile|Excel|Problem Solving,4.0,9.2,High School,1,3.34,105.3,0.079,7.28,0.14,0.317,0.182,anxious,0.335,Female,26-35,0
+C0819,Irene Chen 818,irene.chen.818@example.com,General,Excel|SQL|Problem Solving|Teamwork|Leadership|Communication|Project Management,7.0,3.3,Master's,3,4.89,171.7,0.066,7.19,0.195,0.223,0.283,neutral,0.772,Female,26-35,0
+C0820,James Wilson 819,james.wilson.819@example.com,General,Teamwork|Communication|Leadership|Agile,4.0,13.1,PhD,4,9.46,173.8,0.147,6.96,0.466,0.227,0.233,happy,0.558,Non-binary,36-45,1
+C0821,Karen Davis 820,karen.davis.820@example.com,Software Engineer,Node.js|REST APIs|Git|Java,4.0,1.3,Bachelor's,2,9.68,125.1,0.107,4.2,0.172,0.584,0.033,happy,0.602,Male,26-35,0
+C0822,Liam Moore 821,liam.moore.821@example.com,General,Leadership|Project Management|Communication,3.0,5.7,Bachelor's,2,8.25,119.0,0.077,7.69,0.066,0.398,0.172,anxious,0.544,Male,26-35,0
+C0823,Mia Taylor 822,mia.taylor.822@example.com,Data Scientist,Statistics|TensorFlow|NLP,3.0,4.0,High School,1,8.08,113.5,0.087,3.33,0.432,0.318,0.013,happy,0.58,Female,18-25,0
+C0824,Noah Anderson 823,noah.anderson.823@example.com,Software Engineer,Node.js|Docker|Java|REST APIs|AWS|SQL,6.0,1.6,Bachelor's,2,9.34,159.3,0.075,6.59,0.458,0.23,0.25,happy,0.871,Non-binary,26-35,0
+C0825,Olivia Thomas 824,olivia.thomas.824@example.com,Software Engineer,Node.js|Docker|AWS|Java|SQL|Kubernetes|React|REST APIs,8.0,12.4,PhD,4,4.64,134.1,0.124,9.12,0.27,0.551,0.254,neutral,0.653,Female,46+,1
+C0826,Alice Johnson 825,alice.johnson.825@example.com,Software Engineer,Node.js|Git|Python|REST APIs|Kubernetes,5.0,8.8,PhD,4,5.82,174.2,0.018,6.35,0.031,0.544,0.149,confident,0.637,Male,18-25,1
+C0827,Bob Smith 826,bob.smith.826@example.com,Data Scientist,SQL|Statistics|Machine Learning,3.0,1.3,Bachelor's,2,4.26,150.3,0.049,4.11,0.496,0.471,0.198,happy,0.805,Non-binary,46+,0
+C0828,Carol Williams 827,carol.williams.827@example.com,Software Engineer,Docker|AWS|React|Kubernetes|Python|REST APIs|Java|SQL,8.0,14.7,Bachelor's,2,5.29,131.8,0.069,7.16,0.02,0.436,0.232,anxious,0.453,Non-binary,36-45,1
+C0829,David Brown 828,david.brown.828@example.com,General,Project Management|Agile|Communication,3.0,12.8,High School,1,9.66,155.3,0.034,8.89,0.217,0.488,0.215,anxious,0.63,Female,26-35,0
+C0830,Eva Martinez 829,eva.martinez.829@example.com,Data Scientist,PyTorch|Statistics|R|NLP|Python|Machine Learning|TensorFlow,7.0,6.8,PhD,4,9.74,160.1,0.005,7.58,0.046,0.569,0.071,confident,0.591,Female,26-35,1
+C0831,Frank Lee 830,frank.lee.830@example.com,General,Project Management|Communication|SQL|Agile|Excel|Python|PowerPoint|Problem Solving,8.0,9.4,PhD,4,6.46,142.6,0.058,4.05,0.312,0.566,0.152,neutral,0.844,Male,36-45,0
+C0832,Grace Kim 831,grace.kim.831@example.com,General,Excel|SQL|Communication|Problem Solving|Teamwork|PowerPoint|Project Management,7.0,10.2,High School,1,5.79,114.9,0.094,4.66,0.026,0.308,0.009,anxious,0.791,Female,46+,0
+C0833,Henry Patel 832,henry.patel.832@example.com,General,Teamwork|SQL|Communication|Python|Agile|Problem Solving|Leadership,7.0,4.2,Bachelor's,2,8.45,127.4,0.056,4.76,0.467,0.357,0.178,neutral,0.391,Non-binary,36-45,0
+C0834,Irene Chen 833,irene.chen.833@example.com,Software Engineer,Node.js|React|Docker|AWS|REST APIs|Java|Git|SQL,8.0,14.4,High School,1,5.38,113.2,0.012,7.76,0.164,0.413,0.101,confident,0.416,Female,46+,0
+C0835,James Wilson 834,james.wilson.834@example.com,Software Engineer,React|AWS|Node.js|SQL|Kubernetes|Java|REST APIs,7.0,7.9,Master's,3,3.72,168.8,0.141,3.74,0.355,0.348,0.008,confident,0.637,Female,36-45,0
+C0836,Karen Davis 835,karen.davis.835@example.com,Software Engineer,Kubernetes|Git|Docker|AWS|React|Java|Python,7.0,2.9,High School,1,9.14,171.5,0.124,3.52,0.416,0.566,0.18,neutral,0.33,Non-binary,36-45,0
+C0837,Liam Moore 836,liam.moore.836@example.com,General,PowerPoint|Communication|Leadership|Problem Solving,4.0,5.5,PhD,4,5.15,126.0,0.068,5.29,0.164,0.243,0.219,anxious,0.703,Male,46+,0
+C0838,Mia Taylor 837,mia.taylor.837@example.com,Data Scientist,Statistics|R|Deep Learning|SQL|Tableau|PyTorch|Machine Learning|Python,8.0,0.2,Master's,3,9.67,112.0,0.13,8.62,0.142,0.508,0.026,anxious,0.415,Female,18-25,0
+C0839,Noah Anderson 838,noah.anderson.838@example.com,General,Python|SQL|Communication|PowerPoint|Teamwork|Leadership|Excel,7.0,0.1,Master's,3,3.91,167.6,0.079,9.0,0.174,0.265,0.041,anxious,0.662,Female,46+,0
+C0840,Olivia Thomas 839,olivia.thomas.839@example.com,Software Engineer,REST APIs|SQL|AWS|Git|Node.js,5.0,8.1,Master's,3,5.09,113.4,0.074,5.37,0.169,0.496,0.201,anxious,0.776,Female,36-45,0
+C0841,Alice Johnson 840,alice.johnson.840@example.com,Data Scientist,NLP|TensorFlow|Machine Learning|Statistics|R|Tableau|Python|Deep Learning,8.0,12.2,PhD,4,9.9,102.0,0.14,3.04,0.02,0.262,0.092,neutral,0.681,Male,18-25,1
+C0842,Bob Smith 841,bob.smith.841@example.com,Software Engineer,Java|Kubernetes|SQL|Python,4.0,3.1,Master's,3,5.38,102.7,0.031,7.43,0.278,0.273,0.03,anxious,0.485,Non-binary,46+,0
+C0843,Carol Williams 842,carol.williams.842@example.com,Data Scientist,NLP|Tableau|Machine Learning|Deep Learning|PyTorch|R|SQL,7.0,6.7,PhD,4,8.04,123.4,0.062,8.23,0.065,0.538,0.295,neutral,0.898,Female,26-35,1
+C0844,David Brown 843,david.brown.843@example.com,Software Engineer,Node.js|React|Java|Kubernetes|Git|AWS|Python,7.0,1.9,Bachelor's,2,9.15,151.6,0.094,7.37,0.029,0.495,0.266,neutral,0.57,Female,26-35,0
+C0845,Eva Martinez 844,eva.martinez.844@example.com,Software Engineer,SQL|Git|Kubernetes|Python|Docker|Java|Node.js|REST APIs,8.0,7.8,High School,1,7.66,114.2,0.027,5.45,0.232,0.304,0.292,anxious,0.614,Female,26-35,0
+C0846,Frank Lee 845,frank.lee.845@example.com,General,Teamwork|Project Management|Leadership,3.0,7.7,PhD,4,5.68,152.6,0.036,3.72,0.027,0.548,0.215,happy,0.72,Male,18-25,0
+C0847,Grace Kim 846,grace.kim.846@example.com,Data Scientist,Deep Learning|NLP|Tableau|SQL|PyTorch|R|TensorFlow|Python,8.0,4.9,Bachelor's,2,4.09,176.4,0.136,4.5,0.206,0.268,0.03,confident,0.82,Non-binary,18-25,0
+C0848,Henry Patel 847,henry.patel.847@example.com,General,Excel|Python|Project Management|Leadership|Problem Solving,5.0,4.9,Master's,3,7.92,119.6,0.087,9.26,0.102,0.422,0.092,confident,0.379,Non-binary,46+,1
+C0849,Irene Chen 848,irene.chen.848@example.com,General,SQL|Excel|Project Management|Problem Solving|Python|Agile|Leadership|Communication,8.0,8.6,Master's,3,9.06,146.2,0.143,6.49,0.358,0.247,0.268,confident,0.302,Non-binary,26-35,0
+C0850,James Wilson 849,james.wilson.849@example.com,Data Scientist,Machine Learning|Python|PyTorch,3.0,3.7,PhD,4,8.32,172.9,0.108,4.5,0.354,0.527,0.041,neutral,0.385,Male,18-25,0
+C0851,Karen Davis 850,karen.davis.850@example.com,Software Engineer,AWS|Python|Node.js|Java|SQL,5.0,13.3,Master's,3,8.33,139.1,0.122,7.8,0.233,0.401,0.259,confident,0.527,Male,36-45,1
+C0852,Liam Moore 851,liam.moore.851@example.com,General,Teamwork|Project Management|Excel|Agile|PowerPoint|SQL|Communication,7.0,12.0,High School,1,4.41,122.3,0.045,9.46,0.323,0.526,0.257,anxious,0.371,Male,36-45,0
+C0853,Mia Taylor 852,mia.taylor.852@example.com,Software Engineer,REST APIs|Java|Python|AWS,4.0,2.2,Bachelor's,2,8.45,158.4,0.088,5.44,0.012,0.321,0.143,neutral,0.337,Male,18-25,0
+C0854,Noah Anderson 853,noah.anderson.853@example.com,General,SQL|Leadership|Excel|Teamwork|PowerPoint|Agile,6.0,1.4,High School,1,4.02,103.9,0.023,4.06,0.104,0.247,0.206,confident,0.567,Non-binary,26-35,0
+C0855,Olivia Thomas 854,olivia.thomas.854@example.com,Software Engineer,REST APIs|Java|SQL,3.0,1.7,PhD,4,3.73,173.1,0.006,7.32,0.016,0.254,0.103,confident,0.906,Male,26-35,0
+C0856,Alice Johnson 855,alice.johnson.855@example.com,Software Engineer,REST APIs|Node.js|AWS|SQL|React,5.0,3.1,High School,1,7.62,136.4,0.132,8.68,0.388,0.241,0.229,anxious,0.414,Male,36-45,0
+C0857,Bob Smith 856,bob.smith.856@example.com,Software Engineer,AWS|SQL|React|Git|Python|Docker|REST APIs,7.0,14.7,Bachelor's,2,7.17,130.0,0.003,8.76,0.097,0.539,0.298,anxious,0.769,Male,18-25,1
+C0858,Carol Williams 857,carol.williams.857@example.com,Software Engineer,REST APIs|Kubernetes|React|AWS|SQL|Docker|Node.js|Python,8.0,11.6,Bachelor's,2,9.78,109.5,0.041,5.97,0.18,0.331,0.11,anxious,0.796,Male,26-35,1
+C0859,David Brown 858,david.brown.858@example.com,Software Engineer,Java|React|Python|REST APIs|Node.js,5.0,14.0,PhD,4,3.86,149.1,0.072,6.9,0.139,0.267,0.186,confident,0.767,Male,46+,1
+C0860,Eva Martinez 859,eva.martinez.859@example.com,Data Scientist,Python|SQL|Deep Learning|R|Statistics|Machine Learning|NLP,7.0,5.1,Master's,3,9.67,112.7,0.132,7.42,0.004,0.48,0.26,happy,0.462,Male,18-25,1
+C0861,Frank Lee 860,frank.lee.860@example.com,General,Problem Solving|SQL|Python|Project Management|Excel,5.0,13.4,Master's,3,7.36,129.7,0.089,8.45,0.174,0.314,0.253,neutral,0.463,Male,26-35,1
+C0862,Grace Kim 861,grace.kim.861@example.com,Data Scientist,SQL|Python|R|Statistics|TensorFlow|NLP,6.0,11.5,High School,1,3.27,102.1,0.137,8.55,0.277,0.24,0.12,happy,0.618,Female,18-25,0
+C0863,Henry Patel 862,henry.patel.862@example.com,General,Python|Leadership|Teamwork,3.0,6.7,Bachelor's,2,7.15,169.5,0.016,5.4,0.03,0.234,0.153,confident,0.594,Male,18-25,0
+C0864,Irene Chen 863,irene.chen.863@example.com,Data Scientist,Deep Learning|PyTorch|R|Python|Machine Learning|Statistics|TensorFlow|Tableau,8.0,4.5,PhD,4,4.22,156.3,0.004,6.96,0.091,0.413,0.158,anxious,0.59,Non-binary,46+,1
+C0865,James Wilson 864,james.wilson.864@example.com,General,SQL|Communication|Excel|Python|PowerPoint,5.0,0.1,Bachelor's,2,10.0,164.3,0.117,7.25,0.078,0.524,0.282,anxious,0.845,Female,46+,0
+C0866,Karen Davis 865,karen.davis.865@example.com,Software Engineer,Kubernetes|Java|Node.js,3.0,12.5,PhD,4,3.13,104.6,0.04,5.9,0.05,0.586,0.188,happy,0.791,Male,18-25,0
+C0867,Liam Moore 866,liam.moore.866@example.com,Data Scientist,Tableau|NLP|R|Machine Learning|Python|PyTorch|SQL,7.0,8.8,High School,1,8.74,145.0,0.105,7.95,0.348,0.43,0.095,happy,0.506,Male,18-25,1
+C0868,Mia Taylor 867,mia.taylor.867@example.com,Data Scientist,NLP|Statistics|Python|SQL|TensorFlow|Machine Learning|Deep Learning,7.0,13.9,PhD,4,8.48,142.3,0.074,4.57,0.033,0.385,0.132,happy,0.829,Female,36-45,1
+C0869,Noah Anderson 868,noah.anderson.868@example.com,Software Engineer,AWS|Java|React|SQL|Node.js|Git,6.0,14.3,PhD,4,6.36,121.3,0.035,4.22,0.161,0.273,0.221,anxious,0.679,Male,46+,1
+C0870,Olivia Thomas 869,olivia.thomas.869@example.com,Software Engineer,Docker|React|AWS,3.0,12.7,Bachelor's,2,3.18,137.4,0.077,8.74,0.27,0.269,0.027,happy,0.847,Non-binary,18-25,1
+C0871,Alice Johnson 870,alice.johnson.870@example.com,General,PowerPoint|Leadership|Python|SQL|Project Management|Agile|Excel|Communication,8.0,13.5,High School,1,9.83,177.0,0.11,6.76,0.313,0.586,0.278,happy,0.83,Male,46+,1
+C0872,Bob Smith 871,bob.smith.871@example.com,Data Scientist,Statistics|Machine Learning|NLP|SQL|Python,5.0,6.8,Master's,3,6.65,159.0,0.035,9.88,0.486,0.35,0.28,neutral,0.34,Male,36-45,0
+C0873,Carol Williams 872,carol.williams.872@example.com,General,Problem Solving|SQL|Teamwork,3.0,7.1,High School,1,8.8,114.4,0.028,6.94,0.15,0.361,0.229,happy,0.907,Non-binary,46+,0
+C0874,David Brown 873,david.brown.873@example.com,General,PowerPoint|Project Management|Problem Solving|Agile|SQL|Leadership|Excel,7.0,10.9,PhD,4,7.05,179.9,0.14,6.34,0.318,0.307,0.177,neutral,0.764,Female,18-25,1
+C0875,Eva Martinez 874,eva.martinez.874@example.com,General,Leadership|Teamwork|Problem Solving|Communication|Excel|PowerPoint,6.0,9.6,Bachelor's,2,6.41,153.9,0.121,6.87,0.112,0.489,0.106,confident,0.678,Non-binary,46+,0
+C0876,Frank Lee 875,frank.lee.875@example.com,Software Engineer,Python|AWS|Docker|SQL|Git,5.0,5.6,Bachelor's,2,8.04,174.8,0.064,4.86,0.256,0.261,0.133,neutral,0.665,Male,46+,0
+C0877,Grace Kim 876,grace.kim.876@example.com,Software Engineer,Kubernetes|Node.js|AWS|React,4.0,8.1,Bachelor's,2,3.0,177.4,0.144,8.45,0.133,0.36,0.209,neutral,0.699,Female,26-35,0
+C0878,Henry Patel 877,henry.patel.877@example.com,Data Scientist,Tableau|Machine Learning|NLP|TensorFlow|SQL|Python,6.0,6.4,High School,1,3.62,105.9,0.15,3.79,0.448,0.598,0.074,neutral,0.949,Male,46+,0
+C0879,Irene Chen 878,irene.chen.878@example.com,Software Engineer,Node.js|Git|AWS|Python,4.0,5.1,Bachelor's,2,3.31,120.4,0.083,3.66,0.166,0.532,0.007,neutral,0.534,Female,36-45,0
+C0880,James Wilson 879,james.wilson.879@example.com,Data Scientist,TensorFlow|R|Statistics|Deep Learning,4.0,4.8,High School,1,9.11,155.8,0.041,8.51,0.208,0.538,0.141,confident,0.883,Non-binary,18-25,0
+C0881,Karen Davis 880,karen.davis.880@example.com,General,PowerPoint|Python|Communication|Agile,4.0,8.1,High School,1,9.06,136.9,0.083,3.68,0.04,0.308,0.155,happy,0.812,Female,26-35,1
+C0882,Liam Moore 881,liam.moore.881@example.com,Data Scientist,SQL|TensorFlow|NLP|Statistics|PyTorch|Tableau|R|Machine Learning,8.0,14.6,PhD,4,7.88,144.0,0.047,6.55,0.284,0.475,0.26,anxious,0.521,Female,36-45,1
+C0883,Mia Taylor 882,mia.taylor.882@example.com,General,Leadership|Agile|Project Management,3.0,10.8,Bachelor's,2,3.41,155.0,0.072,5.53,0.348,0.353,0.208,anxious,0.374,Female,18-25,0
+C0884,Noah Anderson 883,noah.anderson.883@example.com,Data Scientist,Python|Deep Learning|SQL|R|Statistics|Machine Learning|Tableau|PyTorch,8.0,14.6,Bachelor's,2,3.7,146.3,0.049,7.2,0.189,0.203,0.007,anxious,0.825,Female,36-45,1
+C0885,Olivia Thomas 884,olivia.thomas.884@example.com,Software Engineer,Docker|AWS|SQL,3.0,10.2,Master's,3,8.5,159.2,0.084,6.04,0.249,0.22,0.237,anxious,0.405,Female,36-45,0
+C0886,Alice Johnson 885,alice.johnson.885@example.com,Data Scientist,Tableau|NLP|PyTorch|TensorFlow|Python,5.0,8.6,Master's,3,8.38,177.2,0.029,6.54,0.304,0.37,0.073,anxious,0.468,Female,46+,1
+C0887,Bob Smith 886,bob.smith.886@example.com,Software Engineer,React|AWS|Kubernetes|Git|REST APIs|Python|Docker|Java,8.0,9.5,Master's,3,4.6,104.3,0.104,7.73,0.08,0.275,0.052,anxious,0.418,Female,46+,1
+C0888,Carol Williams 887,carol.williams.887@example.com,Data Scientist,Tableau|TensorFlow|SQL|R|Machine Learning|Statistics|Python|NLP,8.0,0.4,High School,1,4.24,156.7,0.015,5.61,0.486,0.401,0.287,confident,0.946,Male,18-25,0
+C0889,David Brown 888,david.brown.888@example.com,Software Engineer,REST APIs|SQL|AWS|Node.js|Kubernetes|Git,6.0,14.9,Bachelor's,2,4.37,106.3,0.087,9.18,0.179,0.572,0.269,anxious,0.59,Non-binary,46+,1
+C0890,Eva Martinez 889,eva.martinez.889@example.com,Data Scientist,SQL|R|Machine Learning|PyTorch,4.0,1.7,Bachelor's,2,3.37,142.3,0.034,8.32,0.239,0.291,0.104,confident,0.863,Non-binary,18-25,0
+C0891,Frank Lee 890,frank.lee.890@example.com,Data Scientist,PyTorch|Machine Learning|NLP|Statistics|TensorFlow|R|SQL,7.0,1.9,Bachelor's,2,6.52,170.3,0.054,8.27,0.475,0.219,0.203,confident,0.465,Non-binary,36-45,0
+C0892,Grace Kim 891,grace.kim.891@example.com,Data Scientist,Tableau|PyTorch|Machine Learning|SQL|R|Python|TensorFlow|Deep Learning,8.0,14.2,Bachelor's,2,9.54,178.8,0.043,6.76,0.383,0.492,0.147,happy,0.593,Female,26-35,1
+C0893,Henry Patel 892,henry.patel.892@example.com,Software Engineer,Docker|React|Git|Java|Python|AWS|Node.js|SQL,8.0,2.5,High School,1,9.28,128.3,0.002,6.8,0.401,0.227,0.235,neutral,0.837,Female,36-45,1
+C0894,Irene Chen 893,irene.chen.893@example.com,General,Excel|Communication|Problem Solving|PowerPoint|Leadership|Project Management|Teamwork|Agile,8.0,9.4,Bachelor's,2,5.32,118.4,0.046,3.25,0.46,0.48,0.19,happy,0.635,Non-binary,46+,1
+C0895,James Wilson 894,james.wilson.894@example.com,Data Scientist,Statistics|TensorFlow|R|SQL|Deep Learning|Machine Learning,6.0,14.8,Master's,3,4.78,173.3,0.143,4.83,0.214,0.53,0.063,anxious,0.747,Female,26-35,1
+C0896,Karen Davis 895,karen.davis.895@example.com,Data Scientist,Statistics|R|Python|PyTorch|SQL|Machine Learning|NLP|TensorFlow,8.0,8.9,Bachelor's,2,6.76,176.8,0.077,4.79,0.269,0.354,0.187,confident,0.942,Non-binary,26-35,1
+C0897,Liam Moore 896,liam.moore.896@example.com,General,Communication|PowerPoint|Teamwork|Excel|Python|Leadership|Problem Solving,7.0,1.6,PhD,4,7.77,120.3,0.035,8.67,0.431,0.595,0.162,confident,0.762,Male,36-45,0
+C0898,Mia Taylor 897,mia.taylor.897@example.com,Software Engineer,SQL|Node.js|Git|Java,4.0,7.8,Bachelor's,2,6.98,108.3,0.146,9.9,0.33,0.4,0.118,neutral,0.913,Non-binary,26-35,1
+C0899,Noah Anderson 898,noah.anderson.898@example.com,Software Engineer,SQL|Python|Node.js|Java|AWS|REST APIs|Docker,7.0,12.2,High School,1,4.3,114.1,0.0,3.44,0.261,0.385,0.114,happy,0.892,Non-binary,46+,1
+C0900,Olivia Thomas 899,olivia.thomas.899@example.com,General,Leadership|Communication|Agile|Problem Solving|Project Management|SQL,6.0,5.6,High School,1,5.02,173.4,0.035,6.87,0.464,0.46,0.192,happy,0.683,Male,46+,0
+C0901,Alice Johnson 900,alice.johnson.900@example.com,Data Scientist,Statistics|Machine Learning|Deep Learning|NLP|SQL|Tableau,6.0,13.0,Master's,3,8.82,163.2,0.005,4.39,0.387,0.207,0.251,confident,0.895,Male,36-45,1
+C0902,Bob Smith 901,bob.smith.901@example.com,Data Scientist,NLP|SQL|Tableau|Statistics|Python,5.0,5.0,High School,1,6.05,177.8,0.1,5.95,0.046,0.205,0.194,anxious,0.494,Male,18-25,0
+C0903,Carol Williams 902,carol.williams.902@example.com,General,PowerPoint|Communication|SQL|Agile,4.0,4.9,PhD,4,7.3,173.8,0.089,8.41,0.235,0.409,0.005,neutral,0.579,Non-binary,26-35,0
+C0904,David Brown 903,david.brown.903@example.com,Data Scientist,Machine Learning|SQL|Statistics|R|Deep Learning|TensorFlow|PyTorch,7.0,11.8,Bachelor's,2,6.78,144.6,0.078,7.45,0.059,0.412,0.205,confident,0.808,Male,36-45,1
+C0905,Eva Martinez 904,eva.martinez.904@example.com,Software Engineer,REST APIs|AWS|React|Git|Node.js,5.0,12.7,PhD,4,9.28,101.9,0.089,3.89,0.472,0.253,0.264,anxious,0.595,Non-binary,26-35,1
+C0906,Frank Lee 905,frank.lee.905@example.com,Data Scientist,TensorFlow|R|Python,3.0,11.4,Master's,3,9.54,175.3,0.118,5.53,0.255,0.589,0.035,confident,0.597,Non-binary,18-25,0
+C0907,Grace Kim 906,grace.kim.906@example.com,General,Project Management|SQL|PowerPoint|Excel|Python|Leadership|Communication|Problem Solving,8.0,8.1,Bachelor's,2,4.96,148.7,0.089,9.58,0.218,0.271,0.042,confident,0.517,Non-binary,18-25,0
+C0908,Henry Patel 907,henry.patel.907@example.com,Data Scientist,TensorFlow|PyTorch|NLP,3.0,13.7,High School,1,8.76,127.7,0.044,6.4,0.418,0.328,0.234,neutral,0.302,Non-binary,26-35,0
+C0909,Irene Chen 908,irene.chen.908@example.com,Software Engineer,Git|Python|SQL|Kubernetes|REST APIs,5.0,1.0,PhD,4,4.54,156.3,0.051,4.93,0.026,0.269,0.248,anxious,0.851,Female,26-35,0
+C0910,James Wilson 909,james.wilson.909@example.com,General,Python|Teamwork|PowerPoint|Communication,4.0,0.9,PhD,4,6.64,175.6,0.123,4.28,0.344,0.487,0.072,neutral,0.946,Male,46+,0
+C0911,Karen Davis 910,karen.davis.910@example.com,General,Communication|SQL|Leadership|Agile|Project Management,5.0,14.1,High School,1,3.64,145.9,0.146,7.27,0.422,0.554,0.033,happy,0.505,Female,18-25,0
+C0912,Liam Moore 911,liam.moore.911@example.com,General,Teamwork|Excel|SQL,3.0,0.8,Bachelor's,2,4.4,102.6,0.011,6.01,0.157,0.206,0.287,anxious,0.889,Non-binary,18-25,0
+C0913,Mia Taylor 912,mia.taylor.912@example.com,General,PowerPoint|Python|Teamwork|SQL|Project Management|Leadership|Agile,7.0,12.0,PhD,4,5.89,144.4,0.032,9.0,0.172,0.438,0.084,confident,0.798,Female,18-25,1
+C0914,Noah Anderson 913,noah.anderson.913@example.com,General,Python|Project Management|SQL|Leadership|Agile|PowerPoint|Communication|Excel,8.0,13.5,High School,1,3.25,126.6,0.023,8.42,0.332,0.361,0.205,happy,0.604,Female,26-35,1
+C0915,Olivia Thomas 914,olivia.thomas.914@example.com,General,SQL|PowerPoint|Excel|Project Management|Leadership,5.0,6.3,High School,1,5.84,121.8,0.082,3.27,0.215,0.278,0.164,anxious,0.879,Non-binary,26-35,0
+C0916,Alice Johnson 915,alice.johnson.915@example.com,General,Project Management|Teamwork|Excel|SQL|Python,5.0,14.5,Master's,3,5.84,111.0,0.007,5.34,0.223,0.378,0.083,happy,0.556,Female,36-45,1
+C0917,Bob Smith 916,bob.smith.916@example.com,Data Scientist,PyTorch|SQL|Machine Learning,3.0,3.1,Bachelor's,2,8.1,100.8,0.005,9.56,0.451,0.33,0.013,anxious,0.775,Non-binary,18-25,0
+C0918,Carol Williams 917,carol.williams.917@example.com,Software Engineer,Java|REST APIs|Git,3.0,11.7,PhD,4,3.66,178.9,0.003,5.3,0.147,0.577,0.205,happy,0.746,Male,26-35,0
+C0919,David Brown 918,david.brown.918@example.com,General,Problem Solving|Teamwork|Excel,3.0,4.7,Master's,3,7.89,106.7,0.027,3.0,0.041,0.254,0.131,anxious,0.81,Non-binary,36-45,0
+C0920,Eva Martinez 919,eva.martinez.919@example.com,Software Engineer,React|AWS|Python,3.0,1.2,High School,1,5.36,169.0,0.14,9.35,0.174,0.519,0.206,anxious,0.586,Non-binary,36-45,0
+C0921,Frank Lee 920,frank.lee.920@example.com,Software Engineer,Docker|Python|Git|SQL|Node.js|Java,6.0,12.7,PhD,4,7.16,104.0,0.053,8.2,0.337,0.458,0.274,happy,0.331,Female,36-45,1
+C0922,Grace Kim 921,grace.kim.921@example.com,General,Excel|PowerPoint|Communication|Leadership|Teamwork|Python|SQL,7.0,0.0,Master's,3,3.88,102.5,0.032,3.32,0.306,0.589,0.085,happy,0.653,Non-binary,18-25,0
+C0923,Henry Patel 922,henry.patel.922@example.com,Software Engineer,Kubernetes|React|REST APIs|SQL|Java|AWS|Docker|Python,8.0,0.7,PhD,4,3.49,104.7,0.145,6.99,0.289,0.458,0.119,confident,0.913,Non-binary,18-25,0
+C0924,Irene Chen 923,irene.chen.923@example.com,Software Engineer,AWS|Git|SQL|React|Python|Java|Node.js,7.0,7.5,Bachelor's,2,8.02,176.5,0.099,6.99,0.144,0.432,0.289,anxious,0.86,Male,18-25,0
+C0925,James Wilson 924,james.wilson.924@example.com,Data Scientist,Tableau|SQL|Machine Learning|NLP|Statistics|Python,6.0,3.3,Master's,3,8.8,105.8,0.032,5.66,0.128,0.56,0.055,happy,0.599,Female,26-35,0
+C0926,Karen Davis 925,karen.davis.925@example.com,General,Project Management|Agile|Excel,3.0,11.8,Master's,3,5.32,107.6,0.002,8.51,0.286,0.457,0.268,happy,0.532,Male,46+,0
+C0927,Liam Moore 926,liam.moore.926@example.com,General,Excel|Communication|Project Management|Python|Problem Solving,5.0,5.8,PhD,4,4.54,110.9,0.139,4.97,0.339,0.583,0.277,confident,0.517,Non-binary,46+,0
+C0928,Mia Taylor 927,mia.taylor.927@example.com,Data Scientist,Machine Learning|R|NLP|TensorFlow|PyTorch|SQL|Deep Learning,7.0,4.7,PhD,4,3.32,176.3,0.036,7.7,0.441,0.519,0.265,neutral,0.597,Female,26-35,0
+C0929,Noah Anderson 928,noah.anderson.928@example.com,Software Engineer,Git|REST APIs|Python|Kubernetes|Docker,5.0,1.9,PhD,4,3.8,164.1,0.126,4.58,0.376,0.202,0.057,neutral,0.364,Non-binary,26-35,0
+C0930,Olivia Thomas 929,olivia.thomas.929@example.com,Software Engineer,SQL|Java|Git|Kubernetes|Python,5.0,10.3,High School,1,6.04,161.8,0.075,4.48,0.186,0.42,0.024,anxious,0.67,Female,46+,0
+C0931,Alice Johnson 930,alice.johnson.930@example.com,Software Engineer,Java|AWS|Python|Kubernetes|Git|React|REST APIs|Node.js,8.0,8.0,Bachelor's,2,3.47,178.3,0.091,4.08,0.454,0.392,0.052,anxious,0.516,Female,18-25,0
+C0932,Bob Smith 931,bob.smith.931@example.com,General,Python|Project Management|Agile,3.0,10.8,PhD,4,4.14,104.3,0.083,7.31,0.268,0.45,0.252,neutral,0.388,Male,18-25,0
+C0933,Carol Williams 932,carol.williams.932@example.com,Data Scientist,TensorFlow|NLP|Tableau,3.0,14.8,Bachelor's,2,8.12,174.0,0.129,8.23,0.033,0.59,0.287,neutral,0.756,Non-binary,26-35,0
+C0934,David Brown 933,david.brown.933@example.com,General,Communication|Project Management|Agile|Teamwork|Leadership|SQL|Python|Excel,8.0,10.4,Bachelor's,2,8.97,110.4,0.066,5.51,0.465,0.478,0.031,anxious,0.767,Male,26-35,0
+C0935,Eva Martinez 934,eva.martinez.934@example.com,General,Problem Solving|Teamwork|Communication,3.0,6.1,PhD,4,4.38,154.6,0.124,5.41,0.397,0.292,0.248,confident,0.599,Female,18-25,0
+C0936,Frank Lee 935,frank.lee.935@example.com,General,Excel|Project Management|Leadership|Teamwork|Communication|SQL|Problem Solving,7.0,6.2,High School,1,6.29,130.2,0.091,9.02,0.08,0.5,0.159,happy,0.914,Male,36-45,0
+C0937,Grace Kim 936,grace.kim.936@example.com,Software Engineer,SQL|Docker|Java|REST APIs|Node.js|Kubernetes|Git|Python,8.0,8.5,Bachelor's,2,9.57,133.6,0.002,3.39,0.203,0.554,0.291,confident,0.847,Female,46+,0
+C0938,Henry Patel 937,henry.patel.937@example.com,Software Engineer,Node.js|AWS|React|Python|Docker|Kubernetes,6.0,12.1,Master's,3,5.53,124.3,0.043,8.34,0.127,0.462,0.132,confident,0.554,Male,36-45,1
+C0939,Irene Chen 938,irene.chen.938@example.com,General,Excel|Problem Solving|Teamwork|Communication,4.0,4.5,PhD,4,4.17,115.2,0.127,5.7,0.217,0.534,0.027,neutral,0.466,Female,26-35,0
+C0940,James Wilson 939,james.wilson.939@example.com,General,Python|Teamwork|PowerPoint|Agile|Leadership,5.0,1.5,High School,1,6.74,139.4,0.148,9.65,0.309,0.496,0.279,neutral,0.716,Non-binary,36-45,0
+C0941,Karen Davis 940,karen.davis.940@example.com,General,Agile|Problem Solving|PowerPoint,3.0,3.3,Master's,3,8.63,171.0,0.108,9.74,0.141,0.384,0.287,anxious,0.733,Female,26-35,0
+C0942,Liam Moore 941,liam.moore.941@example.com,Software Engineer,Docker|Node.js|Python|AWS,4.0,10.3,High School,1,3.55,166.8,0.127,6.7,0.203,0.35,0.216,anxious,0.861,Non-binary,46+,0
+C0943,Mia Taylor 942,mia.taylor.942@example.com,General,PowerPoint|SQL|Teamwork|Problem Solving|Excel|Python|Project Management,7.0,10.8,Master's,3,9.63,128.8,0.036,5.6,0.236,0.543,0.118,confident,0.925,Male,46+,1
+C0944,Noah Anderson 943,noah.anderson.943@example.com,Software Engineer,React|Java|REST APIs|Git|AWS,5.0,5.5,High School,1,7.01,174.0,0.141,9.42,0.153,0.235,0.103,confident,0.687,Female,36-45,0
+C0945,Olivia Thomas 944,olivia.thomas.944@example.com,General,Problem Solving|PowerPoint|SQL|Leadership|Communication|Agile,6.0,0.2,Master's,3,3.96,129.4,0.108,9.91,0.133,0.354,0.28,anxious,0.334,Non-binary,36-45,0
+C0946,Alice Johnson 945,alice.johnson.945@example.com,General,Agile|Excel|Python|Problem Solving|Leadership|SQL|Communication,7.0,4.5,Master's,3,9.2,117.1,0.121,6.17,0.206,0.463,0.137,happy,0.925,Non-binary,18-25,0
+C0947,Bob Smith 946,bob.smith.946@example.com,Software Engineer,Java|Git|Kubernetes|REST APIs|AWS|Python|Docker,7.0,5.5,PhD,4,3.65,174.6,0.042,4.09,0.181,0.588,0.084,neutral,0.581,Non-binary,46+,0
+C0948,Carol Williams 947,carol.williams.947@example.com,Data Scientist,Tableau|Python|R|Deep Learning|NLP,5.0,9.6,Bachelor's,2,9.09,174.7,0.102,7.84,0.205,0.337,0.223,neutral,0.445,Female,46+,0
+C0949,David Brown 948,david.brown.948@example.com,Data Scientist,NLP|SQL|Statistics|PyTorch,4.0,4.9,Bachelor's,2,4.36,100.3,0.042,3.43,0.414,0.57,0.189,anxious,0.83,Female,18-25,0
+C0950,Eva Martinez 949,eva.martinez.949@example.com,Software Engineer,Kubernetes|SQL|Python|Git|AWS,5.0,13.8,PhD,4,8.99,114.3,0.019,5.16,0.16,0.465,0.284,happy,0.577,Non-binary,36-45,1
+C0951,Frank Lee 950,frank.lee.950@example.com,Software Engineer,Java|Node.js|AWS|Docker|Kubernetes|Python|SQL,7.0,14.9,High School,1,4.39,115.8,0.093,5.46,0.077,0.51,0.053,happy,0.691,Male,46+,0
+C0952,Grace Kim 951,grace.kim.951@example.com,Software Engineer,React|Kubernetes|SQL|AWS|Git,5.0,10.2,Bachelor's,2,4.04,112.1,0.104,8.7,0.113,0.446,0.268,neutral,0.301,Female,46+,0
+C0953,Henry Patel 952,henry.patel.952@example.com,General,Excel|Teamwork|Agile|Leadership|Problem Solving|SQL|PowerPoint|Communication,8.0,7.6,High School,1,6.29,107.3,0.007,9.83,0.023,0.275,0.182,happy,0.797,Male,26-35,0
+C0954,Irene Chen 953,irene.chen.953@example.com,Data Scientist,R|Python|Tableau,3.0,1.9,PhD,4,3.7,151.6,0.143,9.86,0.111,0.585,0.203,neutral,0.759,Female,46+,0
+C0955,James Wilson 954,james.wilson.954@example.com,General,Python|PowerPoint|Problem Solving|Excel|Leadership,5.0,4.9,Master's,3,3.92,116.8,0.145,4.52,0.345,0.261,0.286,happy,0.713,Non-binary,36-45,0
+C0956,Karen Davis 955,karen.davis.955@example.com,Data Scientist,PyTorch|Statistics|Machine Learning|NLP,4.0,12.2,Bachelor's,2,4.25,176.7,0.061,5.64,0.411,0.447,0.298,neutral,0.542,Male,46+,0
+C0957,Liam Moore 956,liam.moore.956@example.com,Software Engineer,Git|Node.js|Java|AWS|Kubernetes|Python|Docker|REST APIs,8.0,6.0,PhD,4,4.93,166.2,0.001,7.68,0.115,0.424,0.091,happy,0.725,Female,26-35,1
+C0958,Mia Taylor 957,mia.taylor.957@example.com,Software Engineer,Java|Node.js|AWS|REST APIs|SQL|Python|React|Kubernetes,8.0,6.0,PhD,4,7.6,130.9,0.047,4.94,0.238,0.345,0.075,happy,0.82,Non-binary,18-25,1
+C0959,Noah Anderson 958,noah.anderson.958@example.com,Data Scientist,SQL|TensorFlow|R,3.0,1.2,Master's,3,5.31,121.7,0.085,7.69,0.288,0.35,0.295,anxious,0.593,Female,36-45,0
+C0960,Olivia Thomas 959,olivia.thomas.959@example.com,Software Engineer,Git|Python|React,3.0,0.3,Bachelor's,2,6.04,112.7,0.002,7.36,0.326,0.238,0.219,happy,0.397,Male,26-35,0
+C0961,Alice Johnson 960,alice.johnson.960@example.com,General,Problem Solving|Agile|SQL|PowerPoint,4.0,8.5,PhD,4,5.84,145.3,0.078,4.51,0.082,0.396,0.145,happy,0.819,Male,26-35,0
+C0962,Bob Smith 961,bob.smith.961@example.com,Data Scientist,SQL|Python|Tableau|Machine Learning|PyTorch|TensorFlow|Deep Learning|NLP,8.0,8.2,Master's,3,4.66,151.0,0.031,7.42,0.286,0.566,0.208,neutral,0.375,Male,46+,1
+C0963,Carol Williams 962,carol.williams.962@example.com,Data Scientist,Deep Learning|Python|PyTorch|R|SQL,5.0,1.9,High School,1,4.11,146.9,0.053,3.16,0.175,0.523,0.082,anxious,0.666,Female,36-45,0
+C0964,David Brown 963,david.brown.963@example.com,Data Scientist,Python|NLP|Machine Learning,3.0,6.3,PhD,4,5.77,124.7,0.1,6.05,0.2,0.429,0.178,anxious,0.875,Male,46+,0
+C0965,Eva Martinez 964,eva.martinez.964@example.com,Software Engineer,Kubernetes|AWS|Python|React|SQL|Git,6.0,0.3,Bachelor's,2,5.47,155.9,0.071,3.26,0.37,0.59,0.17,neutral,0.926,Female,18-25,0
+C0966,Frank Lee 965,frank.lee.965@example.com,Software Engineer,REST APIs|Kubernetes|React|Docker|SQL|Node.js|Java|AWS,8.0,3.1,Master's,3,7.15,157.5,0.027,5.45,0.081,0.264,0.124,neutral,0.577,Male,18-25,1
+C0967,Grace Kim 966,grace.kim.966@example.com,Data Scientist,TensorFlow|Statistics|PyTorch|NLP|Deep Learning|Machine Learning|SQL,7.0,6.2,PhD,4,4.74,177.8,0.113,9.12,0.471,0.317,0.066,anxious,0.811,Female,18-25,1
+C0968,Henry Patel 967,henry.patel.967@example.com,Data Scientist,NLP|Deep Learning|Statistics|SQL|PyTorch|Machine Learning|TensorFlow,7.0,8.7,Master's,3,4.58,170.5,0.132,4.85,0.263,0.47,0.197,neutral,0.395,Male,36-45,1
+C0969,Irene Chen 968,irene.chen.968@example.com,General,Project Management|SQL|Excel|PowerPoint|Teamwork|Problem Solving,6.0,9.6,Master's,3,3.7,112.6,0.145,9.98,0.38,0.378,0.018,neutral,0.375,Female,18-25,0
+C0970,James Wilson 969,james.wilson.969@example.com,Data Scientist,TensorFlow|Statistics|PyTorch|R|Machine Learning,5.0,9.5,PhD,4,5.59,137.8,0.088,9.01,0.063,0.298,0.013,anxious,0.668,Female,46+,0
+C0971,Karen Davis 970,karen.davis.970@example.com,Software Engineer,REST APIs|Node.js|Python|AWS,4.0,0.4,Master's,3,3.75,162.3,0.031,9.05,0.167,0.357,0.107,confident,0.424,Non-binary,36-45,0
+C0972,Liam Moore 971,liam.moore.971@example.com,General,SQL|Communication|Problem Solving|Agile|Python|PowerPoint|Leadership|Teamwork,8.0,3.9,Master's,3,6.87,115.1,0.104,5.78,0.111,0.229,0.28,anxious,0.331,Male,36-45,0
+C0973,Mia Taylor 972,mia.taylor.972@example.com,Software Engineer,AWS|React|SQL|Python,4.0,12.9,Bachelor's,2,5.17,123.4,0.04,4.46,0.054,0.321,0.199,confident,0.628,Non-binary,46+,0
+C0974,Noah Anderson 973,noah.anderson.973@example.com,General,Communication|Python|Teamwork,3.0,10.7,Bachelor's,2,6.98,122.4,0.113,9.71,0.076,0.522,0.027,confident,0.585,Female,18-25,0
+C0975,Olivia Thomas 974,olivia.thomas.974@example.com,Data Scientist,Deep Learning|Python|TensorFlow|R|Machine Learning,5.0,0.9,Bachelor's,2,6.76,163.3,0.055,3.33,0.081,0.424,0.283,confident,0.554,Male,46+,0
+C0976,Alice Johnson 975,alice.johnson.975@example.com,Data Scientist,Machine Learning|Deep Learning|Statistics|R|TensorFlow|SQL|PyTorch|Python,8.0,2.0,Bachelor's,2,5.31,145.9,0.016,4.43,0.005,0.209,0.059,confident,0.604,Male,18-25,0
+C0977,Bob Smith 976,bob.smith.976@example.com,General,SQL|Teamwork|Communication|Excel|Problem Solving|Leadership,6.0,11.6,Master's,3,8.26,125.2,0.135,3.4,0.139,0.348,0.017,neutral,0.892,Non-binary,36-45,1
+C0978,Carol Williams 977,carol.williams.977@example.com,Data Scientist,Deep Learning|Python|NLP|Machine Learning,4.0,10.8,Bachelor's,2,3.33,143.2,0.069,9.63,0.4,0.524,0.239,happy,0.359,Non-binary,26-35,0
+C0979,David Brown 978,david.brown.978@example.com,Software Engineer,React|Docker|Python|REST APIs|Git|Node.js|SQL|Java,8.0,9.9,PhD,4,8.11,176.7,0.125,6.33,0.318,0.398,0.247,confident,0.369,Non-binary,26-35,0
+C0980,Eva Martinez 979,eva.martinez.979@example.com,Data Scientist,SQL|PyTorch|Deep Learning,3.0,8.1,PhD,4,4.08,154.2,0.094,5.38,0.436,0.226,0.047,happy,0.822,Non-binary,36-45,0
+C0981,Frank Lee 980,frank.lee.980@example.com,Data Scientist,Statistics|TensorFlow|NLP|Tableau|PyTorch|R,6.0,14.2,PhD,4,4.74,115.0,0.086,9.58,0.397,0.24,0.025,happy,0.377,Female,18-25,1
+C0982,Grace Kim 981,grace.kim.981@example.com,Software Engineer,Kubernetes|SQL|AWS|Git|REST APIs|Docker|Python|React,8.0,13.7,High School,1,6.18,104.0,0.124,5.04,0.018,0.452,0.068,neutral,0.529,Non-binary,36-45,1
+C0983,Henry Patel 982,henry.patel.982@example.com,General,Project Management|Teamwork|Leadership|Excel|Communication,5.0,2.6,Bachelor's,2,9.34,175.6,0.112,4.75,0.279,0.273,0.006,anxious,0.397,Male,46+,0
+C0984,Irene Chen 983,irene.chen.983@example.com,Software Engineer,Kubernetes|Docker|AWS|Git|Java|REST APIs,6.0,11.1,High School,1,7.85,165.3,0.03,5.03,0.151,0.551,0.25,anxious,0.626,Non-binary,46+,0
+C0985,James Wilson 984,james.wilson.984@example.com,General,Agile|Teamwork|Communication|Project Management|Excel|SQL|Leadership,7.0,0.2,Master's,3,7.3,130.2,0.076,5.45,0.306,0.55,0.057,confident,0.623,Non-binary,26-35,0
+C0986,Karen Davis 985,karen.davis.985@example.com,Data Scientist,Deep Learning|Machine Learning|PyTorch|NLP|R|Statistics,6.0,2.8,PhD,4,6.32,163.6,0.024,5.51,0.077,0.367,0.266,anxious,0.653,Male,26-35,0
+C0987,Liam Moore 986,liam.moore.986@example.com,Software Engineer,Kubernetes|React|SQL|Docker|Git|Python|AWS|Java,8.0,13.9,PhD,4,4.53,112.1,0.048,8.3,0.351,0.361,0.131,confident,0.734,Male,46+,1
+C0988,Mia Taylor 987,mia.taylor.987@example.com,Software Engineer,Docker|React|Python|Node.js|AWS|Git|SQL,7.0,9.9,High School,1,7.52,144.1,0.015,4.43,0.053,0.462,0.228,happy,0.328,Non-binary,26-35,0
+C0989,Noah Anderson 988,noah.anderson.988@example.com,General,Leadership|Agile|Project Management|Problem Solving,4.0,2.3,Bachelor's,2,8.47,129.8,0.044,7.64,0.442,0.484,0.161,confident,0.653,Non-binary,46+,0
+C0990,Olivia Thomas 989,olivia.thomas.989@example.com,Data Scientist,Python|R|Statistics|TensorFlow|Machine Learning,5.0,3.9,High School,1,5.73,179.1,0.113,8.86,0.337,0.217,0.116,confident,0.587,Non-binary,46+,0
+C0991,Alice Johnson 990,alice.johnson.990@example.com,Software Engineer,SQL|Kubernetes|AWS|REST APIs|Node.js,5.0,4.2,PhD,4,8.24,162.0,0.018,6.05,0.065,0.318,0.054,neutral,0.765,Female,26-35,0
+C0992,Bob Smith 991,bob.smith.991@example.com,Software Engineer,Node.js|React|Python,3.0,4.6,High School,1,3.32,113.0,0.038,4.52,0.486,0.313,0.146,happy,0.359,Non-binary,46+,0
+C0993,Carol Williams 992,carol.williams.992@example.com,Software Engineer,REST APIs|Docker|Java|Kubernetes|Git|SQL,6.0,10.5,High School,1,8.15,101.6,0.033,6.02,0.205,0.495,0.224,happy,0.341,Female,26-35,0
+C0994,David Brown 993,david.brown.993@example.com,General,Python|Teamwork|Excel|PowerPoint,4.0,5.9,High School,1,3.03,150.5,0.049,4.26,0.122,0.412,0.07,happy,0.908,Non-binary,26-35,0
+C0995,Eva Martinez 994,eva.martinez.994@example.com,Data Scientist,Machine Learning|Python|Statistics|Deep Learning|SQL|TensorFlow|PyTorch,7.0,2.5,PhD,4,8.29,174.7,0.129,4.24,0.278,0.556,0.265,confident,0.738,Male,26-35,0
+C0996,Frank Lee 995,frank.lee.995@example.com,Data Scientist,R|Statistics|PyTorch|Tableau|Python|TensorFlow,6.0,13.7,PhD,4,4.24,136.4,0.037,6.87,0.483,0.243,0.292,neutral,0.401,Non-binary,26-35,0
+C0997,Grace Kim 996,grace.kim.996@example.com,Software Engineer,REST APIs|React|Java|Kubernetes,4.0,8.1,Bachelor's,2,5.45,114.9,0.111,8.1,0.032,0.391,0.212,happy,0.564,Female,46+,0
+C0998,Henry Patel 997,henry.patel.997@example.com,Data Scientist,Python|SQL|PyTorch,3.0,12.4,Bachelor's,2,3.04,171.9,0.081,3.7,0.327,0.307,0.231,neutral,0.604,Female,46+,0
+C0999,Irene Chen 998,irene.chen.998@example.com,Software Engineer,SQL|Java|Kubernetes|Docker|Node.js|AWS,6.0,12.8,Bachelor's,2,6.79,123.9,0.099,4.25,0.338,0.596,0.247,neutral,0.756,Female,36-45,0
+C1000,James Wilson 999,james.wilson.999@example.com,General,Python|Problem Solving|Project Management|PowerPoint|SQL|Agile,6.0,12.4,Bachelor's,2,5.27,116.3,0.093,7.15,0.446,0.265,0.098,anxious,0.736,Non-binary,18-25,1

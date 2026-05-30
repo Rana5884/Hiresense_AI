@@ -1,0 +1,55 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+dist/
+build/
+ 
+# Virtual environments
+venv/
+.venv/
+env/
+ 
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb~
+ 
+# Data (large files — committed selectively)
+data/processed/
+data/embeddings/
+# Keep: data/raw/synthetic_candidates.csv (small, needed for training)
+ 
+# Model (rebuilt at build time)
+ml/hiring_model/hiring_model.pkl
+ 
+# Database (runtime only)
+data/hiresense.db
+*.db
+ 
+# Environment
+.env
+.env.local
+*.env
+ 
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+# macOS
+.DS_Store
+ 
+# Docker local
+docker/docker-compose.override.yml
+ 
+# Streamlit local cache
+.streamlit/
+ 
+# Test artifacts
+.pytest_cache/
+htmlcov/
+.coverage
+ 

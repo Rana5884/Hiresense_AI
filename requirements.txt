@@ -1,0 +1,42 @@
+# ─── HireSense AI — HF Spaces Requirements ───────────────────────────────────
+# Optimised for Hugging Face Spaces free CPU tier (2 vCPU, 16 GB RAM)
+# Heavy models (Whisper, DeepFace, SentenceTransformers) download at runtime.
+ 
+# ── Core UI ───────────────────────────────────────────────────────────────────
+streamlit>=1.32.0
+ 
+# ── Data ─────────────────────────────────────────────────────────────────────
+pandas>=2.2.0
+numpy>=1.26.0
+ 
+# ── PDF Parsing ───────────────────────────────────────────────────────────────
+pymupdf>=1.23.0
+pdfminer.six>=20221105
+ 
+# ── NLP / Semantic Match ──────────────────────────────────────────────────────
+sentence-transformers>=2.6.0
+scikit-learn>=1.4.0
+ 
+# ── Speech Analysis ───────────────────────────────────────────────────────────
+openai-whisper>=20231117
+# librosa and soundfile for audio duration (optional — graceful fallback exists)
+librosa>=0.10.1
+soundfile>=0.12.1
+ 
+# ── Emotion Detection ────────────────────────────────────────────────────────
+deepface>=0.0.90
+opencv-python-headless>=4.9.0    # headless = no GUI dep (lighter than opencv-python)
+tf-keras>=2.16.0
+ 
+# ── ML Model ─────────────────────────────────────────────────────────────────
+xgboost>=2.0.0
+ 
+# ── Explainability ───────────────────────────────────────────────────────────
+shap>=0.45.0
+matplotlib>=3.8.0
+ 
+# ── Fairness ─────────────────────────────────────────────────────────────────
+fairlearn>=0.10.0
+ 
+# ── Utilities ────────────────────────────────────────────────────────────────
+python-dotenv>=1.0.0
